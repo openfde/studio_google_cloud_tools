@@ -1,0 +1,8 @@
+Code-Review+1: Dmitry Jemerov <yole@google.com>
+Code-Review+2: Rajeev Dayal <rdayal@google.com>
+Verified+1: Rajeev Dayal <rdayal@google.com>
+Submitted-by: Rajeev Dayal <rdayal@google.com>
+Submitted-at: Mon, 30 Jun 2014 18:04:22 +0000
+Reviewed-on: https://android-review.googlesource.com/99283
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/idea133

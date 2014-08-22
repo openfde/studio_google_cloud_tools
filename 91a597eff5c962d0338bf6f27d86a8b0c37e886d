@@ -1,0 +1,7 @@
+Code-Review+2: Appu Goundan <appu@google.com>
+Verified+1: Dmitry Jemerov <yole@google.com>
+Submitted-by: Dmitry Jemerov <yole@google.com>
+Submitted-at: Wed, 21 May 2014 17:31:00 +0000
+Reviewed-on: https://android-review.googlesource.com/95316
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/idea133
