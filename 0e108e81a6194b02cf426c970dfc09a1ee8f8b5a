@@ -1,0 +1,7 @@
+Code-Review+2: Patrick Flynn <paflynn@google.com>
+Verified+1: Patrick Flynn <paflynn@google.com>
+Submitted-by: Alex Lockwood <alockwood@google.com>
+Submitted-at: Thu, 28 Aug 2014 16:25:00 +0000
+Reviewed-on: https://android-review.googlesource.com/105342
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/idea133
