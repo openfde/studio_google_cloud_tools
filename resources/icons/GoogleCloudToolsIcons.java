@@ -28,6 +28,7 @@ public class GoogleCloudToolsIcons {
 
   public static final Icon AppEngine = load("/icons/appEngine.png"); // 16x16
   public static final Icon Cloud = load("/icons/cloudPlatform.png"); // 16x16
+  public static final Icon CLOUD_72x64 = load("/icons/cloudPlatform_72x64.png");
   public static final Icon GoogleTransparent = load("/icons/google.png");
   public static final Icon Refresh = load("/icons/refresh.png");
   public static final Icon SampleImport = load("/icons/sampleImport.png");
