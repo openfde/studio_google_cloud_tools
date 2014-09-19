@@ -19,14 +19,17 @@ package com.google.gct.idea.appengine.wizard;
 import com.android.builder.model.SourceProvider;
 import com.android.tools.idea.gradle.project.GradleProjectImporter;
 import com.android.tools.idea.gradle.project.GradleSyncListener;
-import com.android.tools.idea.templates.*;
+import com.android.tools.idea.templates.KeystoreUtils;
+import com.android.tools.idea.templates.Template;
+import com.android.tools.idea.templates.TemplateMetadata;
+import com.android.tools.idea.templates.TemplateUtils;
 import com.android.tools.idea.wizard.NewTemplateObjectWizard;
+import com.google.common.base.Strings;
+import com.google.common.collect.Maps;
 import com.google.gct.idea.appengine.run.AppEngineRunConfiguration;
 import com.google.gct.idea.appengine.run.AppEngineRunConfigurationType;
 import com.intellij.execution.RunManagerEx;
 import com.intellij.execution.RunnerAndConfigurationSettings;
-import com.intellij.openapi.actionSystem.AnAction;
-import com.intellij.openapi.actionSystem.AnActionEvent;
 import com.intellij.openapi.application.ApplicationManager;
 import com.intellij.openapi.diagnostic.Logger;
 import com.intellij.openapi.module.Module;
@@ -37,82 +40,69 @@ import com.intellij.openapi.ui.Messages;
 import com.intellij.openapi.util.io.FileUtil;
 import com.intellij.openapi.util.text.StringUtil;
 import com.intellij.openapi.vfs.VirtualFile;
+import com.intellij.util.ArrayUtil;
 import org.jetbrains.android.dom.manifest.Manifest;
 import org.jetbrains.android.facet.AndroidFacet;
 import org.jetbrains.android.facet.IdeaSourceProvider;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
-import org.jetbrains.plugins.gradle.settings.GradleSettings;
 import org.jetbrains.plugins.gradle.util.GradleConstants;
 
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
 import static com.android.tools.idea.templates.KeystoreUtils.getDebugKeystore;
 
 /**
- * Action to generate client libraries for an AppEngine endpoints project and copy them to an associated android project
- * TODO : No Longer in use, transition constants to WizardPath and remove this mechanism
+ * Utility class that generates a new Android Studio AppEngine module and copies the associated
+ * client libraries into the selected client Android module. This class also defines constants
+ * which are used to store state during the new module wizard workflow and are used as
+ * parameters in the templates.xml.
  */
-public class NewAppEngineModuleAction extends AnAction {
-
-  private static final String ERROR_MESSAGE_TITLE = "New App Engine Module";
-  private static final Logger LOG = Logger.getInstance(NewAppEngineModuleAction.class);
+public final class NewCloudModuleUtils {
   public static final String ATTR_MODULE_NAME = "moduleName";
+  public static final String ATTR_PACKAGE_NAME = "packageName";
   public static final String ATTR_CLIENT_MODULE_NAME = "clientModuleName";
   public static final String ATTR_CLIENT_PACKAGE = "clientPackageName";
   public static final String ATTR_SERVER_MODULE_PATH = "serverModulePath";
+  public static final String ATTR_DOC_URL = "docUrl";
+  public static final String ATTR_ENDPOINTS_OWNER = "endpointOwnerDomain";
+  public static final String ATTR_ENDPOINTS_PACKAGE = "endpointPackagePath";
 
-  @Override
-  public void actionPerformed(AnActionEvent e) {
-    final Project project = e.getProject();
+  private static final String ERROR_MESSAGE_TITLE = "New App Engine Module";
+  private static final Logger LOG = Logger.getInstance(NewCloudModuleUtils.class);
 
-    // TODO : Make sure we can add to this project, we want to add to Android Gradle projects
-
-    AppEngineModuleWizard dialog = new AppEngineModuleWizard(project);
-    dialog.show();
-
-    if (dialog.isOK()) {
-      doAction(project, dialog);
-    }
-
-  }
-
-  void doAction(@NotNull final Project project, final AppEngineModuleWizard dialog) {
-    createModule(project, dialog.getTemplate(), dialog.getModuleName(), dialog.getPackageName(), "");
-  }
-
-  public static void createModule(final Project project, File templateFile, final String moduleName, String packageName,
-                                  final String clientModuleName) {
+  public static void createModule(@NotNull final Project project,
+                                  @NotNull File templateFile,
+                                  @NotNull final String moduleName,
+                                  @NotNull String packageName,
+                                  @Nullable final String clientModuleName) {
     final Template template = Template.createFromPath(templateFile);
-    final Template clientTemplate = AppEngineTemplates.getClientModuleTemplate(templateFile.getName());
-    final Module clientModule = StringUtil.isEmpty(clientModuleName)
-                                ? null
-                                : ModuleManager.getInstance(project).findModuleByName(clientModuleName);
+    final Template clientTemplate = CloudTemplateUtils.getClientModuleTemplate(templateFile.getName());
+    final Module clientModule =
+      Strings.isNullOrEmpty(clientModuleName) ? null : ModuleManager.getInstance(project).findModuleByName(clientModuleName);
 
     final File projectRoot = new File(project.getBasePath());
     final File moduleRoot = new File(projectRoot, moduleName);
     FileUtil.createDirectory(moduleRoot);
 
-    final Map<String, Object> replacementMap = new HashMap<String, Object>();
+    final Map<String, Object> replacementMap = Maps.newHashMap();
     try {
       replacementMap.put(TemplateMetadata.ATTR_PROJECT_OUT, moduleRoot.getCanonicalPath());
-    }
-    catch (IOException e) {
+    } catch (IOException e) {
       Messages.showErrorDialog("Failed to resolve Module output destination : " + e.getMessage(), ERROR_MESSAGE_TITLE);
       LOG.error(e);
       return;
     }
     replacementMap.put(ATTR_MODULE_NAME, moduleName);
-    replacementMap.put(TemplateMetadata.ATTR_PACKAGE_NAME, packageName);
+    replacementMap.put(ATTR_PACKAGE_NAME, packageName);
     addPropertiesFromClientModule(clientModule, replacementMap);
 
-    if (AppEngineTemplates.LOCAL_ENDPOINTS_TEMPLATES.contains(templateFile.getName())) {
-      AppEngineTemplates.populateEndpointParameters(replacementMap, packageName);
+    if (CloudTemplateUtils.LOCAL_ENDPOINTS_TEMPLATES.contains(templateFile.getName())) {
+      populateEndpointParameters(replacementMap, packageName);
     }
 
     ApplicationManager.getApplication().runWriteAction(new Runnable() {
@@ -182,10 +172,11 @@ public class NewAppEngineModuleAction extends AnAction {
 
     VirtualFile targetFolder = findTargetContentRoot(clientModule);
     if (targetFolder != null && facet != null) {
-      String backendModulePath = (String) replacementMap.get(TemplateMetadata.ATTR_PROJECT_OUT);
+      String backendModulePath = (String)replacementMap.get(TemplateMetadata.ATTR_PROJECT_OUT);
       replacementMap.put(ATTR_SERVER_MODULE_PATH, FileUtil.getRelativePath(targetFolder.getPath(), backendModulePath, '/'));
       replacementMap.put(TemplateMetadata.ATTR_PROJECT_OUT, targetFolder.getPath());
-      List<SourceProvider> sourceProviders = IdeaSourceProvider.getSourceProvidersForFile(facet, targetFolder, facet.getMainSourceProvider());
+      List<SourceProvider> sourceProviders =
+        IdeaSourceProvider.getSourceProvidersForFile(facet, targetFolder, facet.getMainSourceProvider());
       SourceProvider sourceProvider = sourceProviders.get(0);
       File manifestDirectory = NewTemplateObjectWizard.findManifestDirectory(sourceProvider);
       replacementMap.put(TemplateMetadata.ATTR_MANIFEST_DIR, manifestDirectory.getPath());
@@ -219,6 +210,19 @@ public class NewAppEngineModuleAction extends AnAction {
     // pull configuration out of gradle
     configuration.setSyncWithGradle(true);
     runManager.addConfiguration(settings, false);
+  }
+
+  /**
+   * Populate endpoints specific template parameters into the replacement map.
+   */
+  public static void populateEndpointParameters(Map<String, Object> replacementMap, String rootPackage) {
+    // Owner Domain is the reverse of package path.
+    replacementMap.put(ATTR_ENDPOINTS_OWNER, StringUtil.join(ArrayUtil.reverseArray(rootPackage.split("\\.")), "."));
+    replacementMap.put(ATTR_ENDPOINTS_PACKAGE, "");
+  }
+
+  private NewCloudModuleUtils() {
+    // This utility class should not be instantiated.
   }
 }
 

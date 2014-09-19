@@ -27,7 +27,8 @@ import com.android.tools.idea.templates.TemplateMetadata;
 import com.android.tools.idea.templates.TemplateUtils;
 import com.google.gct.idea.appengine.util.AppEngineUtils;
 import com.google.gct.idea.appengine.util.PsiUtils;
-import com.google.gct.idea.appengine.wizard.AppEngineTemplates;
+import com.google.gct.idea.appengine.wizard.CloudTemplateUtils;
+import com.google.gct.idea.appengine.wizard.NewCloudModuleUtils;
 import com.intellij.openapi.actionSystem.ActionPlaces;
 import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
@@ -77,7 +78,7 @@ public class NewEndpointFromClassAction extends AnAction {
     }
   }
 
-  private boolean shouldDisplayAction(AnActionEvent e) {
+  private static boolean shouldDisplayAction(AnActionEvent e) {
     if (!AppEngineUtils.isAppEngineModule(e.getData(LangDataKeys.MODULE))) {
       return false;
     }
@@ -138,14 +139,14 @@ public class NewEndpointFromClassAction extends AnAction {
     }
 
     // Check if there is a file with the same name as the file that will contain the endpoint class
-    String endpointFileName = directory +"/" + classType + ENDPOINT_CLASS_SUFFIX;
+    String endpointFileName = directory + "/" + classType + ENDPOINT_CLASS_SUFFIX;
     File temp = new File(endpointFileName);
     if (temp.exists()) {
       Messages.showErrorDialog(project, "\'" + temp.getName() + "\" already exists", ERROR_MESSAGE_TITLE);
       return;
     }
 
-    AppEngineTemplates.TemplateInfo templateInfo = AppEngineTemplates.getAppEngineTemplate(ENDPOINT_TEMPLATE);
+    CloudTemplateUtils.TemplateInfo templateInfo = CloudTemplateUtils.getAppEngineTemplate(ENDPOINT_TEMPLATE);
 
     if (templateInfo == null) {
       Messages.showErrorDialog(project, DEFAULT_ERROR_MESSAGE, ERROR_MESSAGE_TITLE);
@@ -153,11 +154,6 @@ public class NewEndpointFromClassAction extends AnAction {
     }
 
     final Template template = Template.createFromPath(templateInfo.getFile());
-    if (template == null) {
-      Messages.showErrorDialog(project, DEFAULT_ERROR_MESSAGE, ERROR_MESSAGE_TITLE);
-      return;
-    }
-
     final File projectRoot = new File(project.getBasePath());
     final File moduleRoot = new File(projectRoot, module.getName());
 
@@ -165,8 +161,7 @@ public class NewEndpointFromClassAction extends AnAction {
     final Map<String, Object> replacementMap = new HashMap<String, Object>();
     try {
       replacementMap.put(TemplateMetadata.ATTR_PROJECT_OUT, moduleRoot.getCanonicalPath());
-    }
-    catch (Exception e) {
+    } catch (Exception e) {
       Messages.showErrorDialog("Failed to resolve Module output destination : " + e.getMessage(), ERROR_MESSAGE_TITLE);
       LOG.error(e);
       return;
@@ -174,7 +169,7 @@ public class NewEndpointFromClassAction extends AnAction {
 
     String className = String.valueOf(Character.toLowerCase(classType.charAt(0)));
     if (classType.length() > 1) {
-     className += classType.substring(1);
+      className += classType.substring(1);
     }
 
     replacementMap.put(ENTITY_NAME, className);
@@ -182,7 +177,7 @@ public class NewEndpointFromClassAction extends AnAction {
     replacementMap.put(TemplateMetadata.ATTR_SRC_DIR, directory);
     replacementMap.put(TemplateMetadata.ATTR_PACKAGE_NAME, packageName);
 
-    AppEngineTemplates.populateEndpointParameters(replacementMap, packageName);
+    NewCloudModuleUtils.populateEndpointParameters(replacementMap, packageName);
 
     ApplicationManager.getApplication().runWriteAction(new Runnable() {
 
@@ -222,7 +217,7 @@ public class NewEndpointFromClassAction extends AnAction {
 
     // Check if the endpoint dependencies already exist in the gradle file
     if (!gradleBuildFile.hasDependency(endpointDependency)) {
-       missingDependencies.add(endpointDependency);
+      missingDependencies.add(endpointDependency);
     }
 
     if (!gradleBuildFile.hasDependency(endpointDepsDependency)) {
