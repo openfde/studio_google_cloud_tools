@@ -56,35 +56,16 @@ import static com.android.tools.idea.templates.KeystoreUtils.getDebugKeystore;
 
 /**
  * Action to generate client libraries for an AppEngine endpoints project and copy them to an associated android project
- * TODO : No Longer in use, transition constants to WizardPath and remove this mechanism
  */
-public class NewAppEngineModuleAction extends AnAction {
-
+class NewAppEngineModuleAction {
   private static final String ERROR_MESSAGE_TITLE = "New App Engine Module";
   private static final Logger LOG = Logger.getInstance(NewAppEngineModuleAction.class);
   public static final String ATTR_MODULE_NAME = "moduleName";
+  public static final String ATTR_PACKAGE_NAME = "packageName";
   public static final String ATTR_CLIENT_MODULE_NAME = "clientModuleName";
   public static final String ATTR_CLIENT_PACKAGE = "clientPackageName";
   public static final String ATTR_SERVER_MODULE_PATH = "serverModulePath";
-
-  @Override
-  public void actionPerformed(AnActionEvent e) {
-    final Project project = e.getProject();
-
-    // TODO : Make sure we can add to this project, we want to add to Android Gradle projects
-
-    AppEngineModuleWizard dialog = new AppEngineModuleWizard(project);
-    dialog.show();
-
-    if (dialog.isOK()) {
-      doAction(project, dialog);
-    }
-
-  }
-
-  void doAction(@NotNull final Project project, final AppEngineModuleWizard dialog) {
-    createModule(project, dialog.getTemplate(), dialog.getModuleName(), dialog.getPackageName(), "");
-  }
+  public static final String ATTR_DOC_URL = "docUrl";
 
   public static void createModule(final Project project, File templateFile, final String moduleName, String packageName,
                                   final String clientModuleName) {
