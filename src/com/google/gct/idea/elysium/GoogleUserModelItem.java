@@ -112,7 +112,8 @@ class GoogleUserModelItem extends DefaultMutableTreeNode {
       @Override
       public void run() {
         GoogleUserModelItem.this.removeAllChildren();
-        GoogleUserModelItem.this.add(new ElysiumErrorModelItem("Error: " + ex.toString()));
+        GoogleUserModelItem.this.add(new ElysiumErrorModelItem(
+          ex.getClass().getSimpleName() + ". Click Refresh to try again."));
         myTreeModel.reload(GoogleUserModelItem.this);
       }
     });
