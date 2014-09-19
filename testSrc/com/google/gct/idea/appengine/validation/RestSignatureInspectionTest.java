@@ -29,7 +29,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
   private PsiMethod mockPsiMethod;
   private PsiClass mockPsiClass;
 
-  public void testGetRestfulSignature() {
+  public void testGetRestfulSignature() throws GetRestSignatureFailureException {
     initializePsiClass("\"\"", "\"\"");
     initializePsiMethod("methodName", "\"\"", "\"\"");
     MockitoAnnotations.initMocks(this);
@@ -85,7 +85,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
     Assert.assertEquals("list", httpMethod);
   }
 
-  public void testGetPath_SpecifiedPath() {
+  public void testGetPath_SpecifiedPath() throws GetRestSignatureFailureException {
     initializePsiClass("\"\"", "\"\"");
     initializePsiMethod("\"\"", "\"\"", "\"abc\"");
     MockitoAnnotations.initMocks(this);
@@ -95,7 +95,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
     Assert.assertEquals("abc", path);
   }
 
-  public void testGetPath_SpecifiedApiClassResource() {
+  public void testGetPath_SpecifiedApiClassResource() throws GetRestSignatureFailureException {
     initializePsiClass("\"\"", "\"abc\"");
     initializePsiMethod("\"\"", "\"\"", "\"\"");
     MockitoAnnotations.initMocks(this);
@@ -105,7 +105,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
     Assert.assertEquals("abc", path);
   }
 
-  public void testGetPath_SpecifiedApiResource() {
+  public void testGetPath_SpecifiedApiResource() throws GetRestSignatureFailureException {
     initializePsiClass("\"abc\"", "\"\"");
     initializePsiMethod("\"\"", "\"\"", "\"\"");
     MockitoAnnotations.initMocks(this);
@@ -115,7 +115,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
     Assert.assertEquals("abc", path);
   }
 
-  public void testGetPath_NoAttributeSpecified() {
+  public void testGetPath_NoAttributeSpecified() throws GetRestSignatureFailureException {
     initializePsiClass("\"\"", "\"\"");
     initializePsiMethod("foo", "\"\"", "\"\"");
     MockitoAnnotations.initMocks(this);
@@ -125,7 +125,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
     Assert.assertEquals("foo", path);
   }
 
-  public void testGetPath_PathAndApiClassResourceSet() {
+  public void testGetPath_PathAndApiClassResourceSet() throws GetRestSignatureFailureException {
     initializePsiClass("\"\"", "\"res\"");
     initializePsiMethod("foo", "\"\"", "\"boo\"");
     MockitoAnnotations.initMocks(this);
@@ -135,7 +135,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
     Assert.assertEquals("boo", path);
   }
 
-  public void testGetPath_ApiAndApiClassResourceSet() {
+  public void testGetPath_ApiAndApiClassResourceSet() throws GetRestSignatureFailureException {
     initializePsiClass("\"res1\"", "\"res2\"");
     initializePsiMethod("foo", "\"\"", "\"\"");
     MockitoAnnotations.initMocks(this);
@@ -149,7 +149,7 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
    * Testing getPath() with the @ApiMethod's path attribute and the @Api's
    * resource attribute set.
    */
-  public void testGetPath_PathAndApiResourceSet() {
+  public void testGetPath_PathAndApiResourceSet() throws GetRestSignatureFailureException {
     initializePsiClass("\"res\"", "\"\"");
     initializePsiMethod("foo", "\"\"", "\"boo\"");
     MockitoAnnotations.initMocks(this);
@@ -198,6 +198,13 @@ public class RestSignatureInspectionTest extends EndpointTestBase {
     when(mockPsiMethod.getModifierList()).thenReturn(mockModifierList);
     when(mockPsiMethod.getName()).thenReturn(methodName);
     when(mockPsiMethod.getContainingClass()).thenReturn(mockPsiClass);
+
+    PsiFile file = myFixture.addFileToProject("/temp", "someFile");
+    when(mockPsiMethod.getContainingFile()).thenReturn(file);
+
+    PsiParameterList mockParameterList = mock(PsiParameterList.class);
+    when(mockParameterList.getParameters()).thenReturn(new PsiParameter[0]);
+    when(mockPsiMethod.getParameterList()).thenReturn(mockParameterList);
   }
 
   private void initializePsiClass(String apiResource, String apiClassResource) {
