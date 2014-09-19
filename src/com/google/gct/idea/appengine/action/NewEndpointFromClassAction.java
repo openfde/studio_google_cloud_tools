@@ -27,7 +27,8 @@ import com.android.tools.idea.templates.TemplateMetadata;
 import com.android.tools.idea.templates.TemplateUtils;
 import com.google.gct.idea.appengine.util.AppEngineUtils;
 import com.google.gct.idea.appengine.util.PsiUtils;
-import com.google.gct.idea.appengine.wizard.AppEngineTemplates;
+import com.google.gct.idea.appengine.wizard.CloudModuleUtils;
+import com.google.gct.idea.appengine.wizard.CloudTemplateUtils;
 import com.intellij.openapi.actionSystem.ActionPlaces;
 import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
@@ -40,12 +41,14 @@ import com.intellij.openapi.module.ModuleUtilCore;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.roots.ProjectRootManager;
 import com.intellij.openapi.ui.Messages;
+import com.intellij.openapi.util.text.StringUtil;
 import com.intellij.openapi.vfs.LocalFileSystem;
 import com.intellij.openapi.vfs.VirtualFile;
 import com.intellij.psi.PsiDirectory;
 import com.intellij.psi.PsiFile;
 import com.intellij.psi.PsiJavaFile;
 import com.intellij.psi.impl.source.PsiJavaFileImpl;
+import com.intellij.util.ArrayUtil;
 import org.jetbrains.annotations.NonNls;
 import org.jetbrains.annotations.NotNull;
 
@@ -62,7 +65,6 @@ public class NewEndpointFromClassAction extends AnAction {
   public static final String ENTITY_NAME = "entityName";
   public static final String ENTITY_TYPE = "entityType";
   public static final String ENDPOINT_TEMPLATE = "RudimentaryEndpoint";
-
   private static final String ENDPOINT_CLASS_SUFFIX = "Endpoint.java";
   private static final String ERROR_MESSAGE_TITLE = "Failed to Generate Endpoint Class";
   private static final String DEFAULT_ERROR_MESSAGE = "Error occurred while generating Endpoint class";
@@ -77,7 +79,7 @@ public class NewEndpointFromClassAction extends AnAction {
     }
   }
 
-  private boolean shouldDisplayAction(AnActionEvent e) {
+  private static boolean shouldDisplayAction(AnActionEvent e) {
     if (!AppEngineUtils.isAppEngineModule(e.getData(LangDataKeys.MODULE))) {
       return false;
     }
@@ -131,21 +133,21 @@ public class NewEndpointFromClassAction extends AnAction {
    * Generates an endpoint class in the specified module and updates the gradle build file
    * to include endpoint dependencies if they don't already exist.
    */
-  private void doAction(Project project, Module module, String packageName, String directory, @NonNls String classType) {
+  private static void doAction(Project project, Module module, String packageName, String directory, @NonNls String classType) {
     if (classType.isEmpty()) {
       Messages.showErrorDialog(project, "Class object is required for Endpoint generation", ERROR_MESSAGE_TITLE);
       return;
     }
 
     // Check if there is a file with the same name as the file that will contain the endpoint class
-    String endpointFileName = directory +"/" + classType + ENDPOINT_CLASS_SUFFIX;
+    String endpointFileName = directory + "/" + classType + ENDPOINT_CLASS_SUFFIX;
     File temp = new File(endpointFileName);
     if (temp.exists()) {
       Messages.showErrorDialog(project, "\'" + temp.getName() + "\" already exists", ERROR_MESSAGE_TITLE);
       return;
     }
 
-    AppEngineTemplates.TemplateInfo templateInfo = AppEngineTemplates.getAppEngineTemplate(ENDPOINT_TEMPLATE);
+    CloudTemplateUtils.TemplateInfo templateInfo = CloudTemplateUtils.getTemplate(ENDPOINT_TEMPLATE);
 
     if (templateInfo == null) {
       Messages.showErrorDialog(project, DEFAULT_ERROR_MESSAGE, ERROR_MESSAGE_TITLE);
@@ -153,11 +155,6 @@ public class NewEndpointFromClassAction extends AnAction {
     }
 
     final Template template = Template.createFromPath(templateInfo.getFile());
-    if (template == null) {
-      Messages.showErrorDialog(project, DEFAULT_ERROR_MESSAGE, ERROR_MESSAGE_TITLE);
-      return;
-    }
-
     final File projectRoot = new File(project.getBasePath());
     final File moduleRoot = new File(projectRoot, module.getName());
 
@@ -165,8 +162,7 @@ public class NewEndpointFromClassAction extends AnAction {
     final Map<String, Object> replacementMap = new HashMap<String, Object>();
     try {
       replacementMap.put(TemplateMetadata.ATTR_PROJECT_OUT, moduleRoot.getCanonicalPath());
-    }
-    catch (Exception e) {
+    } catch (Exception e) {
       Messages.showErrorDialog("Failed to resolve Module output destination : " + e.getMessage(), ERROR_MESSAGE_TITLE);
       LOG.error(e);
       return;
@@ -174,7 +170,7 @@ public class NewEndpointFromClassAction extends AnAction {
 
     String className = String.valueOf(Character.toLowerCase(classType.charAt(0)));
     if (classType.length() > 1) {
-     className += classType.substring(1);
+      className += classType.substring(1);
     }
 
     replacementMap.put(ENTITY_NAME, className);
@@ -182,7 +178,9 @@ public class NewEndpointFromClassAction extends AnAction {
     replacementMap.put(TemplateMetadata.ATTR_SRC_DIR, directory);
     replacementMap.put(TemplateMetadata.ATTR_PACKAGE_NAME, packageName);
 
-    AppEngineTemplates.populateEndpointParameters(replacementMap, packageName);
+    // Owner Domain is the reverse of package path.
+    replacementMap.put(CloudModuleUtils.ATTR_ENDPOINTS_OWNER, StringUtil.join(ArrayUtil.reverseArray(packageName.split("\\.")), "."));
+    replacementMap.put(CloudModuleUtils.ATTR_ENDPOINTS_PACKAGE, "");
 
     ApplicationManager.getApplication().runWriteAction(new Runnable() {
 
@@ -203,7 +201,7 @@ public class NewEndpointFromClassAction extends AnAction {
   /**
    * Adds missing endpoint dependencies to gradle build file of the specified module.
    */
-  private void updateBuildFile(@NonNls Project project, @NotNull Module module, @NonNls Template template) {
+  private static void updateBuildFile(@NonNls Project project, @NotNull Module module, @NonNls Template template) {
     final VirtualFile buildFile = GradleUtil.getGradleBuildFile(module);
     if (buildFile == null) {
       LOG.error("Cannot find gradle build file for module \"" + module.getName() + "\"");
@@ -222,7 +220,7 @@ public class NewEndpointFromClassAction extends AnAction {
 
     // Check if the endpoint dependencies already exist in the gradle file
     if (!gradleBuildFile.hasDependency(endpointDependency)) {
-       missingDependencies.add(endpointDependency);
+      missingDependencies.add(endpointDependency);
     }
 
     if (!gradleBuildFile.hasDependency(endpointDepsDependency)) {
