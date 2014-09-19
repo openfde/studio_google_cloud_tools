@@ -66,6 +66,7 @@ public class NewAppEngineModuleAction extends AnAction {
   public static final String ATTR_CLIENT_MODULE_NAME = "clientModuleName";
   public static final String ATTR_CLIENT_PACKAGE = "clientPackageName";
   public static final String ATTR_SERVER_MODULE_PATH = "serverModulePath";
+  public static final String ATTR_DOC_URL = "docUrl";
 
   @Override
   public void actionPerformed(AnActionEvent e) {
