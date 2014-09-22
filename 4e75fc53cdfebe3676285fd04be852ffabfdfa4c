@@ -34,6 +34,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0f97300_7e6ded3c",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T17:35:36Z",
+      "side": 1,
+      "message": "OK. my next question is why are we showing the exception name.  Is it likely to be helpful?",
+      "parentUuid": "10307f7d_40da1f22",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
