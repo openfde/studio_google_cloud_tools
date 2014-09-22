@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b0f97300_fe445d64",
+        "filename": "google-cloud-tools.iml",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T14:41:09Z",
+      "side": 1,
+      "message": "To get credential info from the login state.\nPreviously, we accessed wrapper methods from the active login.  If you aren\u0027t getting this data on the active login, then you need to use the state class",
+      "parentUuid": "10307f7d_3db8705b",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30690375_66a0ab19",
         "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2014-09-22T14:33:30Z",
       "side": 1,
       "message": "does this constant exist anywhere else?",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0f97300_de49a17a",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T14:41:09Z",
+      "side": 1,
+      "message": "only in templates as far as I know.",
+      "parentUuid": "30690375_66a0ab19",
       "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "30690375_e921ccc1",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T14:41:09Z",
+      "side": 1,
+      "message": "it won\u0027t work as its not a unique id.",
+      "parentUuid": "30690375_a69543be",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30690375_067a0fca",
         "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2014-09-22T14:33:30Z",
       "side": 1,
       "message": "it could be handy to know what was null.",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10307f7d_1de81442",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T14:41:09Z",
+      "side": 1,
+      "message": "I\u0027ll add that in a follow up change",
+      "parentUuid": "30690375_067a0fca",
       "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "10307f7d_bddc80a8",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T14:41:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10307f7d_5d1c4cca",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "30690375_e65d7b5e",
         "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
         "patchSetId": 1
@@ -98,6 +188,24 @@
       "writtenOn": "2014-09-22T14:33:30Z",
       "side": 1,
       "message": "{@link #getText()}. Actually use @link for the first reference and then just @code for the second.",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30690375_c930880a",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T14:41:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30690375_e65d7b5e",
       "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
