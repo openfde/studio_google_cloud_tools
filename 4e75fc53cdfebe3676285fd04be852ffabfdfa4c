@@ -196,6 +196,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0f97300_a14f5a7e",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T18:42:39Z",
+      "side": 1,
+      "message": "There may be too much noise.  I\u0027ve gotten timeouts about 1/10 tests.  I don\u0027t know if its because they are still beta, but its something we should follow up on.  Either way, I\u0027m not sure we want errors because someone unplugged their network cable.  Do we?",
+      "parentUuid": "10307f7d_60387b53",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
