@@ -16,6 +16,24 @@
       "revId": "e2766241eecd11c684a86afe520073a7a8d421f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5002f7bb_58bbdda7",
+        "filename": "login/src/com/google/gct/login/GoogleLogin.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-09-22T16:46:28Z",
+      "side": 1,
+      "message": "The bug was filed because the exception is logged and looks like a bug. It is displayed like this in the console:\n\njava.io.IOException: User authorization failed (Request cancelled.)\n        at com.google.gct.login.CancellableServerReceiver.waitForCode(CancellableServerReceiver.java:110)\n        at com.google.gct.login.GoogleLogin$AndroidUiFacade.obtainVerificationCodeFromExternalUserInteraction(GoogleLogin.java:600)\n        at com.google.gdt.eclipse.login.common.GoogleLoginState.logInWithLocalServer(GoogleLoginState.java:334)\n        at com.google.gct.login.GoogleLogin$1.run(GoogleLogin.java:332)\n        at com.intellij.openapi.progress.impl.ProgressManagerImpl$TaskRunnable.run(ProgressManagerImpl.java:471)\n        at com.intellij.openapi.progress.impl.ProgressManagerImpl$6.run(ProgressManagerImpl.java:281)\n        at com.intellij.openapi.progress.impl.ProgressManagerImpl$2.run(ProgressManagerImpl.java:178)\n        at com.intellij.openapi.progress.ProgressManager.executeProcessUnderProgress(ProgressManager.java:209)\n        at com.intellij.openapi.progress.impl.ProgressManagerImpl.executeProcessUnderProgress(ProgressManagerImpl.java:212)\n......",
+      "parentUuid": "5002f7bb_18a045bf",
+      "revId": "e2766241eecd11c684a86afe520073a7a8d421f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
