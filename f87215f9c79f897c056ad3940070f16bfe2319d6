@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10307f7d_3db8705b",
+        "filename": "google-cloud-tools.iml",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T14:33:30Z",
+      "side": 1,
+      "message": "why does this need to be added?",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30690375_66a0ab19",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T14:33:30Z",
+      "side": 1,
+      "message": "does this constant exist anywhere else?",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30690375_a69543be",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T14:33:30Z",
+      "side": 1,
+      "message": "what if somebody calls their project \"myApplicationId\"?",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30690375_067a0fca",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T14:33:30Z",
+      "side": 1,
+      "message": "it could be handy to know what was null.",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10307f7d_5d1c4cca",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T14:33:30Z",
+      "side": 1,
+      "message": "{@code null}",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30690375_e65d7b5e",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T14:33:30Z",
+      "side": 1,
+      "message": "{@link #getText()}. Actually use @link for the first reference and then just @code for the second.",
+      "revId": "f87215f9c79f897c056ad3940070f16bfe2319d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
