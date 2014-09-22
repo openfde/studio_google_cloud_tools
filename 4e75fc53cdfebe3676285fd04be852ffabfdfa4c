@@ -160,6 +160,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0f97300_210a2a44",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T18:26:40Z",
+      "side": 1,
+      "message": "that\u0027s only for uncaught exceptions -- and those get reported and assigned back to us as product defects.  So I\u0027m not sure we want it showing up there.\n\nMy point was that even IJ shows exception details when its an internal error that points to a product defect.  They don\u0027t obfuscate the error into \"an internal error occurred\".",
+      "parentUuid": "10307f7d_20204333",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
