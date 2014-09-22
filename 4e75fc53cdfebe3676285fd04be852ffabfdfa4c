@@ -178,6 +178,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10307f7d_60387b53",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T18:39:36Z",
+      "side": 1,
+      "message": "so playing devil\u0027s advocate here, are we should we don\u0027t want exception reports if we\u0027ve run out of quota, or if a large percentage of our requests are failing for timeout or whatever?",
+      "parentUuid": "b0f97300_210a2a44",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
