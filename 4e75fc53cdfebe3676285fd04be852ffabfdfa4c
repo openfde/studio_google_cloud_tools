@@ -124,6 +124,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10307f7d_e0756b48",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T17:55:26Z",
+      "side": 1,
+      "message": "Yeah, I can see whoops to a non-developer.  But sticking to my guns -- I still don\u0027t see a point in making it more vague here.\n\nhttps://screenshot.googleplex.com/fV9ZSjWBtt.png\n\nIf you can also convince android studio not to show exception types, I will be convinced and change it.\n\nIf anything, I should display more about the exception, not less.",
+      "parentUuid": "10307f7d_808277f4",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
