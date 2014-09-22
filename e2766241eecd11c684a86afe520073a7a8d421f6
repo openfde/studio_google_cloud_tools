@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5002f7bb_18a045bf",
+        "filename": "login/src/com/google/gct/login/GoogleLogin.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 607,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T15:53:55Z",
+      "side": 1,
+      "message": "was the error being picked up because it was logged?  Because it looks like its being catched here.",
+      "revId": "e2766241eecd11c684a86afe520073a7a8d421f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
