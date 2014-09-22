@@ -70,6 +70,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5002f7bb_78d1818c",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-09-22T17:41:07Z",
+      "side": 1,
+      "message": "Agreed. Maybe you could replace the class name with \"There was a problem with the network\" or something simple like that (I don\u0027t know what the cause of the problem would be in this case, but you get the idea...).",
+      "parentUuid": "b0f97300_7e6ded3c",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
