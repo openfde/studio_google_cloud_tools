@@ -88,6 +88,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5002f7bb_38a0a918",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-22T17:43:12Z",
+      "side": 1,
+      "message": "Sure I could be more vague.  But whats the advantage of hiding the error from a developer.  If its permissions denied, it\u0027d give him an extra google fu nugget.",
+      "parentUuid": "5002f7bb_78d1818c",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
