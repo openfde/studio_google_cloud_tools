@@ -142,6 +142,24 @@
       "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10307f7d_20204333",
+        "filename": "src/com/google/gct/idea/elysium/GoogleUserModelItem.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-22T18:22:41Z",
+      "side": 1,
+      "message": "Yeah, I like what they do there. That screenshot is showing what IntelliJ displays after an exception was logged. I think that when an elysium error occurs, assuming you\u0027ve logged it, it will display the full error details there, as well as whatever you choose to display to the user in your custom UI.",
+      "parentUuid": "10307f7d_e0756b48",
+      "revId": "4e75fc53cdfebe3676285fd04be852ffabfdfa4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
