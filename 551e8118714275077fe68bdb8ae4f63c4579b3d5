@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b05413b2_b719f010",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1045657
+      },
+      "writtenOn": "2014-09-23T16:01:08Z",
+      "side": 1,
+      "message": "This assertion is wrong. For example: class StringArrayList extends ArrayList\u003cString\u003e { }",
+      "revId": "551e8118714275077fe68bdb8ae4f63c4579b3d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9081cf4e_e77340be",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1045657
+      },
+      "writtenOn": "2014-09-23T16:01:08Z",
+      "side": 1,
+      "message": "This method is annotated as returning @NotNull.",
+      "range": {
+        "startLine": 450,
+        "startChar": 43,
+        "endLine": 450,
+        "endChar": 53
+      },
+      "revId": "551e8118714275077fe68bdb8ae4f63c4579b3d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9081cf4e_0779a49c",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1045657
+      },
+      "writtenOn": "2014-09-23T16:01:08Z",
+      "side": 1,
+      "message": "Why do you need to catch and rethrow the PsiInvalidElementAccessException, only to have a LOG.error for that several levels up?",
+      "range": {
+        "startLine": 456,
+        "startChar": 16,
+        "endLine": 456,
+        "endChar": 48
+      },
+      "revId": "551e8118714275077fe68bdb8ae4f63c4579b3d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
