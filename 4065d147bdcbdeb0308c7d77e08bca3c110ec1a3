@@ -34,6 +34,24 @@
       "revId": "4065d147bdcbdeb0308c7d77e08bca3c110ec1a3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_d8823d46",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-24T20:33:31Z",
+      "side": 1,
+      "message": "I\u0027ve always operated under the rule of giving items the lowest possible scope necessary.  It removes the possibility someone else takes a dependency that you don\u0027t want",
+      "parentUuid": "d0c347c9_6d626d69",
+      "revId": "4065d147bdcbdeb0308c7d77e08bca3c110ec1a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
