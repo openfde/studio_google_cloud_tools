@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7069bba1_d99513be",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-24T19:04:33Z",
+      "side": 1,
+      "message": "Does this need to be public?",
+      "revId": "4065d147bdcbdeb0308c7d77e08bca3c110ec1a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
