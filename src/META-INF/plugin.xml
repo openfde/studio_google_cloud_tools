@@ -49,6 +49,7 @@
 
     <!-- Dom for the App Engine config file -->
     <dom.fileDescription implementation="com.google.gct.idea.appengine.dom.AppEngineWebFileDescription"/>
+    <dom.fileDescription implementation="com.google.gct.idea.appengine.dom.WebAppFileDescription"/>
 
     <implicitUsageProvider implementation="com.google.gct.idea.appengine.validation.EndpointImplicitUsageProvider"/>
 
