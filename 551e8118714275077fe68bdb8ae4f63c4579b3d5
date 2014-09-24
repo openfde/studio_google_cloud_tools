@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "907b8f5f_48b693db",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-09-24T18:26:46Z",
+      "side": 1,
+      "message": "Done in https://android-review.googlesource.com/#/c/108840/2/src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+      "parentUuid": "b05413b2_b719f010",
+      "revId": "551e8118714275077fe68bdb8ae4f63c4579b3d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9081cf4e_e77340be",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 2
@@ -42,6 +60,24 @@
     },
     {
       "key": {
+        "uuid": "907b8f5f_48cdb369",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-09-24T18:26:46Z",
+      "side": 1,
+      "message": "Ooops, this is should have been removed. The null check was added here for testing purposes when I was trying to use a VirtualFiles (that contained endpoint classes) to test the generated signatures. That is not being done anymore. Removed.",
+      "parentUuid": "9081cf4e_e77340be",
+      "revId": "551e8118714275077fe68bdb8ae4f63c4579b3d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9081cf4e_0779a49c",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 2
@@ -59,6 +95,24 @@
         "endLine": 456,
         "endChar": 48
       },
+      "revId": "551e8118714275077fe68bdb8ae4f63c4579b3d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_cd11e129",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-09-24T18:26:46Z",
+      "side": 1,
+      "message": "So that in validateRestSignatureUnique, we would not save the rest signature generated for that method in the Map\u003cString, PsiMethod\u003e restfulSignatures.",
+      "parentUuid": "9081cf4e_0779a49c",
       "revId": "551e8118714275077fe68bdb8ae4f63c4579b3d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
