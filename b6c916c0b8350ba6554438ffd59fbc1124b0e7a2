@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "907b8f5f_11a59659",
+        "filename": "google-cloud-tools.iml",
+        "patchSetId": 7
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "asking trevor",
+      "parentUuid": "7069bba1_42866891",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0c347c9_19705715",
         "filename": "login/src/META-INF/plugin.xml",
         "patchSetId": 7
@@ -30,6 +48,24 @@
       "writtenOn": "2014-09-25T20:10:46Z",
       "side": 1,
       "message": "this is surprising.",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_31b45aba",
+        "filename": "login/src/META-INF/plugin.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "oops, gotta take that out.",
+      "parentUuid": "d0c347c9_19705715",
       "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "907b8f5f_71bee299",
+        "filename": "src/META-INF/plugin.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "All their welcomescreen stuff starts with WelcomeScreen, I\u0027m not opposed to either one.  Starting with GoogleCloudTools might make more sense though.",
+      "parentUuid": "d0c347c9_b91023b8",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "907b8f5f_51b63edb",
         "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
         "patchSetId": 7
@@ -64,6 +118,24 @@
       "writtenOn": "2014-09-25T20:10:46Z",
       "side": 1,
       "message": "\u0027user to select a sample to import.\u0027",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_edc20d17",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "907b8f5f_51b63edb",
       "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "d0c347c9_9962871b",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "It\u0027s because the filtering uses a Set.  The \"samples\" Collection is just used to check existence so it shouldn\u0027t affect order.",
+      "parentUuid": "d0c347c9_99be074c",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0c347c9_d9c87fef",
         "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
         "patchSetId": 7
@@ -98,6 +188,24 @@
       "writtenOn": "2014-09-25T20:10:46Z",
       "side": 1,
       "message": "\u0027 in any of their..\u0027",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_cdcd4948",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0c347c9_d9c87fef",
       "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -144,6 +252,48 @@
     },
     {
       "key": {
+        "uuid": "907b8f5f_f19f520a",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "done SampleImportTreeManagerTest.java",
+      "parentUuid": "907b8f5f_9162868d",
+      "range": {
+        "startLine": 166,
+        "startChar": 26,
+        "endLine": 166,
+        "endChar": 27
+      },
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_d1f6ce6d",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "907b8f5f_f1975233",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7069bba1_0d31010c",
         "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
         "patchSetId": 7
@@ -155,6 +305,24 @@
       "writtenOn": "2014-09-25T20:10:46Z",
       "side": 1,
       "message": "What about extracting a boolean contains(Sample, String) or something?",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_d9451f7f",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-09-25T21:09:33Z",
+      "side": 1,
+      "message": "good idea",
+      "parentUuid": "7069bba1_0d31010c",
       "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
