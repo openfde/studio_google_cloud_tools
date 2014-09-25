@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7069bba1_42866891",
+        "filename": "google-cloud-tools.iml",
+        "patchSetId": 7
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "can we get a final version instead of the snapshot version?",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_19705715",
+        "filename": "login/src/META-INF/plugin.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "this is surprising.",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_b91023b8",
+        "filename": "src/META-INF/plugin.xml",
+        "patchSetId": 7
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "Is this a standard way for plugins to namespace into IntelliJ action namespaces? I would have assumed we\u0027d do GoogleCloudTools.WelcomeScreen...",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_51b63edb",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "\u0027user to select a sample to import.\u0027",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_99be074c",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "why did you change List to Collection? Does this mean the elements in the tree won\u0027t have a stable order?",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_d9c87fef",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "\u0027 in any of their..\u0027",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_f1975233",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "Maybe call this parameter something like \u0027query\u0027 or \u0027queryString\u0027?  A plural form param makes me expect a collection or iteration. But that could be just me.",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_0d31010c",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:10:46Z",
+      "side": 1,
+      "message": "What about extracting a boolean contains(Sample, String) or something?",
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
