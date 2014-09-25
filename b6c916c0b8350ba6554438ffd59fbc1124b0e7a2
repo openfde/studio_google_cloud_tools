@@ -121,6 +121,29 @@
     },
     {
       "key": {
+        "uuid": "907b8f5f_9162868d",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-25T20:14:00Z",
+      "side": 1,
+      "message": "oh and this looks like it would be a great candidate for a unit test.",
+      "range": {
+        "startLine": 166,
+        "startChar": 26,
+        "endLine": 166,
+        "endChar": 27
+      },
+      "revId": "b6c916c0b8350ba6554438ffd59fbc1124b0e7a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7069bba1_0d31010c",
         "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
         "patchSetId": 7
