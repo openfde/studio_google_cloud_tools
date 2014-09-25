@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0c347c9_1ed4bd7c",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-09-25T16:27:35Z",
+      "side": 1,
+      "message": "When the wizard option is selected and this updateWizardStateOnSelection method is called, I want to add the template file and template metadata to the wizard state so that the step can know how to respond when it is initialized/started.\n\nHowever, when I do this, at the beginning of the next step\u0027s init() method when I check the state for these key/value pairs, they do not exist.\n\nIs this the expected behavior or a bug?",
+      "range": {
+        "startLine": 123,
+        "startChar": 6,
+        "endLine": 124,
+        "endChar": 49
+      },
+      "revId": "85c37d59b94a70ea590bd346b1b4ea1559a76458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_e2c5bc47",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-09-25T16:27:35Z",
+      "side": 1,
+      "message": "In order to get around this issue, I had to create setters and explicitly set the key/value pairs directly on the step\u0027s state rather than this path\u0027s state. This definitely feels like more of a hack than a fix.",
+      "range": {
+        "startLine": 125,
+        "startChar": 6,
+        "endLine": 126,
+        "endChar": 33
+      },
+      "revId": "85c37d59b94a70ea590bd346b1b4ea1559a76458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_3ea09918",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-09-25T16:27:35Z",
+      "side": 1,
+      "message": "Hacky workaround... the key/value pairs need to be added directly to the step\u0027s state because for some reason the step will not be able to see any of the changes made to the path\u0027s state after the path has been initialized/started.",
+      "range": {
+        "startLine": 108,
+        "startChar": 0,
+        "endLine": 116,
+        "endChar": 3
+      },
+      "revId": "85c37d59b94a70ea590bd346b1b4ea1559a76458",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
