@@ -15,8 +15,10 @@
  */
 package com.google.gct.login.ui;
 
+import com.intellij.ui.ColorUtil;
 import com.intellij.ui.JBColor;
 import com.intellij.util.ui.UIUtil;
+import org.jetbrains.annotations.Nullable;
 
 import javax.swing.BorderFactory;
 import javax.swing.Box;
@@ -50,28 +52,28 @@ public class UsersListCellRenderer extends JComponent implements ListCellRendere
   private final static String CLOUD_LABEL_TEXT = "Open Google Developers Console";
   private final static String PLAY_LABEL_TEXT = "Open Play Developer Console";
   private final static String DEFAULT_AVATAR = "/icons/loginAvatar@2x.png";
-  private final static String GOOGLE_IMG = "/icons/google.png";
+  private final static String GOOGLE_IMG_COL = "/icons/googleColored.png";
+  private final static String GOOGLE_IMG_WHITE = "/icons/googleWhite.png";
   private final static String SIGN_IN_TEXT = "<HTML> Sign in with your Google account to start <br> adding "
     + "Cloud functionality to your <br> Android applications from Android Studio. </HTML>";
   private final static String LEARN_MORE_TEXT = "Learn more";
   private final Color LEARN_MORE_COLOR;
-  private final Color SIGN_IN_COLOR;
   private final Color ACTIVE_COLOR;
   private final Color INACTIVE_COLOR;
-  private final int PLAIN_USER_IMAGE_WIDTH = 48;
-  private final int PLAIN_USER_IMAGE_HEIGHT = 48;
-  private final int ACTIVE_USER_IMAGE_WIDTH = 96;
-  private final int ACTIVE_USER_IMAGE_HEIGHT = 96;
-  private final int GOOGLE_IMAGE_WIDTH = 96;
-  private final int GOOGLE_IMAGE_HEIGHT = 35;
-  private final int GOOGLE_IMAGE_NORTH = 18;
-  private final int GOOGLE_IMAGE_WEST = 18;
-  private final int WELCOME_LABEL_NORTH = 15;
-  private final int WELCOME_LABEL_SOUTH = 25;
-  private final int WELCOME_LABEL_EAST = 38;
-  private final int USER_LABEL_VERTICAL_STRUT = 3;
-  private final int HGAP = 10;
-  private final int VGAP = 10;
+  private static final int PLAIN_USER_IMAGE_WIDTH = 48;
+  private static final int PLAIN_USER_IMAGE_HEIGHT = 48;
+  private static final int ACTIVE_USER_IMAGE_WIDTH = 96;
+  private static final int ACTIVE_USER_IMAGE_HEIGHT = 96;
+  private static final int GOOGLE_IMAGE_WIDTH = 96;
+  private static final int GOOGLE_IMAGE_HEIGHT = 35;
+  private static final int GOOGLE_IMAGE_NORTH = 18;
+  private static final int GOOGLE_IMAGE_WEST = 18;
+  private static final int WELCOME_LABEL_NORTH = 15;
+  private static final int WELCOME_LABEL_SOUTH = 25;
+  private static final int WELCOME_LABEL_EAST = 38;
+  private static final int USER_LABEL_VERTICAL_STRUT = 3;
+  private static final int HGAP = 10;
+  private static final int VGAP = 10;
   private final int GENERAL_FONT_HEIGHT;
   private final Font NAME_FONT;
   private final Font GENERAL_FONT;
@@ -86,11 +88,10 @@ public class UsersListCellRenderer extends JComponent implements ListCellRendere
     GENERAL_FONT = new Font("Helvetica", Font.PLAIN, 13);
     MAIN_PANEL_DIMENSION = new Dimension(250, 68);
     ACTIVE_MAIN_PANEL_DIMENSION = new Dimension(250, 116);
-    SIGN_IN_COLOR = new Color(666666);
     LEARN_MORE_COLOR = new Color(666);
-
-    ACTIVE_COLOR = new Color(0xffffff);
-    INACTIVE_COLOR = new Color(0xf5f5f5);
+    Color bg = UIUtil.getTextFieldBackground();
+    ACTIVE_COLOR = UIUtil.isUnderDarcula() ? ColorUtil.shift(bg, 1.4) : new Color(0xffffff);
+    INACTIVE_COLOR = UIUtil.isUnderDarcula() ? bg : new Color(0xf5f5f5);
 
     FontMetrics fontMetrics = getFontMetrics(GENERAL_FONT);
     GENERAL_FONT_HEIGHT = fontMetrics.getHeight();
@@ -99,6 +100,7 @@ public class UsersListCellRenderer extends JComponent implements ListCellRendere
     LEARN_MORE_LABEL_DIMENSION = new Dimension(fontMetrics.stringWidth(LEARN_MORE_TEXT), GENERAL_FONT_HEIGHT);
   }
 
+  @Nullable
   @Override
   public Component getListCellRendererComponent(JList list, Object value, int index, boolean isSelected, boolean cellHasFocus) {
     if(value instanceof NoUsersListItem) {
@@ -137,7 +139,7 @@ public class UsersListCellRenderer extends JComponent implements ListCellRendere
 
     int imageWidth = calcIsSelected ? ACTIVE_USER_IMAGE_WIDTH : PLAIN_USER_IMAGE_WIDTH;
     int imageHeight = calcIsSelected ? ACTIVE_USER_IMAGE_HEIGHT : PLAIN_USER_IMAGE_HEIGHT;
-    Image scaledImage = image.getScaledInstance(imageWidth, imageHeight, java.awt.Image.SCALE_SMOOTH);
+    Image scaledImage = image.getScaledInstance(imageWidth, imageHeight, Image.SCALE_SMOOTH);
 
     JComponent textPanel;
     if (calcIsSelected) {
@@ -221,7 +223,6 @@ public class UsersListCellRenderer extends JComponent implements ListCellRendere
 
     JLabel nameLabel = new JLabel( usersListItem.getUserName());
     nameLabel.setFont(NAME_FONT);
-    nameLabel.setForeground(JBColor.BLACK);
     panel.add(nameLabel);
     panel.add(Box.createVerticalStrut(USER_LABEL_VERTICAL_STRUT));
 
@@ -281,18 +282,18 @@ public class UsersListCellRenderer extends JComponent implements ListCellRendere
     JPanel mainPanel = new JPanel();
     BoxLayout layout = new BoxLayout(mainPanel, BoxLayout.Y_AXIS);
     mainPanel.setLayout(layout);
-    mainPanel.setBackground(Color.WHITE);
+    mainPanel.setBackground(JBColor.WHITE);
     mainPanel.setBorder(BorderFactory.createEmptyBorder(0, GOOGLE_IMAGE_WEST, 0, 0));
 
-    URL url = UsersListCellRenderer.class.getResource(GOOGLE_IMG);
+    String googleIcon = UIUtil.isUnderDarcula() ? GOOGLE_IMG_WHITE : GOOGLE_IMG_COL;
+    URL url = UsersListCellRenderer.class.getResource(googleIcon);
     Image image = Toolkit.getDefaultToolkit().getImage(url);
     Image scaledImage = image.getScaledInstance(
-      GOOGLE_IMAGE_WIDTH, GOOGLE_IMAGE_HEIGHT, java.awt.Image.SCALE_SMOOTH);
+      GOOGLE_IMAGE_WIDTH, GOOGLE_IMAGE_HEIGHT, Image.SCALE_SMOOTH);
     JLabel imageLabel = new JLabel(new ImageIcon(scaledImage));
 
     JLabel signInLabel = new JLabel(SIGN_IN_TEXT);
     signInLabel.setFont(GENERAL_FONT);
-    signInLabel.setForeground(SIGN_IN_COLOR);
     Dimension textSize = signInLabel.getPreferredSize();
     signInLabel.setPreferredSize(new Dimension((int)textSize.getWidth() + WELCOME_LABEL_EAST, (int)textSize.getHeight()));
 
