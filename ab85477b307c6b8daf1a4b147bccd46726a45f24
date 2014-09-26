@@ -1,0 +1,209 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7069bba1_6d927d93",
+        "filename": "src/com/google/gct/idea/appengine/util/PsiUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "nits:\nyou can use {@code type} instead of \u003ccode\u003e, and include \u0027true\u0027 and \u0027false\u0027 literals as @code. \n\nAlso add a blank line between the Returns.. and the javadoc.\n\nFor good Google3 habits you could also remove the \u0027.\u0027 on the end of the @return javadoc description because it\u0027s considered a \u0027fragment\u0027.",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_4d6e99cc",
+        "filename": "src/com/google/gct/idea/appengine/util/PsiUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "Just curious, would this throw NPE on non PsiClassType arguments?  Why not just declare that you only accept that?",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_ebf762ee",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "I think it would be useful to explain in english what your naming resolution rules are for each operation type.",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_4d5219f4",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "I wonder if it\u0027s even worth having this assertion since the next line would always fail if it weren\u0027t true.",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_6d4fdd4a",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "leave a space between the cast and the following expression.\ne.g. (PsiClassType) returnType;",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_012c5db4",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "perhaps this should be an inspection, the type parameter should be required, since trying to generate client libs without one generates a : \"Object type T not supported\"",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_3158dab9",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "collectionResponseType",
+      "range": {
+        "startLine": 57,
+        "startChar": 41,
+        "endLine": 57,
+        "endChar": 42
+      },
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0c347c9_618f116a",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "is REMOVE an endpoint defined rest method? I don\u0027t see it in ApiMethod.HttpMethod",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_5c9d75df",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "what\u0027s the resource name used for?",
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_3cd7d184",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "would this only return null when the project doesn\u0027t have the jdk on the classpath?  Could it make sense to throw a RuntimeException here?",
+      "range": {
+        "startLine": 133,
+        "startChar": 44,
+        "endLine": 133,
+        "endChar": 97
+      },
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_5cd4957d",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T16:12:35Z",
+      "side": 1,
+      "message": "missing space. you should reformat this whole block",
+      "range": {
+        "startLine": 137,
+        "startChar": 15,
+        "endLine": 137,
+        "endChar": 16
+      },
+      "revId": "ab85477b307c6b8daf1a4b147bccd46726a45f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
