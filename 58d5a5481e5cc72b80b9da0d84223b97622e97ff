@@ -1,0 +1,7 @@
+Code-Review+2: Patrick Flynn <paflynn@google.com>
+Verified+1: Benjamin Wulfe <benwu@google.com>
+Submitted-by: Xavier Ducrohet <xav@android.com>
+Submitted-at: Fri, 26 Sep 2014 15:35:00 +0000
+Reviewed-on: https://android-review.googlesource.com/108731
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/studio-1.0-dev
