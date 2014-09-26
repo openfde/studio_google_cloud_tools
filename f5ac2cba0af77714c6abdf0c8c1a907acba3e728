@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "907b8f5f_fc1489da",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T14:15:35Z",
+      "side": 1,
+      "message": "sounds like we can get rid of this code now.",
+      "revId": "f5ac2cba0af77714c6abdf0c8c1a907acba3e728",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_bc1a0105",
+        "filename": "testSrc/com/google/gct/idea/samples/SampleImportTreeManagerTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T14:15:35Z",
+      "side": 1,
+      "message": "looks like some template javadoc",
+      "revId": "f5ac2cba0af77714c6abdf0c8c1a907acba3e728",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907b8f5f_dc1fc5f3",
+        "filename": "testSrc/com/google/gct/idea/samples/SampleImportTreeManagerTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T14:15:35Z",
+      "side": 1,
+      "message": "the preferred test method name format is test{methodName}_{condition}\n\nso more like testFilterSamples_singleWord",
+      "revId": "f5ac2cba0af77714c6abdf0c8c1a907acba3e728",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7069bba1_48abe70b",
+        "filename": "testSrc/com/google/gct/idea/samples/SampleImportTreeManagerTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-26T14:15:35Z",
+      "side": 1,
+      "message": "excellent.",
+      "revId": "f5ac2cba0af77714c6abdf0c8c1a907acba3e728",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
