@@ -308,7 +308,7 @@ public class GoogleLogin {
     users.removeActiveUser();
     uiFacade.notifyStatusIndicator();
 
-    final GoogleLoginState state = createGoogleLoginState();
+    final GoogleLoginState state = createGoogleLoginState(false);
 
     // We pass in the current project, which causes intelliJ to properly figure out the parent window.
     // This keeps the cancel dialog on top and visible.
@@ -491,7 +491,8 @@ public class GoogleLogin {
    * Creates a new instance of {@link GoogleLoginState}
    * @return a new instance of {@link GoogleLoginState}
    */
-  private GoogleLoginState createGoogleLoginState() {
+  @Nullable
+  private GoogleLoginState createGoogleLoginState(boolean initializingUsers) {
     GoogleLoginState state =
       new GoogleLoginState(
         clientInfo.getId(),
@@ -500,6 +501,13 @@ public class GoogleLogin {
         new AndroidPreferencesOAuthDataStore(),
         uiFacade,
         new AndroidLoggerFacade());
+
+    if(initializingUsers && !state.isLoggedIn()) {
+      // Logs user out if oauth scope for active user's credentials
+      // does not match the current scope
+      return null;
+    }
+
     return state;
   }
 
@@ -675,6 +683,8 @@ public class GoogleLogin {
     public void initializeUsers() {
       String activeUserString = GoogleLoginPrefs.getActiveUser();
       List<String> allUsers = GoogleLoginPrefs.getStoredUsers();
+      String removedUsers = "";
+
       for(String aUser : allUsers) {
         // Add a new user, so that loadOAuth called from the GoogleLoginState constructor
         // will be able to create a customized key to get that user's OAuth data
@@ -682,7 +692,19 @@ public class GoogleLogin {
         users.addUser(new CredentialedUser(aUser));
 
         // CredentialedUser's credentials will be updated from the persistent storage in GoogleLoginState constructor
-        GoogleLoginState delegate = createGoogleLoginState();
+        GoogleLoginState delegate = createGoogleLoginState(true);
+
+        // delegate will be null if current scopes differ from scopes with users saved auth credentials
+        if(delegate == null) {
+          removedUsers += aUser + ", ";
+          if(aUser.equals(activeUserString)) {
+            activeUserString = null;
+          }
+
+          users.removeUser(aUser);
+          continue;
+        }
+
         IGoogleLoginCompletedCallback callback = new IGoogleLoginCompletedCallback() {
           @Override
           public void onLoginCompleted() {
@@ -703,6 +725,13 @@ public class GoogleLogin {
           // Set no active user
           users.removeActiveUser();
         }
+      }
+
+      // Log removed users
+      if(!removedUsers.isEmpty()) {
+        String message = "The following user(s) had expired authentication scopes: " + removedUsers
+          + "and have been logged out.";
+        GoogleLoginUtils.showErrorDialog(message, "Google Login");
       }
     }
   }
