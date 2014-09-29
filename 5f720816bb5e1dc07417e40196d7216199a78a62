@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7069bba1_7bd1528c",
+        "filename": "login/google-login.iml",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-09-29T19:22:35Z",
+      "side": 1,
+      "message": "what does the exported with \"\" do?",
+      "revId": "5f720816bb5e1dc07417e40196d7216199a78a62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
