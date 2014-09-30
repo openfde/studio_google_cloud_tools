@@ -16,6 +16,24 @@
       "revId": "5f720816bb5e1dc07417e40196d7216199a78a62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1026bf9c_7a032177",
+        "filename": "login/google-login.iml",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-09-30T13:43:13Z",
+      "side": 1,
+      "message": "I\u0027m trying to find a doc on it -- but every instance I can find in our source has it blank.  You\u0027d think it would at least have \"true\".\nThanks Appu for fixing this.  I\u0027m going to have to remove the IDE compile and always use ANT.",
+      "parentUuid": "7069bba1_7bd1528c",
+      "revId": "5f720816bb5e1dc07417e40196d7216199a78a62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
