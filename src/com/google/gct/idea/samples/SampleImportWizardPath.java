@@ -20,6 +20,7 @@ import com.android.tools.idea.wizard.*;
 import com.appspot.gsamplesindex.samplesindex.model.Sample;
 import com.appspot.gsamplesindex.samplesindex.model.SampleCollection;
 import com.google.common.base.Strings;
+import com.google.gct.idea.util.GctBundle;
 import com.intellij.openapi.Disposable;
 import com.intellij.openapi.diagnostic.Logger;
 import com.intellij.openapi.project.Project;
@@ -78,24 +79,24 @@ public class SampleImportWizardPath extends DynamicWizardPath {
     assert !sampleDir.exists();
 
     if (!FileUtilRt.createDirectory(sampleDir)) {
-      Messages.showErrorDialog("Failed to create project directory", "Sample Import Failed");
+      Messages.showErrorDialog(GctBundle.samplesMsg("create.project.dir.failed"), GctBundle.samplesMsg("sample.import.error.title"));
       return false;
     }
     Project project = ProjectManager.getInstance().createProject(sampleName, sampleDir.getAbsolutePath());
 
-    String url = sample.getCloneUrl();
+    String url = trimSlashes(sample.getCloneUrl());
 
     NewFromGithubWizard.GithubRepoContents downloadResult = NewFromGithubWizard.downloadGithubRepo(project, url , null, null);
 
     if (downloadResult.errorMessage != null) {
       LOG.error(downloadResult.errorMessage);
-      Messages.showErrorDialog(downloadResult.errorMessage, "Sample Download Failed");
+      Messages.showErrorDialog(downloadResult.errorMessage, GctBundle.samplesMsg("sample.import.error.title"));
       return false;
     }
 
     // we don't care about the template folders (downloadResult.templateFolders), so only check if we find sampleRoots
     if (downloadResult.sampleRoots.size() == 0) {
-      Messages.showErrorDialog("Failed to find any projects in Git repository", "Sample Import Failed");
+      Messages.showErrorDialog(GctBundle.samplesMsg("git.project.dir.empty"), GctBundle.samplesMsg("sample.import.error.title"));
       return false;
     }
 
@@ -113,7 +114,8 @@ public class SampleImportWizardPath extends DynamicWizardPath {
             }
           }
           // we have a project that doesn't contain the sample root we're looking for... notify the user
-          Messages.showErrorDialog("Could not fine Sample Root '" + path + "' in Github Repo", "Sample Import Failed");
+          Messages.showErrorDialog(GctBundle.samplesMsg("git.project.missing.sample.root", path),
+                                   GctBundle.samplesMsg("sample.import.error.title"));
           return false;
         }
       }
@@ -124,7 +126,7 @@ public class SampleImportWizardPath extends DynamicWizardPath {
     }
     catch (IOException e) {
       LOG.error(e);
-      Messages.showErrorDialog("Unable to copy sample into project directory", "Sample Import Failed");
+      Messages.showErrorDialog(GctBundle.samplesMsg("copy.sample.to.project.failed"), GctBundle.samplesMsg("sample.import.error.title"));
       return false;
     }
 
