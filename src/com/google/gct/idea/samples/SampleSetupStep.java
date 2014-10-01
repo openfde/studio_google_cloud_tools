@@ -17,7 +17,7 @@ package com.google.gct.idea.samples;
 
 import com.android.tools.idea.wizard.*;
 import com.appspot.gsamplesindex.samplesindex.model.Sample;
-import com.google.api.client.repackaged.com.google.common.base.Strings;
+import com.google.gct.idea.util.GctBundle;
 import com.intellij.openapi.Disposable;
 import com.intellij.openapi.fileChooser.FileChooserDescriptorFactory;
 import com.intellij.openapi.ui.TextFieldWithBrowseButton;
@@ -50,17 +50,17 @@ public class SampleSetupStep extends DynamicWizardStepWithHeaderAndDescription {
   private TextFieldWithBrowseButton myProjectLocationField;
   private JPanel myPanel;
 
-  private static final String DEFAULT_SAMPLE_NAME = "My Imported Sample";
+  private static final String DEFAULT_SAMPLE_NAME = GctBundle.samplesMsg("sample.default.name");
 
   public SampleSetupStep(Disposable parentDisposable) {
-    super("Project Setup", "Provide information about your project", null, parentDisposable);
+    super(GctBundle.samplesMsg("sample.setup.title"), GctBundle.samplesMsg("sample.setup.subtitle"), null, parentDisposable);
     setBodyComponent(myPanel);
   }
 
   @Override
   public void init() {
     super.init();
-    myProjectLocationField.addBrowseFolderListener("Select Project Location", null, null,
+    myProjectLocationField.addBrowseFolderListener(GctBundle.samplesMsg("select.project.location"), null, null,
                                                    FileChooserDescriptorFactory.createSingleFolderDescriptor());
     String sampleName = getUniqueName(DEFAULT_SAMPLE_NAME);
     myState.put(SAMPLE_NAME, sampleName);
@@ -99,16 +99,16 @@ public class SampleSetupStep extends DynamicWizardStepWithHeaderAndDescription {
   public boolean validate() {
     String applicationName = myState.get(SAMPLE_NAME);
     if (applicationName == null || applicationName.trim().isEmpty()) {
-      setErrorHtml("Application name must be set");
+      setErrorHtml(GctBundle.samplesMsg("application.name.not.set"));
       return false;
     }
     String sampleDir = myState.get(SAMPLE_DIR);
     if (sampleDir == null || sampleDir.trim().isEmpty()) {
-      setErrorHtml("Project location must be set");
+      setErrorHtml(GctBundle.samplesMsg("project.location.not.set"));
       return false;
     }
     if (new File(sampleDir.trim()).exists()) {
-      setErrorHtml("Project directory already exists, please select an alternate location");
+      setErrorHtml(GctBundle.samplesMsg("project.directory.exists"));
       return false;
     }
     setErrorHtml("");
@@ -123,7 +123,7 @@ public class SampleSetupStep extends DynamicWizardStepWithHeaderAndDescription {
   @NotNull
   @Override
   public String getStepName() {
-    return "Setup Sample";
+    return GctBundle.samplesMsg("sample.setup.title");
   }
 
   private static class SampleNameValueDeriver extends ValueDeriver<String> {
@@ -171,6 +171,6 @@ public class SampleSetupStep extends DynamicWizardStepWithHeaderAndDescription {
   @Override
   protected JComponent getHeader() {
     return DynamicWizardStep
-      .createWizardStepHeader(WizardConstants.ANDROID_NPW_HEADER_COLOR, AndroidIcons.Wizards.NewProjectMascotGreen, "Import Sample");
+      .createWizardStepHeader(WizardConstants.ANDROID_NPW_HEADER_COLOR, AndroidIcons.Wizards.NewProjectMascotGreen, GctBundle.samplesMsg("sample.import.title"));
   }
 }
