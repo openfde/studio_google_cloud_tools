@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b052544f_58807dce",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "leading by example. You\u0027re the man.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f02f6cb3_8852bbd8",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "We should include Katie on this CL.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f02f6cb3_285d6fec",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "are we not worried about namespacing here?",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b052544f_f86eb19c",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "missing space after the \u0027,\u0027. Remind me to setup a linter on this project somehow.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b052544f_b84b9922",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "aren\u0027t these two conditions doing the same thing?",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50abd856_ceb8174f",
+        "filename": "src/com/google/gct/idea/util/GctBundle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "missingspace.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50abd856_8ec21fbb",
+        "filename": "src/com/google/gct/idea/util/GctBundle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "I wonder why jetbrains repeats this code in all their bundles.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50abd856_2eebeb39",
+        "filename": "testSrc/com/google/gct/idea/samples/SampleImportTreeManagerTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:47:42Z",
+      "side": 1,
+      "message": "going to all this trouble to sanitize their data seems like a drag. I\u0027d rather just expect the data to be right, and get them to fix it if it\u0027s not.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
