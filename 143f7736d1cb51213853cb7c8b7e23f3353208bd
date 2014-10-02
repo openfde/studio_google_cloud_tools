@@ -53,6 +53,52 @@
     },
     {
       "key": {
+        "uuid": "10632029_53e504b2",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1056088
+      },
+      "writtenOn": "2014-10-02T22:59:39Z",
+      "side": 1,
+      "message": "We should be consistent about whether subtitles have initial caps.\n\nThis subtitle doesn\u0027t use initial caps, but sample.browser.subtitle does.\n\nI don\u0027t have a preference for one approach or the other, but we should be consistent.",
+      "range": {
+        "startLine": 32,
+        "startChar": 7,
+        "endLine": 32,
+        "endChar": 12
+      },
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10632029_936b1c5e",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1056088
+      },
+      "writtenOn": "2014-10-02T22:59:39Z",
+      "side": 1,
+      "message": "alternate--not the right word.\n\nChange to either \"alternative\" or  \"different\" (in which case an -\u003e a).",
+      "range": {
+        "startLine": 37,
+        "startChar": 76,
+        "endLine": 37,
+        "endChar": 85
+      },
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b052544f_f86eb19c",
         "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
         "patchSetId": 1
