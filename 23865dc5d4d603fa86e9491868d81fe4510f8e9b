@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "f02f6cb3_882e3b30",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:56:54Z",
+      "side": 1,
+      "message": "selectedUser being null indicates that the project selector is set to queryOnExpand?  If so howo do we know that the active user is not the valid user for that project?",
+      "revId": "23865dc5d4d603fa86e9491868d81fe4510f8e9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1026bf9c_b5920a45",
         "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
         "patchSetId": 1
