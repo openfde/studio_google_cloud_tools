@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50abd856_6e9803dc",
+        "filename": "src/META-INF/plugin.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-02T15:51:26Z",
+      "side": 1,
+      "message": "Hate to revive an old decision, but is the build menu really the right place for it? Is this just here for discoverability?\n\nDid we consider a toolbar button?",
+      "revId": "c475a280403351d9858692d14f738beb37499291",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
