@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b052544f_fb2b4beb",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b052544f_58807dce",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f02f6cb3_8852bbd8",
         "filename": "resources/messages/SamplesBundle.properties",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2014-10-02T15:47:42Z",
       "side": 1,
       "message": "We should include Katie on this CL.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50abd856_279a297c",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f02f6cb3_8852bbd8",
       "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "50abd856_341c9e0d",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "The way the GctBundle loads in these messages, the namespace is actually tied to the file it\u0027s loaded from.",
+      "parentUuid": "f02f6cb3_285d6fec",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10632029_53e504b2",
         "filename": "resources/messages/SamplesBundle.properties",
         "patchSetId": 1
@@ -64,6 +118,30 @@
       "writtenOn": "2014-10-02T22:59:39Z",
       "side": 1,
       "message": "We should be consistent about whether subtitles have initial caps.\n\nThis subtitle doesn\u0027t use initial caps, but sample.browser.subtitle does.\n\nI don\u0027t have a preference for one approach or the other, but we should be consistent.",
+      "range": {
+        "startLine": 32,
+        "startChar": 7,
+        "endLine": 32,
+        "endChar": 12
+      },
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0026841_97cf6c36",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10632029_53e504b2",
       "range": {
         "startLine": 32,
         "startChar": 7,
@@ -99,6 +177,30 @@
     },
     {
       "key": {
+        "uuid": "b007b451_f631980e",
+        "filename": "resources/messages/SamplesBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10632029_936b1c5e",
+      "range": {
+        "startLine": 37,
+        "startChar": 76,
+        "endLine": 37,
+        "endChar": 85
+      },
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b052544f_f86eb19c",
         "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
         "patchSetId": 1
@@ -110,6 +212,24 @@
       "writtenOn": "2014-10-02T15:47:42Z",
       "side": 1,
       "message": "missing space after the \u0027,\u0027. Remind me to setup a linter on this project somehow.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50abd856_07912d5a",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b052544f_f86eb19c",
       "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -133,6 +253,24 @@
     },
     {
       "key": {
+        "uuid": "b052544f_3beca352",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Unfortunately isEmpty doesn\u0027t do a whitespace check",
+      "parentUuid": "b052544f_b84b9922",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50abd856_ceb8174f",
         "filename": "src/com/google/gct/idea/util/GctBundle.java",
         "patchSetId": 1
@@ -144,6 +282,24 @@
       "writtenOn": "2014-10-02T15:47:42Z",
       "side": 1,
       "message": "missingspace.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b007b451_d62e14ac",
+        "filename": "src/com/google/gct/idea/util/GctBundle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "50abd856_ceb8174f",
       "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -167,6 +323,24 @@
     },
     {
       "key": {
+        "uuid": "f02f6cb3_6ba2d10c",
+        "filename": "src/com/google/gct/idea/util/GctBundle.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "Yeah I don\u0027t know. I also am not sure if we should use a single bundle file (like Android) or the multiple ones that we have.",
+      "parentUuid": "50abd856_8ec21fbb",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50abd856_2eebeb39",
         "filename": "testSrc/com/google/gct/idea/samples/SampleImportTreeManagerTest.java",
         "patchSetId": 1
@@ -178,6 +352,24 @@
       "writtenOn": "2014-10-02T15:47:42Z",
       "side": 1,
       "message": "going to all this trouble to sanitize their data seems like a drag. I\u0027d rather just expect the data to be right, and get them to fix it if it\u0027s not.",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0026841_d7d9f402",
+        "filename": "testSrc/com/google/gct/idea/samples/SampleImportTreeManagerTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-03T17:11:17Z",
+      "side": 1,
+      "message": "I think they use camelcase on their side, so uncamelcasing for the purposes of the user we still might need to do.  I\u0027m always excessively worried about spaces but I don\u0027t think I need to be.",
+      "parentUuid": "50abd856_2eebeb39",
       "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
