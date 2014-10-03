@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50abd856_24c30766",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T14:04:04Z",
+      "side": 1,
+      "message": "can psiClasses be null?",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50abd856_c45c733c",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T14:04:04Z",
+      "side": 1,
+      "message": "indeed!  But I don\u0027t think we should have a message like this showing to the user",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b007b451_93993e0e",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T14:04:04Z",
+      "side": 1,
+      "message": "english grammar  \"is without class\"  or did you mean a pun here?\"",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0026841_14f1ba2a",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T14:04:04Z",
+      "side": 1,
+      "message": "don\u0027t get why you need the temporary, just use classType and then later assign\nclassType \u003d classType.substring(0, classType.lasIndexOf...)",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b007b451_d3a3c639",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T14:04:04Z",
+      "side": 1,
+      "message": "you are doing lastIndexOf twice",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0026841_b4df0e91",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T14:04:04Z",
+      "side": 1,
+      "message": "seems like we shouldnt continue with the operation if this happens, but we still create and open the java.",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0026841_94dc8a9d",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T14:04:04Z",
+      "side": 1,
+      "message": "string constant?",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
