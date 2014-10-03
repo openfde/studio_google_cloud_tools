@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d0026841_54d4e27c",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T13:51:04Z",
+      "side": 1,
+      "message": "not quite.  You choose whether the project selector does query on expand or a full query during construction.\n\nIf the selectedUser is null, it simply means that for whatever text is in the project selector, it cannot find an associated credentialed user given that projectid.\n\nqueryOnExpand is turned off here, so that should not be an issue.",
+      "parentUuid": "f02f6cb3_882e3b30",
+      "revId": "23865dc5d4d603fa86e9491868d81fe4510f8e9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1026bf9c_b5920a45",
         "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
         "patchSetId": 1
