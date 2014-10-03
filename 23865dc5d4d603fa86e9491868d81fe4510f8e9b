@@ -54,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "b007b451_9924bf4e",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-10-03T21:20:24Z",
+      "side": 1,
+      "message": "exactly, its a backdoor in case elysium goes down or is somehow incorrect.  It allows a user who knows what they are doing to go ahead and deploy.\nIf we hit our usage limit, this would also allow users to continue using the feature.",
+      "parentUuid": "10f88089_8ba90da0",
+      "revId": "23865dc5d4d603fa86e9491868d81fe4510f8e9b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1026bf9c_b5920a45",
         "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdateDialog.java",
         "patchSetId": 1
