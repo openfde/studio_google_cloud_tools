@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f02f6cb3_6216763f",
+        "filename": "resources/templates/HelloWorld/template.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "do we still need these? What are these?",
+      "range": {
+        "startLine": 40,
+        "startChar": 1,
+        "endLine": 40,
+        "endChar": 41
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0d5f401_e3ec6c27",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "Just a sanity check, was the null check unnecessary?",
+      "range": {
+        "startLine": 157,
+        "startChar": 19,
+        "endLine": 157,
+        "endChar": 27
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0d5f401_63f05cf6",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "We default this to a non-null value somewhere?",
+      "range": {
+        "startLine": 182,
+        "startChar": 101,
+        "endLine": 182,
+        "endChar": 112
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0d5f401_23449475",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "Might want to use StringUtil.isEmpty(...) here, I think ben had a weird dependency issue with isNullOrEmpty because we don\u0027t actually pull in the dependency when we do a ant build",
+      "range": {
+        "startLine": 98,
+        "startChar": 0,
+        "endLine": 98,
+        "endChar": 50
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0d5f401_6375bcbd",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "Is this just a \"should never happen\" situation? Or can it maybe happen and then we tell the user something is wrong?",
+      "range": {
+        "startLine": 132,
+        "startChar": 16,
+        "endLine": 132,
+        "endChar": 38
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0d5f401_2352d42c",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "I know it\u0027s the old code you\u0027re building off, but what is the \"else\" behavior here?  Does it just not patch the android module?",
+      "range": {
+        "startLine": 184,
+        "startChar": 3,
+        "endLine": 184,
+        "endChar": 5
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10116099_97a934a0",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "Do we still need this? Looks like you in-lined it somewhere?",
+      "range": {
+        "startLine": 215,
+        "startChar": 14,
+        "endLine": 215,
+        "endChar": 40
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10f88089_3fec8f52",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T21:25:58Z",
+      "side": 1,
+      "message": "Maybe we can have Katie look at the text on some of this stuff?  And you\u0027re feeling particularly adventurous, create a messages bundle for the strings in the wizard.",
+      "range": {
+        "startLine": 53,
+        "startChar": 13,
+        "endLine": 53,
+        "endChar": 44
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
