@@ -307,6 +307,24 @@
     },
     {
       "key": {
+        "uuid": "70dffc23_01394cc5",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-06T20:23:09Z",
+      "side": 1,
+      "message": "ah. I didn\u0027t realize that isEmpty accepted null. There are like, way too many different Strings/StringUtils in use around here.\n\nI guess you could use org.jetbrains.generate.tostring.util.isEmpty instead which does the exact same thing as what you\u0027re doing.\n\nOr just ignore me and leave it as is, although I would probalbly at least change the \u0027.length() \u003d\u003d 0\u0027 part to just call the String \u0027.isEmpty()\u0027 method.",
+      "parentUuid": "b0d5f401_a06eda6d",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50abd856_ceb8174f",
         "filename": "src/com/google/gct/idea/util/GctBundle.java",
         "patchSetId": 1
