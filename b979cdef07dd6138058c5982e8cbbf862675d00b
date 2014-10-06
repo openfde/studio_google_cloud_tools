@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "b007b451_ca1ae760",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T22:16:35Z",
+      "side": 1,
+      "message": "Just making sure this isn\u0027t null.  If it is, packageName.split throws a null pointer exception.\n\nAlso this is the place that you\u0027ve inlined that method (from CloudModuleUtils). Can\u0027t we just leverage what\u0027s there?",
+      "parentUuid": "70dffc23_e1c2a0bb",
+      "range": {
+        "startLine": 182,
+        "startChar": 101,
+        "endLine": 182,
+        "endChar": 112
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0d5f401_23449475",
         "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
         "patchSetId": 5
@@ -390,6 +414,30 @@
       "side": 1,
       "message": "What do you mean \"the text\"... like the UI strings?\n\nAlso does our team have a policy that we should always try to use message bundle strings or whatever? Because I agree they are nicer but I\u0027ve never done it and have not yet seen them in use...",
       "parentUuid": "10f88089_3fec8f52",
+      "range": {
+        "startLine": 53,
+        "startChar": 13,
+        "endLine": 53,
+        "endChar": 44
+      },
+      "revId": "b979cdef07dd6138058c5982e8cbbf862675d00b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b007b451_8a11ff47",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-06T22:16:35Z",
+      "side": 1,
+      "message": "Well we didn\u0027t, but I think we\u0027re trying to.  You can hold off on it.  I have something going in : https://android-review.googlesource.com/#/c/109570/2/src/com/google/gct/idea/util/GctBundle.java, but its built for multi-bundle projects. Not sure if that\u0027s the best idea, should we have multiple bundles or just a single giant bundle for our repo?",
+      "parentUuid": "70dffc23_211e48d2",
       "range": {
         "startLine": 53,
         "startChar": 13,
