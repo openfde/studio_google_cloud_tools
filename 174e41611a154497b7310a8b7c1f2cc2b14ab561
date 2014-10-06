@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f0268cf7_e7327530",
+        "filename": "src/com/google/gct/idea/samples/SampleSetupStep.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-06T17:09:26Z",
+      "side": 1,
+      "message": "Nitpick: \"asdf\" --\u003e \"* asdf\"",
+      "range": {
+        "startLine": 15,
+        "startChar": 1,
+        "endLine": 15,
+        "endChar": 5
+      },
+      "revId": "174e41611a154497b7310a8b7c1f2cc2b14ab561",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
