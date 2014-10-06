@@ -271,6 +271,24 @@
     },
     {
       "key": {
+        "uuid": "706c5c15_8bdf5d1b",
+        "filename": "src/com/google/gct/idea/samples/SampleImportTreeManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-06T13:31:20Z",
+      "side": 1,
+      "message": "couldn\u0027t you do StringUtil.isEmpty(name.trim())?\n\nshould we mark name as @NotNull?",
+      "parentUuid": "b052544f_3beca352",
+      "revId": "143f7736d1cb51213853cb7c8b7e23f3353208bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50abd856_ceb8174f",
         "filename": "src/com/google/gct/idea/util/GctBundle.java",
         "patchSetId": 1
