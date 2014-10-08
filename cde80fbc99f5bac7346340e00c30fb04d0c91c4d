@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b007b451_018b2d29",
+        "filename": "resources/templates/EndpointFromClass/root/src/main/MyEndpoint.java.ftl",
+        "patchSetId": 11
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-08T23:10:51Z",
+      "side": 1,
+      "message": "shouldn\u0027t the the style here be?\n/**\n * WARNING\n */\n\nOr are you letting a formatter take over?",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 2
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10940050_8b372d04",
+        "filename": "resources/templates/EndpointFromClass/root/src/main/ObjectifyImpl.java.ftl",
+        "patchSetId": 11
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-08T23:10:51Z",
+      "side": 1,
+      "message": "You seem to be using spaces in this file and tabs in some others?  Have we figured out the tabs vs. spaces issue in templates?",
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10bfa0c3_c734ce01",
+        "filename": "src/META-INF/plugin.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-08T23:10:51Z",
+      "side": 1,
+      "message": "\"config files\" now?",
+      "range": {
+        "startLine": 47,
+        "startChar": 32,
+        "endLine": 47,
+        "endChar": 43
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b007b451_c1176536",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-08T23:10:51Z",
+      "side": 1,
+      "message": "I understand this is probably a joke for development.  Might want to clean it up.",
+      "range": {
+        "startLine": 128,
+        "startChar": 0,
+        "endLine": 129,
+        "endChar": 59
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10bfa0c3_276bc2e4",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-08T23:10:51Z",
+      "side": 1,
+      "message": "Can you have more than 1 Id field?  Will the IDE catch that before this code runs? Should we inform the user?  Should we short-circuit here?",
+      "range": {
+        "startLine": 144,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 9
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10bfa0c3_c7ecced0",
+        "filename": "src/com/google/gct/idea/appengine/gradle/facet/AppEngineGradleFacet.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-08T23:10:51Z",
+      "side": 1,
+      "message": "Should this really be nullable? or should it be @NotNull",
+      "range": {
+        "startLine": 74,
+        "startChar": 38,
+        "endLine": 74,
+        "endChar": 47
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
