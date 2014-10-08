@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "708d3c44_37669a4a",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-08T19:27:43Z",
+      "side": 1,
+      "message": "I tried it out on a an empty .java file and it was length 0 rather than null, so I guess not.",
+      "parentUuid": "50abd856_24c30766",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50abd856_c45c733c",
         "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
         "patchSetId": 10
@@ -30,6 +48,24 @@
       "writtenOn": "2014-10-03T14:04:04Z",
       "side": 1,
       "message": "indeed!  But I don\u0027t think we should have a message like this showing to the user",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "708d3c44_978d8e91",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-08T19:27:43Z",
+      "side": 1,
+      "message": "Ha! Just making sure you were paying attention. Of course *I* would never think of having this kind of language visible to the user..",
+      "parentUuid": "50abd856_c45c733c",
       "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "d0bfc88a_066feb6c",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-08T19:27:43Z",
+      "side": 1,
+      "message": "A pun upon our codebase? Well I would never.",
+      "parentUuid": "b007b451_93993e0e",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0026841_14f1ba2a",
         "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
         "patchSetId": 10
@@ -64,6 +118,24 @@
       "writtenOn": "2014-10-03T14:04:04Z",
       "side": 1,
       "message": "don\u0027t get why you need the temporary, just use classType and then later assign\nclassType \u003d classType.substring(0, classType.lasIndexOf...)",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0b4ccdf_d4b394dd",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-08T19:27:43Z",
+      "side": 1,
+      "message": "yeah this was part of the original code. Seems like it could be simplified.",
+      "parentUuid": "d0026841_14f1ba2a",
       "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "10bfa0c3_fcb31d0b",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-08T19:27:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b007b451_d3a3c639",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0026841_b4df0e91",
         "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
         "patchSetId": 10
@@ -104,6 +194,24 @@
     },
     {
       "key": {
+        "uuid": "f0b4ccdf_34d5b0fc",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-08T19:27:43Z",
+      "side": 1,
+      "message": "I think it\u0027s OK to continue. They wanted to generate an endpoint, which we could do, we just couldn\u0027t hook it up to their web.xml for some reason. We should still partially succeed.",
+      "parentUuid": "d0026841_b4df0e91",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0026841_94dc8a9d",
         "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
         "patchSetId": 10
@@ -115,6 +223,24 @@
       "writtenOn": "2014-10-03T14:04:04Z",
       "side": 1,
       "message": "string constant?",
+      "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10bfa0c3_5c75f1bc",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-08T19:27:43Z",
+      "side": 1,
+      "message": "yeah. I\u0027m being lazy here. Gonna pull them up to constants.",
+      "parentUuid": "d0026841_94dc8a9d",
       "revId": "151c447880ce130cfa4e60b8b630176b104171ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
