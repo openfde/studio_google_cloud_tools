@@ -22,6 +22,30 @@
       "revId": "168649bdff957fb782d88412b83ed5a3c37faa79",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b007b451_8561e633",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudTemplateUtils.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-09T19:51:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b007b451_c59daecc",
+      "range": {
+        "startLine": 65,
+        "startChar": 13,
+        "endLine": 65,
+        "endChar": 14
+      },
+      "revId": "168649bdff957fb782d88412b83ed5a3c37faa79",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
