@@ -42,6 +42,24 @@
     },
     {
       "key": {
+        "uuid": "10940050_91375c04",
+        "filename": "resources/templates/EndpointFromClass/root/src/main/ObjectifyImpl.java.ftl",
+        "patchSetId": 11
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-09T17:29:39Z",
+      "side": 1,
+      "message": "I was using tabs, but now that I\u0027m reformatting at the end of the action I don\u0027t need to. I changed it to space but missed some spots. fixed.",
+      "parentUuid": "10940050_8b372d04",
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10bfa0c3_c734ce01",
         "filename": "src/META-INF/plugin.xml",
         "patchSetId": 11
@@ -53,6 +71,30 @@
       "writtenOn": "2014-10-08T23:10:51Z",
       "side": 1,
       "message": "\"config files\" now?",
+      "range": {
+        "startLine": 47,
+        "startChar": 32,
+        "endLine": 47,
+        "endChar": 43
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10bfa0c3_683e67e5",
+        "filename": "src/META-INF/plugin.xml",
+        "patchSetId": 11
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-09T17:29:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10bfa0c3_c734ce01",
       "range": {
         "startLine": 47,
         "startChar": 32,
@@ -88,6 +130,30 @@
     },
     {
       "key": {
+        "uuid": "10bfa0c3_5c5decea",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-09T17:29:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b007b451_c1176536",
+      "range": {
+        "startLine": 128,
+        "startChar": 0,
+        "endLine": 129,
+        "endChar": 59
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10bfa0c3_276bc2e4",
         "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
         "patchSetId": 11
@@ -111,6 +177,30 @@
     },
     {
       "key": {
+        "uuid": "10bfa0c3_fc45d80c",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-09T17:29:39Z",
+      "side": 1,
+      "message": "The IDE does not have any native features for Objectify.  The way I see it we\u0027re not building Objectify support into AS so if they screw up the amount of IDs they add to their entity, that\u0027s their problem. We expect one, and it makes sense to be satisfied when we find one and move on.",
+      "parentUuid": "10bfa0c3_276bc2e4",
+      "range": {
+        "startLine": 144,
+        "startChar": 8,
+        "endLine": 147,
+        "endChar": 9
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10bfa0c3_c7ecced0",
         "filename": "src/com/google/gct/idea/appengine/gradle/facet/AppEngineGradleFacet.java",
         "patchSetId": 11
@@ -122,6 +212,30 @@
       "writtenOn": "2014-10-08T23:10:51Z",
       "side": 1,
       "message": "Should this really be nullable? or should it be @NotNull",
+      "range": {
+        "startLine": 74,
+        "startChar": 38,
+        "endLine": 74,
+        "endChar": 47
+      },
+      "revId": "cde80fbc99f5bac7346340e00c30fb04d0c91c4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10bfa0c3_3cbf508b",
+        "filename": "src/com/google/gct/idea/appengine/gradle/facet/AppEngineGradleFacet.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-09T17:29:39Z",
+      "side": 1,
+      "message": "looks like it expects the filename to be nonnull. I\u0027ll change it.",
+      "parentUuid": "10bfa0c3_c7ecced0",
       "range": {
         "startLine": 74,
         "startChar": 38,
