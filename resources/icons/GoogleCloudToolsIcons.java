@@ -30,6 +30,7 @@ public final class GoogleCloudToolsIcons {
   public static final Icon CLOUD_72x64 = load("/icons/cloudPlatform_72x64.png");
   public static final Icon REFRESH = load("/icons/refresh.png");
   public static final Icon[] STEP_ICONS = findStepIcons("/icons/step_");
+  public static final Icon CLOUD_PLATFORM_LOGO_BW = load("/icons/CloudPlatformLogo_BW.png");
 
   private static Icon load(String path) {
     return IconLoader.getIcon(path, GoogleCloudToolsIcons.class);
