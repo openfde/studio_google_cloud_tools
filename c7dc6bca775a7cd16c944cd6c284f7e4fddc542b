@@ -22,6 +22,30 @@
       "revId": "c7dc6bca775a7cd16c944cd6c284f7e4fddc542b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01348da_690185a1",
+        "filename": "resources/templates/EndpointFromClass/root/src/main/MyEndpoint.java.ftl",
+        "patchSetId": 13
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-10T16:07:13Z",
+      "side": 1,
+      "message": "it\u0027s an if/else so only one of the blocks is ever printed out.",
+      "parentUuid": "900d50be_07b436f3",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 3
+      },
+      "revId": "c7dc6bca775a7cd16c944cd6c284f7e4fddc542b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
