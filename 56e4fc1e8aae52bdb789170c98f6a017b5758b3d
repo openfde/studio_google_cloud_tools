@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d01348da_89fa7985",
+        "filename": "resources/icons/GoogleCloudToolsIcons.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-10T15:20:14Z",
+      "side": 1,
+      "message": "Naming isn\u0027t really consistent here.  Intellij style for this file has been particularly weird.  Just using CamelCase with capital first letter.  Check AndroidIcons.java",
+      "range": {
+        "startLine": 31,
+        "startChar": 27,
+        "endLine": 31,
+        "endChar": 39
+      },
+      "revId": "56e4fc1e8aae52bdb789170c98f6a017b5758b3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
