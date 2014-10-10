@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "900d50be_07b436f3",
+        "filename": "resources/templates/EndpointFromClass/root/src/main/MyEndpoint.java.ftl",
+        "patchSetId": 13
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-10T15:17:02Z",
+      "side": 1,
+      "message": "Newline after this? This looks like it renders two comment blocks next to each other.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 3
+      },
+      "revId": "c7dc6bca775a7cd16c944cd6c284f7e4fddc542b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
