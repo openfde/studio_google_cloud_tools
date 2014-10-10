@@ -18,6 +18,8 @@ package com.google.gct.idea.appengine.wizard;
 import com.android.tools.idea.templates.TemplateMetadata;
 import com.android.tools.idea.wizard.*;
 import com.google.common.collect.Lists;
+import com.intellij.openapi.util.Pair;
+import icons.GoogleCloudToolsIcons;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -34,6 +36,8 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
   static final Key<String> KEY_MODULE_NAME = createKey(CloudModuleUtils.ATTR_MODULE_NAME, Scope.PATH, String.class);
   static final Key<String> KEY_PACKAGE_NAME = WizardConstants.PACKAGE_NAME_KEY;
   static final Key<String> KEY_CLIENT_MODULE_NAME = createKey("myClientModuleName", Scope.PATH, String.class);
+  @SuppressWarnings("unchecked") // Suppress warning due to casting raw type List to List<TemplateInfo>
+  static final Key<List> KEY_TEMPLATES = createKey("myTemplateInfo", Scope.WIZARD, List.class);
   static final Key<File> KEY_TEMPLATE_FILE = createKey("myTemplateFile", Scope.WIZARD, File.class);
   static final Key<TemplateMetadata> KEY_TEMPLATE_METADATA = createKey("myTemplateMetadata", Scope.WIZARD, TemplateMetadata.class);
   private static final String PATH_NAME = "New Cloud Module Path";
@@ -64,9 +68,7 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
   @Override
   public Iterable<ModuleTemplate> getModuleTemplates() {
     myModuleTemplates = Lists.newArrayList();
-    for (CloudTemplateUtils.TemplateInfo template : myTemplates) {
-      myModuleTemplates.add(new NewCloudModuleTemplate(template));
-    }
+    myModuleTemplates.add(new NewCloudModuleTemplate(myTemplates));
     return myModuleTemplates;
   }
 
@@ -92,50 +94,48 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
    * New Module wizard.
    */
   private static class NewCloudModuleTemplate implements ModuleTemplate {
-    private final String myName;
-    private final String myDescription;
-    private final File myFile;
-    private final TemplateMetadata myMetadata;
+    private final List<CloudTemplateUtils.TemplateInfo> myTemplates;
 
-    public NewCloudModuleTemplate(@NotNull CloudTemplateUtils.TemplateInfo templateInfo) {
-      myName = templateInfo.getMetadata().getTitle();
-      myDescription = templateInfo.getMetadata().getDescription();
-      myFile = templateInfo.getFile();
-      myMetadata = templateInfo.getMetadata();
+    public NewCloudModuleTemplate(@NotNull List<CloudTemplateUtils.TemplateInfo> templates) {
+      myTemplates = templates;
     }
 
     @Override
     public String getName() {
-      return myName;
+      return "AppEngine Module";
     }
 
     @Nullable
     @Override
     public String getDescription() {
-      return myDescription;
+      return null;
     }
 
     @Nullable
     @Override
     public Icon getIcon() {
-      return null;
+      return GoogleCloudToolsIcons.CLOUD_72x64;
     }
 
     @Override
     public void updateWizardStateOnSelection(ScopedStateStore state) {
-      state.put(KEY_TEMPLATE_FILE, myFile);
-      state.put(KEY_TEMPLATE_METADATA, myMetadata);
+      state.put(KEY_TEMPLATES, myTemplates);
     }
 
     @Override
     public boolean isGalleryModuleType() {
-      return false;
+      return true;
     }
 
     @Nullable
     @Override
     public FormFactorUtils.FormFactor getFormFactor() {
       return null;
+    }
+
+    @Override
+    public String toString() {
+      return getName();
     }
   }
 }
