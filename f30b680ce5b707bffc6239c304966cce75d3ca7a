@@ -16,6 +16,24 @@
       "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7030dc7e_39c08bb2",
+        "filename": "src/com/google/gct/idea/samples/SampleSetupStep.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-13T21:06:43Z",
+      "side": 1,
+      "message": "You gotta empty it, or an old validation error will stick around",
+      "parentUuid": "b00894ac_71116a73",
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
