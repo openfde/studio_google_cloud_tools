@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b00894ac_71116a73",
+        "filename": "src/com/google/gct/idea/samples/SampleSetupStep.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-13T20:56:49Z",
+      "side": 1,
+      "message": "should you be setting error html at all if there isn\u0027t any error?",
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
