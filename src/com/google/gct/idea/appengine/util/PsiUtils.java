@@ -189,4 +189,24 @@ public class PsiUtils {
       return (PsiJavaFile) psiFile;
     }
   }
+
+  /**
+   * Returns {@code true} if {@code type} is a parameterized type and {@code false} otherwise.
+   *
+   * @param type The type to be evaluated
+   * @return {@code true} if {@code type} is a parameterized type and {@code false} otherwise
+   */
+  public static boolean isParameterizedType(PsiType type) {
+    if(!(type instanceof  PsiClassType)) {
+      return false;
+    }
+
+    return Boolean.TRUE == type.accept(new PsiTypeVisitor<Boolean>() {
+      @Nullable
+      @Override
+      public Boolean visitClassType(PsiClassType classType) {
+        return classType.getParameterCount() > 0;
+      }
+    });
+  }
 }
