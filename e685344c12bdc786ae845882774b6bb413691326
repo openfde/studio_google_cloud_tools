@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7030dc7e_8a085b97",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T15:00:55Z",
+      "side": 1,
+      "message": "(Just kidding, forgot about the IllegalStateException).",
+      "parentUuid": "b00894ac_22d04204",
+      "range": {
+        "startLine": 40,
+        "startChar": 2,
+        "endLine": 40,
+        "endChar": 22
+      },
+      "revId": "e685344c12bdc786ae845882774b6bb413691326",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d01348da_831b7265",
         "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
         "patchSetId": 10
