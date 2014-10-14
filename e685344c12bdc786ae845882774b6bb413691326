@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7030dc7e_aa8997b6",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T14:44:33Z",
+      "side": 1,
+      "message": "static final",
+      "range": {
+        "startLine": 44,
+        "startChar": 2,
+        "endLine": 44,
+        "endChar": 20
+      },
+      "revId": "e685344c12bdc786ae845882774b6bb413691326",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
