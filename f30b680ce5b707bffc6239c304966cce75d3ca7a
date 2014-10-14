@@ -2,6 +2,167 @@
   "comments": [
     {
       "key": {
+        "uuid": "d01348da_237ba618",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T16:22:48Z",
+      "side": 1,
+      "message": "IMO, this should say \"Browse Source on GitHub\".\n\nCurrently it is not clear whether this link will open a new window in the Browser or open a new window in Android Studio. Users might not want to be surprised/interrupted by a new window opening in Chrome.",
+      "range": {
+        "startLine": 29,
+        "startChar": 21,
+        "endLine": 29,
+        "endChar": 34
+      },
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b00894ac_c29cc6d0",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T16:22:48Z",
+      "side": 1,
+      "message": "This method appears to be case sensitive (it will only match against \"\u003cBR/\u003e\"... not \"\u003cbr/\u003e\".",
+      "range": {
+        "startLine": 216,
+        "startChar": 18,
+        "endLine": 216,
+        "endChar": 38
+      },
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d01348da_8384929a",
+        "filename": "src/com/google/gct/idea/samples/SampleImportAction.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T16:22:48Z",
+      "side": 1,
+      "message": "private static final",
+      "range": {
+        "startLine": 40,
+        "startChar": 2,
+        "endLine": 40,
+        "endChar": 12
+      },
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7030dc7e_c542c467",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T16:22:48Z",
+      "side": 1,
+      "message": "Is throwing an exception here a mistake? \n\nIf you are going to show a dialog to the user, then why is it necessary to also throw an unchecked exception (which could potentially crash Android Studio)?",
+      "range": {
+        "startLine": 49,
+        "startChar": 6,
+        "endLine": 49,
+        "endChar": 43
+      },
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7030dc7e_653890f5",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T16:22:48Z",
+      "side": 1,
+      "message": "You don\u0027t need to call super.init() at the end of the method. It\u0027s fine to call it at the beginning as you would with any other method.",
+      "range": {
+        "startLine": 53,
+        "startChar": 4,
+        "endLine": 53,
+        "endChar": 17
+      },
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7030dc7e_251b7895",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T16:22:48Z",
+      "side": 1,
+      "message": "private static final",
+      "range": {
+        "startLine": 44,
+        "startChar": 2,
+        "endLine": 44,
+        "endChar": 10
+      },
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b00894ac_c273a611",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-14T16:22:48Z",
+      "side": 1,
+      "message": "Do you really want to log an error here? This will cause the user a \"Report to Google\" dialog box, which usually signifies that a unexpected/nearly-fatal error occurred under-the-hood.\n\nJust thought I would point this out...",
+      "range": {
+        "startLine": 127,
+        "startChar": 6,
+        "endLine": 127,
+        "endChar": 19
+      },
+      "revId": "f30b680ce5b707bffc6239c304966cce75d3ca7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b00894ac_71116a73",
         "filename": "src/com/google/gct/idea/samples/SampleSetupStep.java",
         "patchSetId": 4
