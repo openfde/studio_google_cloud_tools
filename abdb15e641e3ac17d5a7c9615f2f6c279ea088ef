@@ -25,6 +25,24 @@
     },
     {
       "key": {
+        "uuid": "1055e0ac_a36f7a1b",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-15T20:58:16Z",
+      "side": 1,
+      "message": "Removed the project parameter.",
+      "parentUuid": "9069d076_87b2868d",
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d06fc874_e911d5f7",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 1
@@ -42,6 +60,24 @@
         "endLine": 91,
         "endChar": 31
       },
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0218832_d08b5479",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-15T20:58:16Z",
+      "side": 1,
+      "message": "The RestMethod is decided by the method name in getDefaultRestMethod, so we already know at this point that the method name starts with the prefix.",
+      "parentUuid": "d06fc874_e911d5f7",
       "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -71,6 +107,24 @@
     },
     {
       "key": {
+        "uuid": "1055e0ac_035f6e68",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-15T20:58:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9069d076_479d6ef7",
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d06fc874_891619ed",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 1
@@ -88,6 +142,24 @@
         "endLine": 494,
         "endChar": 31
       },
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5072f858_fc4c35bf",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-15T20:58:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d06fc874_891619ed",
       "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
