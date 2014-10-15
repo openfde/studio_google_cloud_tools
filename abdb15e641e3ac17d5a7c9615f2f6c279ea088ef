@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9069d076_87b2868d",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1045657
+      },
+      "writtenOn": "2014-10-15T11:41:31Z",
+      "side": 1,
+      "message": "The Project parameter is redundant here; you can use method.getProject() instead.",
+      "range": {
+        "startLine": 50,
+        "startChar": 46,
+        "endLine": 50,
+        "endChar": 53
+      },
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d06fc874_e911d5f7",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1045657
+      },
+      "writtenOn": "2014-10-15T11:41:31Z",
+      "side": 1,
+      "message": "Why are you checking the length but not the actual contents? If the method name is longer than the prefix but doesn\u0027t start with it, you\u0027ll get garbage as the result here. Just use startsWith().",
+      "range": {
+        "startLine": 91,
+        "startChar": 15,
+        "endLine": 91,
+        "endChar": 31
+      },
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9069d076_479d6ef7",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1045657
+      },
+      "writtenOn": "2014-10-15T11:41:31Z",
+      "side": 1,
+      "message": "This assertion is as wrong as the one in getResourceName() that you have already removed.",
+      "range": {
+        "startLine": 171,
+        "startChar": 8,
+        "endLine": 171,
+        "endChar": 14
+      },
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d06fc874_891619ed",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1045657
+      },
+      "writtenOn": "2014-10-15T11:41:31Z",
+      "side": 1,
+      "message": "AnnotationUtil.isAnnotated(aParameter, annotation1, annotation2, annotation3)",
+      "range": {
+        "startLine": 494,
+        "startChar": 21,
+        "endLine": 494,
+        "endChar": 31
+      },
+      "revId": "abdb15e641e3ac17d5a7c9615f2f6c279ea088ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
