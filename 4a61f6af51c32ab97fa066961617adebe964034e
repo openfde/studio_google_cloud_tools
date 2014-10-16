@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7030dc7e_22c4c31b",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-16T18:13:38Z",
+      "side": 1,
+      "message": "Without overriding toString() like this, the gallery item displays the full NewCloudModuleDynamicWizardPath class name: https://screenshot.googleplex.com/r1RWdThqvu.png\n\nIn order to get it to display \"AppEngine Module\" as I want, I need to override this method and return getName(). Is this expected?",
+      "range": {
+        "startLine": 136,
+        "startChar": 4,
+        "endLine": 139,
+        "endChar": 5
+      },
+      "revId": "4a61f6af51c32ab97fa066961617adebe964034e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
