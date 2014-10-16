@@ -88,6 +88,7 @@
         <SOURCES />
       </library>
     </orderEntry>
+    <orderEntry type="module" module-name="git4idea" />
   </component>
 </module>
 
