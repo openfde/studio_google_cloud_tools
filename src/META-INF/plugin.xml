@@ -11,6 +11,7 @@
   <depends>org.jetbrains.android</depends>
   <depends>org.jetbrains.plugins.gradle</depends>
   <depends>com.google.gct.login</depends>
+  <depends>Git4Idea</depends>
 
   <application-components>
     <!-- Disable temporarily
@@ -106,6 +107,10 @@
   <extensions defaultExtensionNs="org.jetbrains.android">
     <wizardParameterFactory implementation="com.google.gct.idea.cloudsave.CloudWizardParameterFactory"/>
     <newModuleDynamicPathFactory implementation="com.google.gct.idea.appengine.wizard.NewCloudModuleDynamicWizardPathFactory"/>
+  </extensions>
+
+  <extensions defaultExtensionNs="Git4Idea">
+    <GitHttpAuthDataProvider implementation="com.google.gct.idea.git.PantheonHttpAuthDataProvider" />
   </extensions>
 
   <actions>
