@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5072f858_6f0160a1",
+        "filename": "src/com/google/gct/idea/appengine/util/PsiUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-16T18:01:39Z",
+      "side": 1,
+      "message": "don\u0027t capitalize \u0027The\u0027",
+      "revId": "f026c245837f6095584cabb939acfea5174066b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
