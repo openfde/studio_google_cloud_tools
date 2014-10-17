@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0b7b44b_30b9e851",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "can you check all your javadocs. you have a few more places that are capitalized that shouldn\u0027t be.",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0b2685b_51859461",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "@Nullable",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d06988a3_f96f371a",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "{@code method} and you\u0027re missing a \u0027.\u0027",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b05ed4fb_b84699eb",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "the overridden guessResourceName in LIST seems to repeat this exact section of code.",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b05ed4fb_784de102",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "missing space after the cast.",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b05ed4fb_b8fbf923",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "why the two methods that do the same thing?  What\u0027s the difference between an HTTP Method and a REST Method?",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b05ed4fb_58157dac",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "I didn\u0027t see anything in the endpoints docs that said you could put {} without including the param name between the brackets.  How does this work?",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b05ed4fb_d817cdb0",
+        "filename": "testData/inspections/restSignatureInspection/nonUniqueRestSignatures/src/test.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-17T18:28:55Z",
+      "side": 1,
+      "message": "I noticed there was some naming generation for non collection types that were parameterized.  Should we test that?",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
