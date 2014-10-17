@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d06988a3_7f3947c5",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0b7b44b_30b9e851",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0b2685b_51859461",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2014-10-17T18:28:55Z",
       "side": 1,
       "message": "@Nullable",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d06988a3_9fd45b01",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0b2685b_51859461",
       "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "906390c3_da17c1b0",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d06988a3_f96f371a",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b05ed4fb_b84699eb",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 3
@@ -64,6 +118,24 @@
       "writtenOn": "2014-10-17T18:28:55Z",
       "side": 1,
       "message": "the overridden guessResourceName in LIST seems to repeat this exact section of code.",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "906390c3_fa156531",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "The overriden guessResourceName in LIST only creates a non-null resource name if the type is assignable from Collection or CollectionResponses.",
+      "parentUuid": "b05ed4fb_b84699eb",
       "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "906390c3_fa1c85d7",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b05ed4fb_784de102",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b05ed4fb_b8fbf923",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 3
@@ -98,6 +188,24 @@
       "writtenOn": "2014-10-17T18:28:55Z",
       "side": 1,
       "message": "why the two methods that do the same thing?  What\u0027s the difference between an HTTP Method and a REST Method?",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "906390c3_baa4cdc1",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "Changed to just call getDefaultRestMethod(psiMethod).getHttpMethod() from getHttpMethod.",
+      "parentUuid": "b05ed4fb_b8fbf923",
       "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "906390c3_3aaa7d93",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "For the validation of the rest signatures, the param name is not used to construct the rest signature (ApiMethodConfig#getRestfulSignature). The endpoint code generate the restsignature normally then removes the param name during the validation. In this case, we don\u0027t need the rest signature for anything else other than their validation, so I don\u0027t bother adding it. However in getRestfulSignature we remove the params in {} because they could be set in the \"path\" attribute of @ApiMethod.",
+      "parentUuid": "b05ed4fb_58157dac",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b05ed4fb_d817cdb0",
         "filename": "testData/inspections/restSignatureInspection/nonUniqueRestSignatures/src/test.java",
         "patchSetId": 3
@@ -132,6 +258,24 @@
       "writtenOn": "2014-10-17T18:28:55Z",
       "side": 1,
       "message": "I noticed there was some naming generation for non collection types that were parameterized.  Should we test that?",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d06988a3_5f3c83b6",
+        "filename": "testData/inspections/restSignatureInspection/nonUniqueRestSignatures/src/test.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-17T21:23:13Z",
+      "side": 1,
+      "message": "Added methods to check that.",
+      "parentUuid": "b05ed4fb_d817cdb0",
       "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
