@@ -118,6 +118,30 @@
       "revId": "4a61f6af51c32ab97fa066961617adebe964034e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "906390c3_c60b6c15",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2014-10-20T17:56:10Z",
+      "side": 1,
+      "message": "Yeah, it\u0027s very odd.",
+      "parentUuid": "d06988a3_8e950717",
+      "range": {
+        "startLine": 136,
+        "startChar": 4,
+        "endLine": 139,
+        "endChar": 5
+      },
+      "revId": "4a61f6af51c32ab97fa066961617adebe964034e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
