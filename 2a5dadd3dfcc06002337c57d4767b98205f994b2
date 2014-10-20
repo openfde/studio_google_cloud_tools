@@ -142,6 +142,24 @@
     },
     {
       "key": {
+        "uuid": "b05ed4fb_12de7c6e",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-20T21:12:58Z",
+      "side": 1,
+      "message": "what I meant is that this block:\n        Project project;\n        try {\n          project \u003d method.getContainingFile().getProject();\n        } catch (PsiInvalidElementAccessException e) {\n          LOG.error(\"Error getting project with parameter \" + method.getText(), e);\n          return null;\n        }\n\nis duplicated.",
+      "parentUuid": "906390c3_fa156531",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b05ed4fb_784de102",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 3
