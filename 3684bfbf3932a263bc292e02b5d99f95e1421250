@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d06988a3_b1e78be6",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-21T20:25:35Z",
+      "side": 1,
+      "message": "is this a user visible string? Can you put it in Appu\u0027s new resource bundle?",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5023d88d_b948478b",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-21T20:25:35Z",
+      "side": 1,
+      "message": "I\u0027m still a bit confused by the wizard state model.  At this point, should myState have any values for these keys?",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d06988a3_4c321266",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-21T20:25:35Z",
+      "side": 1,
+      "message": "missing space before the new.",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "95f62248_45f73ea0",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-21T20:25:35Z",
+      "side": 1,
+      "message": "why does this happen here vs initializer?",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "95f62248_8292dcbb",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-21T20:25:35Z",
+      "side": 1,
+      "message": "User visible strings? Can we use the resource bundle again?",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "95f62248_6575a26f",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-10-21T20:25:35Z",
+      "side": 1,
+      "message": "Isn\u0027t the set of templates static? Why does it need to be part of the bound state?",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
