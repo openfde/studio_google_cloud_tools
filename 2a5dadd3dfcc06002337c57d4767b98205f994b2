@@ -160,6 +160,24 @@
     },
     {
       "key": {
+        "uuid": "5023d88d_4bddb9ed",
+        "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2014-10-21T15:02:22Z",
+      "side": 1,
+      "message": "Added getProject method.",
+      "parentUuid": "b05ed4fb_12de7c6e",
+      "revId": "2a5dadd3dfcc06002337c57d4767b98205f994b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b05ed4fb_784de102",
         "filename": "src/com/google/gct/idea/appengine/validation/RestSignatureInspection.java",
         "patchSetId": 3
