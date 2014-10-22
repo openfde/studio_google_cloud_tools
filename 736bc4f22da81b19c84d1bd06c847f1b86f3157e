@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3533b6f6_156f361d",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T21:27:15Z",
+      "side": 1,
+      "message": "Resource bundle? :)",
+      "range": {
+        "startLine": 346,
+        "startChar": 31,
+        "endLine": 346,
+        "endChar": 123
+      },
+      "revId": "736bc4f22da81b19c84d1bd06c847f1b86f3157e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
