@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "153072e8_54c38216",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T20:41:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7529ae84_9d846f31",
+      "range": {
+        "startLine": 40,
+        "startChar": 2,
+        "endLine": 40,
+        "endChar": 51
+      },
+      "revId": "94e0f7c78cdc786400c75786cae0300bdd33bc96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3533b6f6_555ffebb",
         "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
         "patchSetId": 12
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "3533b6f6_b5a50243",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T20:41:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3533b6f6_555ffebb",
+      "range": {
+        "startLine": 61,
+        "startChar": 2,
+        "endLine": 61,
+        "endChar": 51
+      },
+      "revId": "94e0f7c78cdc786400c75786cae0300bdd33bc96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7529ae84_1d52bf2a",
         "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
         "patchSetId": 12
@@ -59,6 +107,30 @@
       "writtenOn": "2014-10-22T20:34:58Z",
       "side": 1,
       "message": "just out of curiosity, where does this warning pop up here?",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 32
+      },
+      "revId": "94e0f7c78cdc786400c75786cae0300bdd33bc96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "153072e8_74be7e8e",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T20:41:26Z",
+      "side": 1,
+      "message": "Unchecked call to \u0027addItem(E)\u0027 as a member of raw type \u0027javax.swing.JComboBox\u0027\n\nI should update the comment though... I think I made a copy and paste error.",
+      "parentUuid": "7529ae84_1d52bf2a",
       "range": {
         "startLine": 104,
         "startChar": 0,
