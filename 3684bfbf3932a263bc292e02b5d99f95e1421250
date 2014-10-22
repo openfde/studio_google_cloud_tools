@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "7529ae84_221e76ce",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T19:31:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5023d88d_999f0b6d",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5023d88d_b948478b",
         "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
         "patchSetId": 11
@@ -160,6 +178,24 @@
     },
     {
       "key": {
+        "uuid": "7529ae84_02337a6a",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T19:31:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5023d88d_d9c8a333",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "95f62248_8292dcbb",
         "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
         "patchSetId": 11
@@ -171,6 +207,24 @@
       "writtenOn": "2014-10-21T20:25:35Z",
       "side": 1,
       "message": "User visible strings? Can we use the resource bundle again?",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3533b6f6_1515f631",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T19:31:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "95f62248_8292dcbb",
       "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -206,6 +260,24 @@
       "side": 1,
       "message": "I\u0027ll try making them static and will see what happens. Previously it was necessary that the exact template file was specified as part of the state, but it might not be anymore since there are no longer three separate wizard steps to choose from.",
       "parentUuid": "95f62248_6575a26f",
+      "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "153072e8_d407723d",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-10-22T19:31:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "95f62248_45e73e6e",
       "revId": "3684bfbf3932a263bc292e02b5d99f95e1421250",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
