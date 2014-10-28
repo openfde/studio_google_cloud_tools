@@ -27,6 +27,7 @@ import org.jetbrains.annotations.Nullable;
 
 import javax.swing.*;
 import javax.swing.border.Border;
+import javax.swing.event.DocumentListener;
 import javax.swing.plaf.basic.BasicArrowButton;
 import javax.swing.text.Document;
 import java.awt.*;
@@ -147,6 +148,10 @@ public abstract class CustomizableComboBox extends JPanel {
 
   public String getText() {
     return myTextField.getText();
+  }
+
+  public void addDocumentListener(DocumentListener listener) {
+    getTextField().getDocument().addDocumentListener(listener);
   }
 
   private void showPopup() {
