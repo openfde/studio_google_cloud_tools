@@ -15,52 +15,13 @@
  */
 package com.google.gct.idea.elysium;
 
-import com.intellij.ui.components.JBLabel;
-import com.intellij.util.ui.UIUtil;
-import icons.GoogleCloudToolsIcons;
-import icons.GoogleLoginIcons;
-
-import javax.swing.*;
-import java.awt.*;
+import com.google.gct.idea.util.GctBundle;
 
 /**
- * UI for the node that prompts for signin.
+ * UI for the node that prompts for signin in the {@link ProjectSelector}.
  */
-class ProjectSelectorGoogleLogin extends JPanel {
-  public static final int PREFERRED_HEIGHT = 150;
-
+class ProjectSelectorGoogleLogin extends BaseGoogleLoginUI {
   public ProjectSelectorGoogleLogin() {
-    this.setLayout(new GridBagLayout());
-    this.setPreferredSize(new Dimension(ProjectSelector.MIN_WIDTH, PREFERRED_HEIGHT));
-    this.setOpaque(false);
-
-    JLabel googleIcon = new JBLabel();
-
-    setBorder(BorderFactory.createEmptyBorder(10, 15, 15, 15));
-    googleIcon.setHorizontalAlignment(SwingConstants.CENTER);
-    googleIcon.setVerticalAlignment(SwingConstants.CENTER);
-    googleIcon.setOpaque(false);
-    googleIcon.setIcon(GoogleLoginIcons.GOOGLE_LOGO);
-    googleIcon.setBorder(BorderFactory.createEmptyBorder(5,0,5,0));
-    GridBagConstraints c = new GridBagConstraints();
-    c.gridx = 0;
-    c.gridy = 0;
-    c.weighty = 0;
-    this.add(googleIcon, c);
-
-    JTextArea signinText = new JTextArea();
-    signinText.setFont(UIUtil.getLabelFont());
-    signinText.setLineWrap(true);
-    signinText.setWrapStyleWord(true);
-    signinText.setOpaque(false);
-    signinText.setText("Sign in to Android Studio with your Google account to list your Google Developers Console projects.");
-    c.gridx = 0;
-    c.gridy = 1;
-    c.weighty = 1;
-    c.gridwidth = 2;
-    c.weightx = 1;
-    c.fill = GridBagConstraints.BOTH;
-    c.anchor = GridBagConstraints.CENTER;
-    this.add(signinText, c);
+    super(GctBundle.message("select.project.signin"));
   }
 }

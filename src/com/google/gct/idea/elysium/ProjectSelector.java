@@ -56,7 +56,6 @@ public class ProjectSelector extends CustomizableComboBox implements Customizabl
   private static final String EMPTY_VALUE = "";
   private static final int PREFERRED_HEIGHT = 240;
   private static final int POPUP_HEIGHTFRAMESIZE = 50;
-  public static final int MIN_WIDTH = 450;
 
   private final DefaultMutableTreeNode myModelRoot;
   private final DefaultTreeModel myTreeModel;
@@ -177,9 +176,37 @@ public class ProjectSelector extends CustomizableComboBox implements Customizabl
     return null;
   }
 
+  /**
+   * Returns the selected project's description.
+   * This has the same limitations as getSelectedUser in that it may be null even if getText represents a valid
+   * Id if queryOnExpand is true.
+   */
+  @Nullable
+  public String getProjectDescription() {
+    if (Strings.isNullOrEmpty(getText())) {
+      return null;
+    }
+
+    // Look for the selected text in the model, which will give us the login.
+    for (int i = 0; i < myModelRoot.getChildCount(); i++) {
+      TreeNode node = myModelRoot.getChildAt(i);
+      if (node instanceof GoogleUserModelItem) {
+        for (int j = 0; j < node.getChildCount(); j++) {
+          TreeNode projectNode = node.getChildAt(j);
+          if (projectNode instanceof ElysiumProjectModelItem &&
+              getText().equals(((ElysiumProjectModelItem) projectNode).getProjectId())) {
+            return ((ElysiumProjectModelItem) projectNode).getDescription();
+          }
+        }
+      }
+    }
+
+    return null;
+  }
+
   @Override
   protected int getPreferredPopupHeight() {
-    return !needsToSignIn() ? PREFERRED_HEIGHT : ProjectSelectorGoogleLogin.PREFERRED_HEIGHT + POPUP_HEIGHTFRAMESIZE;
+    return !needsToSignIn() ? PREFERRED_HEIGHT : BaseGoogleLoginUI.PREFERRED_HEIGHT + POPUP_HEIGHTFRAMESIZE;
   }
 
   @Override
@@ -214,6 +241,7 @@ public class ProjectSelector extends CustomizableComboBox implements Customizabl
     return users == null || users.isEmpty();
   }
 
+  @SuppressWarnings("AssignmentToForLoopParameter")
   private void synchronize(boolean forceUpdate) {
     // First, clear any users that went away.
 
@@ -387,7 +415,7 @@ public class ProjectSelector extends CustomizableComboBox implements Customizabl
                            (treeInset != null ? (treeInset.left + treeInset.right) : 0);
 
       preferredWidth = Math.max(preferredWidth, ProjectSelector.this.getWidth());
-      this.setPreferredSize(new Dimension(Math.max(MIN_WIDTH, preferredWidth), getPreferredPopupHeight()));
+      this.setPreferredSize(new Dimension(Math.max(BaseGoogleLoginUI.MIN_WIDTH, preferredWidth), getPreferredPopupHeight()));
 
       getBottomPane().setLayout(new BorderLayout());
       JButton synchronizeButton = new JButton();

@@ -88,6 +88,8 @@
         <SOURCES />
       </library>
     </orderEntry>
+    <orderEntry type="module" module-name="git4idea" />
+    <orderEntry type="module" module-name="vcs-impl" />
   </component>
 </module>
 
