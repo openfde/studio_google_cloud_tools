@@ -3,7 +3,7 @@
   <grid id="27dc6" binding="myRootPane" layout-manager="GridLayoutManager" row-count="6" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
     <margin top="32" left="4" bottom="32" right="4"/>
     <constraints>
-      <xy x="20" y="20" width="923" height="400"/>
+      <xy x="20" y="20" width="983" height="400"/>
     </constraints>
     <properties/>
     <border type="none"/>
