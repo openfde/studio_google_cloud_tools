@@ -1,0 +1,7 @@
+Code-Review+2: Alex Lockwood <alockwood@google.com>
+Verified+1: Salvatore Guarnieri <salguarnieri@google.com>
+Submitted-by: Patrick Flynn <paflynn@google.com>
+Submitted-at: Tue, 18 Nov 2014 18:24:34 +0000
+Reviewed-on: https://android-review.googlesource.com/115120
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/studio-1.0-dev
