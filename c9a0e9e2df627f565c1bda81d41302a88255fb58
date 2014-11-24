@@ -1,0 +1,642 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ffd1fde2_785d39c0",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "What exactly is going on here?",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 63
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_39afa777",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Will this ever happen?",
+      "range": {
+        "startLine": 89,
+        "startChar": 11,
+        "endLine": 89,
+        "endChar": 24
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_f9b04fd3",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Why is this necessary?",
+      "range": {
+        "startLine": 195,
+        "startChar": 12,
+        "endLine": 195,
+        "endChar": 51
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_584155d7",
+        "filename": "src/com/google/gct/idea/git/ChooseProjectDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Remove this? (At least that\u0027s what my intern host told me to do in my CLs last year...)",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 3
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_984edd01",
+        "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "You can also just use String#isEmpty() (for future reference).",
+      "range": {
+        "startLine": 150,
+        "startChar": 36,
+        "endLine": 150,
+        "endChar": 49
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_aa45a30f",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Logging an error will cause an error report to pop up for the user, prompting them that an unexpected error has occurred and asking them whether or not they want to report the error to Google. Is this what we want here? Just making sure.",
+      "range": {
+        "startLine": 86,
+        "startChar": 6,
+        "endLine": 86,
+        "endChar": 61
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_19c66b28",
+        "filename": "src/com/google/gct/idea/git/GCPQuickListContentProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Remove empty line.",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_d8078588",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Delete extras space.",
+      "range": {
+        "startLine": 56,
+        "startChar": 8,
+        "endLine": 56,
+        "endChar": 9
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_18fe6d11",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Delete the extra space.",
+      "range": {
+        "startLine": 62,
+        "startChar": 19,
+        "endLine": 62,
+        "endChar": 21
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_4adf57e1",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 72,
+        "startChar": 77,
+        "endLine": 72,
+        "endChar": 124
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_7898d900",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Do we want to log an error here? An error report dialog will be shown to the user.\n\nAlso is there a reason why you are logging the empty string?",
+      "range": {
+        "startLine": 80,
+        "startChar": 10,
+        "endLine": 80,
+        "endChar": 24
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_595b83f6",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Do we want to log an error here? An error report dialog will be shown to the user.\n\nAlso is there a reason why you are logging the empty string?",
+      "range": {
+        "startLine": 84,
+        "startChar": 10,
+        "endLine": 84,
+        "endChar": 24
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_8abc1f93",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Do we want to log an error here? An error report dialog will be shown to the user.",
+      "range": {
+        "startLine": 103,
+        "startChar": 10,
+        "endLine": 103,
+        "endChar": 70
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_2ae413b9",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "User email?",
+      "range": {
+        "startLine": 119,
+        "startChar": 55,
+        "endLine": 119,
+        "endChar": 63
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_6ac1fb0e",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "@NotNull?",
+      "range": {
+        "startLine": 119,
+        "startChar": 1,
+        "endLine": 121,
+        "endChar": 3
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_2acbf32e",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "To avoid this warning, maybe create a static factory method \"newInstance()\" instead?",
+      "range": {
+        "startLine": 161,
+        "startChar": 2,
+        "endLine": 161,
+        "endChar": 64
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_f94b6f21",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "\"CURRENT_CONTEXT\" --\u003e \"ourCurrentContext\"",
+      "range": {
+        "startLine": 163,
+        "startChar": 27,
+        "endLine": 163,
+        "endChar": 42
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_79eaff88",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should this be myUserEmail?",
+      "range": {
+        "startLine": 164,
+        "startChar": 19,
+        "endLine": 164,
+        "endChar": 29
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_188d0dc2",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "\"Close\" --\u003e \"close\"?\n\nAlso, what does it mean to \"close\" a context?",
+      "range": {
+        "startLine": 172,
+        "startChar": 16,
+        "endLine": 172,
+        "endChar": 21
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_0a026fa9",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should we be logging an error here?",
+      "range": {
+        "startLine": 301,
+        "startChar": 5,
+        "endLine": 301,
+        "endChar": 79
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_eafe0b3d",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Delete extra space.",
+      "range": {
+        "startLine": 303,
+        "startChar": 10,
+        "endLine": 303,
+        "endChar": 11
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_f82da903",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should we be logging an error here?",
+      "range": {
+        "startLine": 304,
+        "startChar": 6,
+        "endLine": 304,
+        "endChar": 84
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_391d6707",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Return true even if one of the exceptions occurs above?",
+      "range": {
+        "startLine": 306,
+        "startChar": 4,
+        "endLine": 306,
+        "endChar": 16
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_aa0803c5",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Do we want the user to report an error here?",
+      "range": {
+        "startLine": 397,
+        "startChar": 6,
+        "endLine": 397,
+        "endChar": 78
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_8a377f87",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 416,
+        "startChar": 24,
+        "endLine": 416,
+        "endChar": 48
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_6a3c5b69",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 458,
+        "startChar": 24,
+        "endLine": 458,
+        "endChar": 46
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f77b1c2_f9fe0f3d",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 533,
+        "startChar": 15,
+        "endLine": 533,
+        "endChar": 45
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf3f85b4_4a31978f",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-24T22:17:49Z",
+      "side": 1,
+      "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 547,
+        "startChar": 44,
+        "endLine": 547,
+        "endChar": 60
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
