@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "ff2f3db3_c29ca244",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "I suppose we could use the actual login names, but I\u0027d still would want a min size that is based on a given string for the current font.  So something like this code would remain.\n\nAre you saying you don\u0027t like the random name or you don\u0027t like that I am using a label versus a measuretext call?",
+      "parentUuid": "ff2f3db3_62f4b6e8",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 63
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_39afa777",
         "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
         "patchSetId": 1
@@ -60,6 +84,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "Will this ever happen?",
+      "range": {
+        "startLine": 89,
+        "startChar": 11,
+        "endLine": 89,
+        "endChar": 24
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_a1febe3b",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "the login method needs a @NotNull attribute.  but correct, it should not happen.",
+      "parentUuid": "1f77b1c2_39afa777",
       "range": {
         "startLine": 89,
         "startChar": 11,
@@ -118,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "ffd1fde2_e708a051",
+        "filename": "src/com/google/gct/idea/git/ChooseProjectDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "ack",
+      "parentUuid": "ffd1fde2_584155d7",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 3
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_984edd01",
         "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
         "patchSetId": 1
@@ -164,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "df343909_e108c6c6",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "it shouldnt get here with a blank name.  so its a bug and I\u0027m fine with the error report.",
+      "parentUuid": "bf3f85b4_aa45a30f",
+      "range": {
+        "startLine": 86,
+        "startChar": 6,
+        "endLine": 86,
+        "endChar": 61
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_6c0ed7da",
         "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
         "patchSetId": 1
@@ -187,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "ff2f3db3_0297aa1e",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "its a common pattern to do this sort of context in a disposable to make it easier to manage.\n\nhttp://java.dzone.com/articles/java-7-new-try-resources\n\nWe\u0027re not quite there yet with jdk 6, but same idea.",
+      "parentUuid": "ffd1fde2_6c0ed7da",
+      "range": {
+        "startLine": 99,
+        "startChar": 0,
+        "endLine": 99,
+        "endChar": 111
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_19c66b28",
         "filename": "src/com/google/gct/idea/git/GCPQuickListContentProvider.java",
         "patchSetId": 1
@@ -198,6 +318,24 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "Remove empty line.",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_07060445",
+        "filename": "src/com/google/gct/idea/git/GCPQuickListContentProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "ack",
+      "parentUuid": "1f77b1c2_19c66b28",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -261,6 +399,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 72,
+        "startChar": 77,
+        "endLine": 72,
+        "endChar": 124
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_8131fa92",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "yes, good catch thanks.",
+      "parentUuid": "bf3f85b4_4adf57e1",
       "range": {
         "startLine": 72,
         "startChar": 77,
@@ -343,6 +505,30 @@
     },
     {
       "key": {
+        "uuid": "df343909_6136768a",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "this was todo and I missed it on my pass.  thanks.\nThese should be logged as bugs because I don\u0027t see a way a user should be able to trigger this.",
+      "parentUuid": "1f77b1c2_595b83f6",
+      "range": {
+        "startLine": 84,
+        "startChar": 10,
+        "endLine": 84,
+        "endChar": 24
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf3f85b4_8abc1f93",
         "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
         "patchSetId": 1
@@ -354,6 +540,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "Do we want to log an error here? An error report dialog will be shown to the user.",
+      "range": {
+        "startLine": 103,
+        "startChar": 10,
+        "endLine": 103,
+        "endChar": 70
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_a127de53",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "i think its fine here.  it shouldn\u0027t happen unless the auth is somehow screwed up.",
+      "parentUuid": "bf3f85b4_8abc1f93",
       "range": {
         "startLine": 103,
         "startChar": 10,
@@ -400,6 +610,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "User email?",
+      "range": {
+        "startLine": 119,
+        "startChar": 55,
+        "endLine": 119,
+        "endChar": 63
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff2f3db3_42725288",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "yeah should be email and notnull",
+      "parentUuid": "bf3f85b4_2ae413b9",
       "range": {
         "startLine": 119,
         "startChar": 55,
@@ -527,6 +761,30 @@
     },
     {
       "key": {
+        "uuid": "ff2f3db3_628156d5",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "it would still need to set static data if you did static methods.  unfortunately there isn\u0027t any way to communicate state to this object because it is called via RPC, so we need to use static state.",
+      "parentUuid": "ffd1fde2_6c37b788",
+      "range": {
+        "startLine": 167,
+        "startChar": 6,
+        "endLine": 167,
+        "endChar": 37
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_188d0dc2",
         "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
         "patchSetId": 1
@@ -538,6 +796,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "\"Close\" --\u003e \"close\"?\n\nAlso, what does it mean to \"close\" a context?",
+      "range": {
+        "startLine": 172,
+        "startChar": 16,
+        "endLine": 172,
+        "endChar": 21
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_c718fc94",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "closing a context means that any further VCS operations need a project to give it proper context.",
+      "parentUuid": "ffd1fde2_188d0dc2",
       "range": {
         "startLine": 172,
         "startChar": 16,
@@ -573,6 +855,30 @@
     },
     {
       "key": {
+        "uuid": "df343909_415892d1",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "this should never happen and is a bug if it does.",
+      "parentUuid": "ffd1fde2_2c18cf16",
+      "range": {
+        "startLine": 173,
+        "startChar": 6,
+        "endLine": 175,
+        "endChar": 7
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_0c286b21",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -584,6 +890,30 @@
       "writtenOn": "2014-11-25T16:02:15Z",
       "side": 1,
       "message": "FYI, this will call Log.error(), so the user will see a \"fatal error\" crash report as a result if this ever happens. Just thought I would confirm that this is really what you want.",
+      "range": {
+        "startLine": 151,
+        "startChar": 8,
+        "endLine": 151,
+        "endChar": 85
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff2f3db3_02704a77",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "yes, should be an error.  at this point in the function a repo should have been demand created.",
+      "parentUuid": "ffd1fde2_0c286b21",
       "range": {
         "startLine": 151,
         "startChar": 8,
@@ -665,6 +995,30 @@
     },
     {
       "key": {
+        "uuid": "ff2f3db3_425b72f6",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "yeah I think thats fine",
+      "parentUuid": "ffd1fde2_f82da903",
+      "range": {
+        "startLine": 304,
+        "startChar": 6,
+        "endLine": 304,
+        "endChar": 84
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_391d6707",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -676,6 +1030,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "Return true even if one of the exceptions occurs above?",
+      "range": {
+        "startLine": 306,
+        "startChar": 4,
+        "endLine": 306,
+        "endChar": 16
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_215d8ec1",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "good one, it should return false",
+      "parentUuid": "1f77b1c2_391d6707",
       "range": {
         "startLine": 306,
         "startChar": 4,
@@ -734,6 +1112,30 @@
     },
     {
       "key": {
+        "uuid": "df343909_81629a85",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "if they know git it should be helpful.",
+      "parentUuid": "df343909_41a372bd",
+      "range": {
+        "startLine": 365,
+        "startChar": 100,
+        "endLine": 365,
+        "endChar": 119
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "df343909_e1b446f6",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -780,6 +1182,30 @@
     },
     {
       "key": {
+        "uuid": "ff2f3db3_2260eea6",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "basically, for any operation that \"should not fail\" and that we want to know about it failing should be a logged error.\n\nWe should know if this failed because it means that we have not successfully unwound the crud we added.",
+      "parentUuid": "bf3f85b4_aa0803c5",
+      "range": {
+        "startLine": 397,
+        "startChar": 6,
+        "endLine": 397,
+        "endChar": 78
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf3f85b4_8a377f87",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -791,6 +1217,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 416,
+        "startChar": 24,
+        "endLine": 416,
+        "endChar": 48
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff2f3db3_82557ac3",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "(y)",
+      "parentUuid": "bf3f85b4_8a377f87",
       "range": {
         "startLine": 416,
         "startChar": 24,
@@ -849,6 +1299,30 @@
     },
     {
       "key": {
+        "uuid": "df343909_c16b025f",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "It should give some detail about the exception.\nthough this should be a log.error instead.",
+      "parentUuid": "ffd1fde2_ec6ba75e",
+      "range": {
+        "startLine": 472,
+        "startChar": 97,
+        "endLine": 472,
+        "endChar": 109
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_6c41f7d7",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -895,6 +1369,30 @@
     },
     {
       "key": {
+        "uuid": "ffd1fde2_e73ae0e9",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "(y)",
+      "parentUuid": "1f77b1c2_f9fe0f3d",
+      "range": {
+        "startLine": 533,
+        "startChar": 15,
+        "endLine": 533,
+        "endChar": 45
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf3f85b4_4a31978f",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -906,6 +1404,30 @@
       "writtenOn": "2014-11-24T22:17:49Z",
       "side": 1,
       "message": "Should this string be added to the bundle properties?",
+      "range": {
+        "startLine": 547,
+        "startChar": 44,
+        "endLine": 547,
+        "endChar": 60
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_01768a45",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:07:27Z",
+      "side": 1,
+      "message": "(y)",
+      "parentUuid": "bf3f85b4_4a31978f",
       "range": {
         "startLine": 547,
         "startChar": 44,
