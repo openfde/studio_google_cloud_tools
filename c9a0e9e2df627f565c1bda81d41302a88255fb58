@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "df343909_2122ae18",
+        "filename": "src/META-INF/plugin.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:58:24Z",
+      "side": 1,
+      "message": "hmm will check.  we should be able to",
+      "parentUuid": "ffd1fde2_152716a9",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_55d6fe08",
         "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
         "patchSetId": 1
@@ -428,6 +446,24 @@
     },
     {
       "key": {
+        "uuid": "ffd1fde2_47888c00",
+        "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:58:24Z",
+      "side": 1,
+      "message": "no worries.  will fix",
+      "parentUuid": "ffd1fde2_98a7bd4b",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_59bce391",
         "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
         "patchSetId": 1
@@ -564,6 +600,24 @@
       "writtenOn": "2014-11-25T18:14:42Z",
       "side": 1,
       "message": "just curious where this shows up and why it has an underscore.",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_41c6d2da",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:58:24Z",
+      "side": 1,
+      "message": "the vcs submenu on the welcome screen.\n\n_ is the indicator for shortcut iirc.",
+      "parentUuid": "1f77b1c2_d9555348",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -1436,6 +1490,24 @@
     },
     {
       "key": {
+        "uuid": "ff2f3db3_c254a295",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:58:24Z",
+      "side": 1,
+      "message": "wanted a fallback anyway in case they had used origin for a different remote.",
+      "parentUuid": "ff2f3db3_827c5a59",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_4c9f53c0",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -1447,6 +1519,24 @@
       "writtenOn": "2014-11-25T18:14:42Z",
       "side": 1,
       "message": "I don\u0027t really know what the right practice is, but I do find it a bit hard to follow when the helper methods of this class also frequently interact with the UI. The responsibility I guess is shared within the class but it makes it feel very un-functional and presumably more difficult to read or test.\n\nOf course confining UI interactions to a single method doesn\u0027t sound particularly scalable or well-designed so I\u0027m not proposing that as a solution. It\u0027s just something we need to think about soon.",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_c1b9424f",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T18:58:24Z",
+      "side": 1,
+      "message": "remember that this is an action and has no direct ui.\n\nusually messagebox services are stubbed out in unit tests, so the calls you see to \"Messages.showError...\" will not actually show UI when a test runs.\n\nwithin a dialog, we definitely should encapsulate functionality into services and models for better testability.  it actually goes to the fact that we should be writing more unit tests in general.  I\u0027ll add a few here.",
+      "parentUuid": "ffd1fde2_4c9f53c0",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
