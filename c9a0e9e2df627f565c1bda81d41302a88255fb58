@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ff2f3db3_62f4b6e8",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Is there a preferred way to determine a text field\u0027s dimensions in Swing w/o using a random long name?",
+      "parentUuid": "ffd1fde2_785d39c0",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 63
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_39afa777",
         "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
         "patchSetId": 1
@@ -133,6 +157,29 @@
         "startChar": 6,
         "endLine": 86,
         "endChar": 61
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_6c0ed7da",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Is it necessary for other classes outside of PantheonHttpAuthDataProvider to know about the Context class? It seems like you could achieve the same thing with two static methods, like:\n\npublic static void setCurrentContext(String userName)\n\nand\n\npublic static void unsetCurrentContext()\n\nJust wondering, because it seems like outside classes like this one would never actually need to do anything with this object other than calling it\u0027s \"close()\" method.",
+      "range": {
+        "startLine": 99,
+        "startChar": 0,
+        "endLine": 99,
+        "endChar": 111
       },
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
@@ -249,6 +296,30 @@
     },
     {
       "key": {
+        "uuid": "df343909_e1828625",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Also, you might want to call \"Thread.currentThread().interrupt();\" too... not that this exception would ever _really_ happen or anything. :)",
+      "parentUuid": "ffd1fde2_7898d900",
+      "range": {
+        "startLine": 80,
+        "startChar": 10,
+        "endLine": 80,
+        "endChar": 24
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_595b83f6",
         "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
         "patchSetId": 1
@@ -288,6 +359,29 @@
         "startChar": 10,
         "endLine": 103,
         "endChar": 70
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_21562e1f",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "This could be simplified to one line... if you want. :)",
+      "range": {
+        "startLine": 112,
+        "startChar": 4,
+        "endLine": 116,
+        "endChar": 17
       },
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
@@ -410,6 +504,29 @@
     },
     {
       "key": {
+        "uuid": "ffd1fde2_6c37b788",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "If it is true that you never expect more than one instance to exist at a time, then maybe you are better off creating a private static Context variable in PantheonHttpAuthDataProvider instead? (See my comment in GcpCheckoutProvider or whatever).",
+      "range": {
+        "startLine": 167,
+        "startChar": 6,
+        "endLine": 167,
+        "endChar": 37
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_188d0dc2",
         "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
         "patchSetId": 1
@@ -426,6 +543,52 @@
         "startChar": 16,
         "endLine": 172,
         "endChar": 21
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_2c18cf16",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Is it possible for two different context objects to coexist at the same time? (i.e. will a context object other than \"this\" ever call this method?)",
+      "range": {
+        "startLine": 173,
+        "startChar": 6,
+        "endLine": 175,
+        "endChar": 7
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_0c286b21",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "FYI, this will call Log.error(), so the user will see a \"fatal error\" crash report as a result if this ever happens. Just thought I would confirm that this is really what you want.",
+      "range": {
+        "startLine": 151,
+        "startChar": 8,
+        "endLine": 151,
+        "endChar": 85
       },
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
@@ -525,6 +688,75 @@
     },
     {
       "key": {
+        "uuid": "df343909_a1aa3e91",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Not indented properly.",
+      "range": {
+        "startLine": 353,
+        "startChar": 38,
+        "endLine": 355,
+        "endChar": 68
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_41a372bd",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Have you confirmed that displaying the handler\u0027s standard error output will be helpful to the user?",
+      "range": {
+        "startLine": 365,
+        "startChar": 100,
+        "endLine": 365,
+        "endChar": 119
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_e1b446f6",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Have you confirmed that displaying the exception in string-form will be helpful to the user?",
+      "range": {
+        "startLine": 379,
+        "startChar": 98,
+        "endLine": 379,
+        "endChar": 110
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf3f85b4_aa0803c5",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -587,6 +819,52 @@
         "startChar": 24,
         "endLine": 458,
         "endChar": 46
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_ec6ba75e",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Have you confirmed that displaying the exception in string-form will be helpful to the user?",
+      "range": {
+        "startLine": 472,
+        "startChar": 97,
+        "endLine": 472,
+        "endChar": 109
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_6c41f7d7",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T16:02:15Z",
+      "side": 1,
+      "message": "Is there a reason why this is this necessary?",
+      "range": {
+        "startLine": 529,
+        "startChar": 4,
+        "endLine": 529,
+        "endChar": 43
       },
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
