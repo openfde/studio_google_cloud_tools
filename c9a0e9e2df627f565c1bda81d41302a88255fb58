@@ -210,6 +210,30 @@
     },
     {
       "key": {
+        "uuid": "df343909_61d5d677",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T19:06:31Z",
+      "side": 1,
+      "message": "I\u0027m basically just commenting based on my knowledge of how UI component sizing/measuring works in Android. In Android you\u0027d specify that you want the UI element to \"wrap content\" so that its size matches the exact length of the name. I guess I\u0027m wondering if there is something similar in Swing (since guessing a size based on a random long name seems strange and not very flexible, if longer names exist for example).",
+      "parentUuid": "ff2f3db3_c29ca244",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 63
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_59ff0377",
         "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
         "patchSetId": 1
@@ -457,6 +481,24 @@
       "writtenOn": "2014-11-25T18:58:24Z",
       "side": 1,
       "message": "no worries.  will fix",
+      "parentUuid": "ffd1fde2_98a7bd4b",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffd1fde2_47816cd4",
+        "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-11-25T19:06:31Z",
+      "side": 1,
+      "message": "Better yet... how about remove the javadoc all together and rename the method \"initComponents()\".\n\nAlso relevant: http://jakewharton.github.io/EffectiveOpenSource/#/impl-docs :P",
       "parentUuid": "ffd1fde2_98a7bd4b",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
