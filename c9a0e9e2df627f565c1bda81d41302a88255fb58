@@ -234,6 +234,30 @@
     },
     {
       "key": {
+        "uuid": "ffd1fde2_07f6046f",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T19:24:10Z",
+      "side": 1,
+      "message": "remember that this is a combobox where the user enters data and it has internal scrolling.\n\nI don\u0027t normally see a combobox change its size on the fly based on user input",
+      "parentUuid": "df343909_61d5d677",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 63
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_59ff0377",
         "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
         "patchSetId": 1
@@ -500,6 +524,24 @@
       "side": 1,
       "message": "Better yet... how about remove the javadoc all together and rename the method \"initComponents()\".\n\nAlso relevant: http://jakewharton.github.io/EffectiveOpenSource/#/impl-docs :P",
       "parentUuid": "ffd1fde2_98a7bd4b",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df343909_e183a660",
+        "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-11-25T19:24:10Z",
+      "side": 1,
+      "message": "like the meme :P",
+      "parentUuid": "ffd1fde2_47816cd4",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
