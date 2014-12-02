@@ -379,6 +379,30 @@
     },
     {
       "key": {
+        "uuid": "9fa641d2_4e1c7b87",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-02T21:21:32Z",
+      "side": 1,
+      "message": "it suppresses a warning that a nullref can occur in the GoogleLogin.getInstance().getActiveUser().getEmail() expresson.",
+      "parentUuid": "1f77b1c2_f9b04fd3",
+      "range": {
+        "startLine": 195,
+        "startChar": 12,
+        "endLine": 195,
+        "endChar": 51
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf3f85b4_aa6c83a5",
         "filename": "src/com/google/gct/idea/git/ChooseProjectDialog.java",
         "patchSetId": 1
@@ -471,6 +495,24 @@
       "writtenOn": "2014-11-25T18:14:42Z",
       "side": 1,
       "message": "what does this do?",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fa641d2_ce71abd2",
+        "filename": "src/com/google/gct/idea/git/ChooseProjectDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-02T21:21:32Z",
+      "side": 1,
+      "message": "its for caching dialog position/size information.  used by IJ under the covers.",
+      "parentUuid": "1f77b1c2_99bd9baa",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -639,6 +681,24 @@
     },
     {
       "key": {
+        "uuid": "3f971556_20a3b2be",
+        "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-02T21:21:32Z",
+      "side": 1,
+      "message": "https://youtrack.jetbrains.com/issue/IDEA-60343",
+      "parentUuid": "bf3f85b4_2a7893e9",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_b9d977a8",
         "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
         "patchSetId": 1
@@ -667,6 +727,24 @@
       "writtenOn": "2014-11-25T18:14:42Z",
       "side": 1,
       "message": "elysium returns project descriptions with \u0027\\s\u0027 instead of whitespace separators?",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df87d927_d8857930",
+        "filename": "src/com/google/gct/idea/git/CloneGCPDialog.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-02T21:21:32Z",
+      "side": 1,
+      "message": "its a shortcut to get rid of whitespace to generate a valid path.",
+      "parentUuid": "bf3f85b4_aa836361",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
