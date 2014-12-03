@@ -275,6 +275,24 @@
     },
     {
       "key": {
+        "uuid": "9fa641d2_f45c3ec6",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-03T16:15:33Z",
+      "side": 1,
+      "message": "also \"comobox\" --\u003e \"combobox\"",
+      "parentUuid": "1f77b1c2_59ff0377",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf3f85b4_ca96a721",
         "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
         "patchSetId": 1
@@ -391,6 +409,30 @@
       "side": 1,
       "message": "it suppresses a warning that a nullref can occur in the GoogleLogin.getInstance().getActiveUser().getEmail() expresson.",
       "parentUuid": "1f77b1c2_f9b04fd3",
+      "range": {
+        "startLine": 195,
+        "startChar": 12,
+        "endLine": 195,
+        "endChar": 51
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fa641d2_88ddd66e",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-03T16:15:33Z",
+      "side": 1,
+      "message": "BTW, according to Effective Java you should always add a comment explaining why it is safe to suppress the warning: https://drive.google.com/file/d/0B-5-QeQdT3FxamRYei1oMGFiUUk/view?usp\u003dsharing (see the beginning of page 118).",
+      "parentUuid": "9fa641d2_4e1c7b87",
       "range": {
         "startLine": 195,
         "startChar": 12,
