@@ -1467,6 +1467,30 @@
     },
     {
       "key": {
+        "uuid": "df87d927_7edb957b",
+        "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T15:12:19Z",
+      "side": 1,
+      "message": "its really the same thing as we use emails as usernames.  I think \u0027username\u0027 better captures the intent of what we want to store and the fact that its actually an email address is an implementation detail of GCP auth.",
+      "parentUuid": "1f77b1c2_79eaff88",
+      "range": {
+        "startLine": 164,
+        "startChar": 19,
+        "endLine": 164,
+        "endChar": 29
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_6c37b788",
         "filename": "src/com/google/gct/idea/git/PantheonHttpAuthDataProvider.java",
         "patchSetId": 1
