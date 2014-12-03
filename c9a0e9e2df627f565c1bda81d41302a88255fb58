@@ -867,6 +867,24 @@
     },
     {
       "key": {
+        "uuid": "df87d927_a355f648",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T14:40:05Z",
+      "side": 1,
+      "message": "because its set from a background thread\nhttps://docs.oracle.com/javase/7/docs/api/java/util/concurrent/atomic/AtomicBoolean.html",
+      "parentUuid": "ffd1fde2_2cc68f28",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffd1fde2_6c0ed7da",
         "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
         "patchSetId": 1
@@ -931,6 +949,24 @@
     },
     {
       "key": {
+        "uuid": "3f971556_fba4fb47",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T14:40:05Z",
+      "side": 1,
+      "message": "this is onsuccess of the task -- not the clone",
+      "parentUuid": "ff2f3db3_c23ae2e9",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "df343909_c17b02ad",
         "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
         "patchSetId": 1
@@ -942,6 +978,24 @@
       "writtenOn": "2014-11-25T18:14:42Z",
       "side": 1,
       "message": "if the operation was a success is it possible that the gcp user name is null?",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fa641d2_d417fae7",
+        "filename": "src/com/google/gct/idea/git/GCPCheckoutProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T14:40:05Z",
+      "side": 1,
+      "message": "actually yes, if there wasnt any contextual user and the user logged in during the clone.  Should be rare and not encountered through our current code paths",
+      "parentUuid": "df343909_c17b02ad",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
