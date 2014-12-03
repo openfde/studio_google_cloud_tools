@@ -1800,6 +1800,24 @@
     },
     {
       "key": {
+        "uuid": "9fa641d2_141d62d1",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T15:54:25Z",
+      "side": 1,
+      "message": "it means we are in a project that has multiple repo\u0027s -- not unlike our own android studio project.\nin that case, it uses extra context of the file within the project to get to the repo.",
+      "parentUuid": "df343909_61e5d6ed",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff2f3db3_e25ba63d",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -2148,6 +2166,24 @@
     },
     {
       "key": {
+        "uuid": "9fa641d2_94e3b261",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T15:54:25Z",
+      "side": 1,
+      "message": "its similar to github here, but not really possible to share code unfortunately without a lot of effort to change the underlying IJ code.",
+      "parentUuid": "ffd1fde2_277228d6",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff2f3db3_625af6f0",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -2159,6 +2195,24 @@
       "writtenOn": "2014-11-25T18:14:42Z",
       "side": 1,
       "message": "I wouldn\u0027t be sure what the return value represents just by looking at the method name.",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3f971556_bbdfd38c",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T15:54:25Z",
+      "side": 1,
+      "message": "i think its more important to communicate what the method does rather than the fact it returns success or not.\n\nA lot of methods return success via a boolean, so I don\u0027t think this is an antipattern",
+      "parentUuid": "ff2f3db3_625af6f0",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -2322,6 +2376,30 @@
     },
     {
       "key": {
+        "uuid": "9fa641d2_34daa69c",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T15:54:25Z",
+      "side": 1,
+      "message": "gets rid of IJ warnings about nulls -- specifically about passing nulls to the super class constructor that are not annotated.  they are not annotated in IJ code.",
+      "parentUuid": "ffd1fde2_6c41f7d7",
+      "range": {
+        "startLine": 529,
+        "startChar": 4,
+        "endLine": 529,
+        "endChar": 43
+      },
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f77b1c2_f9fe0f3d",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 1
@@ -2427,6 +2505,24 @@
       "writtenOn": "2014-11-25T18:14:42Z",
       "side": 1,
       "message": "this class is muy grande.",
+      "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df87d927_9e7be9ad",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 575,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-03T15:54:25Z",
+      "side": 1,
+      "message": "if you think 500 lines is big you\u0027ve been writing too much javascript... ;)",
+      "parentUuid": "ff2f3db3_820e1a25",
       "revId": "c9a0e9e2df627f565c1bda81d41302a88255fb58",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
