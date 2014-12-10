@@ -253,6 +253,7 @@ public class SampleBrowserStep extends DynamicWizardStepWithHeaderAndDescription
       for (Screenshot screenshot : sample.getScreenshots()) {
         try {
           imagePage.addImage(new URL(screenshot.getLink()), null);
+          imagePage.newline();
         }
         catch (MalformedURLException e) {
           // don't add image otherwise

@@ -23,6 +23,7 @@ import com.intellij.openapi.options.ConfigurationException;
 import com.intellij.openapi.options.SettingsEditor;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.ui.TextFieldWithBrowseButton;
+import com.intellij.openapi.util.text.StringUtil;
 import org.jetbrains.annotations.NotNull;
 
 import javax.swing.JCheckBox;
@@ -76,6 +77,7 @@ public class AppEngineRunConfigurationSettingsEditor extends SettingsEditor<AppE
     myServerAddressField.setEditable(!isSync);
     myServerPortField.setEditable(!isSync);
     myAppEngineSdkField.setEditable(!isSync);
+    myVmArgsField.setEditable(!isSync);
   }
 
   // Syncs a run configuration with information from build.gradle via the App Engine Gradle facet
@@ -92,6 +94,7 @@ public class AppEngineRunConfigurationSettingsEditor extends SettingsEditor<AppE
         myServerAddressField.setText(model.HTTP_ADDRESS);
         myAppEngineSdkField.setText(model.APPENGINE_SDKROOT);
         myWarPathField.setText(model.WAR_DIR);
+        myVmArgsField.setText(model.jvmFlagsAsString());
       }
     }
   }
