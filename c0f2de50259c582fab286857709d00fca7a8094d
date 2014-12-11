@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c49c6e86_241b9c10",
+        "filename": "src/com/google/gct/idea/appengine/gradle/facet/AppEngineConfigurationProperties.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-12-11T16:02:36Z",
+      "side": 1,
+      "message": "why not just getJvmFlags?",
+      "revId": "c0f2de50259c582fab286857709d00fca7a8094d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
