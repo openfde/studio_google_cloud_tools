@@ -1,0 +1,9 @@
+Code-Review+1: Tor Norbye <tnorbye@google.com>
+Verified+1: Tor Norbye <tnorbye@google.com>
+Code-Review+2: Siva Velusamy <vsiva@google.com>
+Code-Review+2: Appu Goundan <appu@google.com>
+Submitted-by: Appu Goundan <appu@google.com>
+Submitted-at: Fri, 12 Dec 2014 18:44:56 +0000
+Reviewed-on: https://android-review.googlesource.com/119054
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/studio-1.1-dev
