@@ -2,6 +2,98 @@
   "comments": [
     {
       "key": {
+        "uuid": "61df3424_1e7fedd5",
+        "filename": "src/com/google/gct/idea/elysium/BaseGoogleLoginUI.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Unnecessary \"this\" reference.",
+      "range": {
+        "startLine": 35,
+        "startChar": 4,
+        "endLine": 37,
+        "endChar": 26
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "810c2879_75eda017",
+        "filename": "src/com/google/gct/idea/elysium/BaseGoogleLoginUI.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Unnecessary \"this\" reference.",
+      "range": {
+        "startLine": 51,
+        "startChar": 4,
+        "endLine": 51,
+        "endChar": 8
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_f80fc99e",
+        "filename": "src/com/google/gct/idea/elysium/BaseGoogleLoginUI.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Unnecessary \"this\" reference.",
+      "range": {
+        "startLine": 66,
+        "startChar": 4,
+        "endLine": 66,
+        "endChar": 8
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_f871897b",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Is there a Jetbrains equivalent annotation that we should be using instead?",
+      "range": {
+        "startLine": 18,
+        "startChar": 7,
+        "endLine": 18,
+        "endChar": 30
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "812508f1_67ddf2ed",
         "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
         "patchSetId": 3
@@ -19,6 +111,414 @@
     },
     {
       "key": {
+        "uuid": "e1fde473_d86e4597",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "As our plugin code grows in size, maybe we should start to think about creating more specific message names (e.g. preface the name with the package name like elysium.select.user.continue, or something). Just an idea to think about in the future.",
+      "range": {
+        "startLine": 59,
+        "startChar": 39,
+        "endLine": 59,
+        "endChar": 59
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_5eb6d580",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Can this method really return null?",
+      "range": {
+        "startLine": 68,
+        "startChar": 3,
+        "endLine": 68,
+        "endChar": 11
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_7ebb9165",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "If this method can return null, it seems confusing that it can also potentially return the empty string. Normally you would either expect one or the other, but not both.",
+      "range": {
+        "startLine": 73,
+        "startChar": 86,
+        "endLine": 73,
+        "endChar": 88
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_18e8cd87",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "@NotNull?",
+      "range": {
+        "startLine": 77,
+        "startChar": 30,
+        "endLine": 77,
+        "endChar": 49
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_1e952dd1",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Unnecessary \"this\" reference?",
+      "range": {
+        "startLine": 145,
+        "startChar": 6,
+        "endLine": 145,
+        "endChar": 11
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_3e9ae9ff",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Unnecessary \"this\" reference?",
+      "range": {
+        "startLine": 146,
+        "startChar": 6,
+        "endLine": 146,
+        "endChar": 11
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_b8fb814b",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Unnecessary \"this\" reference.",
+      "range": {
+        "startLine": 186,
+        "startChar": 6,
+        "endLine": 186,
+        "endChar": 11
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_be85199c",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "I think this line is over 140 characters?",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_98f83d50",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "private?",
+      "range": {
+        "startLine": 236,
+        "startChar": 4,
+        "endLine": 236,
+        "endChar": 21
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "810c2879_f2d6c67e",
+        "filename": "src/com/google/gct/idea/elysium/UserSelector.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "2 spaces --\u003e 1 space",
+      "range": {
+        "startLine": 236,
+        "startChar": 21,
+        "endLine": 236,
+        "endChar": 23
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_5846d5f1",
+        "filename": "src/com/google/gct/idea/git/CloneGcpDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "@NotNull?",
+      "range": {
+        "startLine": 77,
+        "startChar": 2,
+        "endLine": 77,
+        "endChar": 8
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_7e1ab1de",
+        "filename": "src/com/google/gct/idea/git/CloneGcpDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "@NotNull?",
+      "range": {
+        "startLine": 81,
+        "startChar": 2,
+        "endLine": 81,
+        "endChar": 8
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_d85125a7",
+        "filename": "src/com/google/gct/idea/git/GcpCheckoutProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Missing a space.",
+      "range": {
+        "startLine": 93,
+        "startChar": 73,
+        "endLine": 93,
+        "endChar": 74
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_be2b59e8",
+        "filename": "src/com/google/gct/idea/git/GcpCheckoutProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Should any of these also be annotated?",
+      "range": {
+        "startLine": 94,
+        "startChar": 20,
+        "endLine": 94,
+        "endChar": 111
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_5eca55dd",
+        "filename": "src/com/google/gct/idea/git/GcpHttpAuthDataProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Should this be in a GctBundle? Just wondering...",
+      "range": {
+        "startLine": 119,
+        "startChar": 67,
+        "endLine": 119,
+        "endChar": 81
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_9eb3fd6c",
+        "filename": "src/com/google/gct/idea/git/GcpHttpAuthDataProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Methods should start with lowercase letters. \"create()\"",
+      "range": {
+        "startLine": 202,
+        "startChar": 26,
+        "endLine": 202,
+        "endChar": 32
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_989cbd00",
+        "filename": "src/com/google/gct/idea/git/GcpHttpAuthDataProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Methods should start with lowercase letters. \"close()\"",
+      "range": {
+        "startLine": 209,
+        "startChar": 16,
+        "endLine": 209,
+        "endChar": 21
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_f8a98918",
+        "filename": "src/com/google/gct/idea/git/GcpHttpAuthDataProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Will this ever _not_ be true?",
+      "range": {
+        "startLine": 210,
+        "startChar": 6,
+        "endLine": 210,
+        "endChar": 38
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a1d5ac01_e9f0cd70",
         "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
         "patchSetId": 3
@@ -30,6 +530,98 @@
       "writtenOn": "2014-12-17T20:16:58Z",
       "side": 1,
       "message": "what if this root isn\u0027t the project root?",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "810c2879_324deebe",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "To keep things consistent with the rest of the cloud tools plugin, I would put the annotation before the \"final\" declaration (same with the others below).",
+      "range": {
+        "startLine": 299,
+        "startChar": 34,
+        "endLine": 299,
+        "endChar": 48
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1fde473_f8822990",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Could be better to make this a \"private static final\" constant... this might be considered a \"magic number\" by some.",
+      "range": {
+        "startLine": 541,
+        "startChar": 29,
+        "endLine": 541,
+        "endChar": 33
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "810c2879_d5e44c3a",
+        "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "CACHE_KEY",
+      "range": {
+        "startLine": 59,
+        "startChar": 30,
+        "endLine": 59,
+        "endChar": 38
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "810c2879_15f894d9",
+        "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Is there a reason why these aren\u0027t private?",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 63,
+        "endChar": 24
+      },
       "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -70,6 +662,24 @@
     },
     {
       "key": {
+        "uuid": "61df3424_9ea93dec",
+        "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "No, since myDialogShown is an instance variable. :)",
+      "parentUuid": "a1d5ac01_c9e949ba",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "812508f1_4d460df2",
         "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
         "patchSetId": 3
@@ -81,6 +691,29 @@
       "writtenOn": "2014-12-17T20:16:58Z",
       "side": 1,
       "message": "looks like you have an extra blank space before the test..",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61df3424_bea6f918",
+        "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1053298
+      },
+      "writtenOn": "2014-12-17T22:05:33Z",
+      "side": 1,
+      "message": "Two newline characters.",
+      "range": {
+        "startLine": 112,
+        "startChar": 0,
+        "endLine": 112,
+        "endChar": 0
+      },
       "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
