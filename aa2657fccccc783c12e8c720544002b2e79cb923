@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "812508f1_67ddf2ed",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-12-17T20:16:58Z",
+      "side": 1,
+      "message": "Could you add a comment here explaining what you\u0027re doing?",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a1d5ac01_e9f0cd70",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-12-17T20:16:58Z",
+      "side": 1,
+      "message": "what if this root isn\u0027t the project root?",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "81da6831_c5020e7a",
+        "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-12-17T20:16:58Z",
+      "side": 1,
+      "message": "missing space after the ,",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a1d5ac01_c9e949ba",
+        "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-12-17T20:16:58Z",
+      "side": 1,
+      "message": "my brain is always going to be outwitted by the compiler, but shouldn\u0027t myDialogShown have to be final to be accessed from inside this anonymous class?",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "812508f1_4d460df2",
+        "filename": "testSrc/com/google/gct/idea/git/GcpHttpAuthProviderTest.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2014-12-17T20:16:58Z",
+      "side": 1,
+      "message": "looks like you have an extra blank space before the test..",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
