@@ -94,6 +94,30 @@
     },
     {
       "key": {
+        "uuid": "41ff90b8_483c7fb2",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-19T15:38:17Z",
+      "side": 1,
+      "message": "good catch",
+      "parentUuid": "e1fde473_f871897b",
+      "range": {
+        "startLine": 18,
+        "startChar": 7,
+        "endLine": 18,
+        "endChar": 30
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "812508f1_67ddf2ed",
         "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
         "patchSetId": 3
@@ -111,6 +135,24 @@
     },
     {
       "key": {
+        "uuid": "c138e05e_c172c202",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-19T15:38:17Z",
+      "side": 1,
+      "message": "The window was sized to content, but I got what I wanted by bumping up the preferred window size slightly and removed this.",
+      "parentUuid": "812508f1_67ddf2ed",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e1fde473_d86e4597",
         "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
         "patchSetId": 3
@@ -122,6 +164,30 @@
       "writtenOn": "2014-12-17T22:05:33Z",
       "side": 1,
       "message": "As our plugin code grows in size, maybe we should start to think about creating more specific message names (e.g. preface the name with the package name like elysium.select.user.continue, or something). Just an idea to think about in the future.",
+      "range": {
+        "startLine": 59,
+        "startChar": 39,
+        "endLine": 59,
+        "endChar": 59
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c138e05e_a16d3e21",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-19T15:38:17Z",
+      "side": 1,
+      "message": "good point will do a renaming in my next change",
+      "parentUuid": "e1fde473_d86e4597",
       "range": {
         "startLine": 59,
         "startChar": 39,
@@ -168,6 +234,30 @@
       "writtenOn": "2014-12-17T22:05:33Z",
       "side": 1,
       "message": "If this method can return null, it seems confusing that it can also potentially return the empty string. Normally you would either expect one or the other, but not both.",
+      "range": {
+        "startLine": 73,
+        "startChar": 86,
+        "endLine": 73,
+        "endChar": 88
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "810d08be_aa7d2f53",
+        "filename": "src/com/google/gct/idea/elysium/SelectUserDialog.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-19T15:38:17Z",
+      "side": 1,
+      "message": "null and empty string really should be the same thing from the annotation pov, but yeah you are right.  I fixed this.",
+      "parentUuid": "61df3424_7ebb9165",
       "range": {
         "startLine": 73,
         "startChar": 86,
@@ -450,6 +540,30 @@
     },
     {
       "key": {
+        "uuid": "810d08be_6ace1740",
+        "filename": "src/com/google/gct/idea/git/GcpHttpAuthDataProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-19T15:38:17Z",
+      "side": 1,
+      "message": "No, its a string constant used for auth that shouldnt be localized.",
+      "parentUuid": "61df3424_5eca55dd",
+      "range": {
+        "startLine": 119,
+        "startChar": 67,
+        "endLine": 119,
+        "endChar": 81
+      },
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "61df3424_9eb3fd6c",
         "filename": "src/com/google/gct/idea/git/GcpHttpAuthDataProvider.java",
         "patchSetId": 3
@@ -530,6 +644,24 @@
       "writtenOn": "2014-12-17T20:16:58Z",
       "side": 1,
       "message": "what if this root isn\u0027t the project root?",
+      "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c138e05e_81559a4d",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2014-12-19T15:38:17Z",
+      "side": 1,
+      "message": "then we will just be adding a remote to that git repo.  This could actually be a decent workaround for someone who wants to split up their project to multiple repos.  \nThey precreate the git repro structure they want and then separately do the upload to google.  They would need to manage the checkout part themselves and stitch them back together however.",
+      "parentUuid": "a1d5ac01_e9f0cd70",
       "revId": "aa2657fccccc783c12e8c720544002b2e79cb923",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
