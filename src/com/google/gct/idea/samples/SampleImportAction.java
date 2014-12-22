@@ -15,6 +15,7 @@
  */
 package com.google.gct.idea.samples;
 
+import com.android.tools.idea.stats.UsageTracker;
 import com.appspot.gsamplesindex.samplesindex.SamplesIndex;
 import com.appspot.gsamplesindex.samplesindex.model.SampleCollection;
 import com.google.api.client.http.javanet.NetHttpTransport;
@@ -67,6 +68,7 @@ public class SampleImportAction extends AnAction {
       return;
     }
 
+    UsageTracker.getInstance().trackEvent("com.google.cloud.tools", "samples.browse", null, null);
     SampleImportWizard wizard = new SampleImportWizard(null, sampleList.get());
     wizard.show();
   }
