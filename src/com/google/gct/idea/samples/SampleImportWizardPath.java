@@ -16,6 +16,7 @@
 package com.google.gct.idea.samples;
 
 import com.android.tools.idea.gradle.project.GradleProjectImporter;
+import com.android.tools.idea.stats.UsageTracker;
 import com.android.tools.idea.wizard.*;
 import com.appspot.gsamplesindex.samplesindex.model.Sample;
 import com.appspot.gsamplesindex.samplesindex.model.SampleCollection;
@@ -129,6 +130,7 @@ public class SampleImportWizardPath extends DynamicWizardPath {
       return false;
     }
 
+    UsageTracker.getInstance().trackEvent("com.google.cloud.tools", "sample.import", sampleName, null);
     GradleProjectImporter.getInstance().importProject(project.getBaseDir());
     // TODO : display the correct starting file for users
     return true;
