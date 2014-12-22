@@ -21,6 +21,7 @@ import com.android.tools.idea.gradle.parser.Dependency;
 import com.android.tools.idea.gradle.parser.GradleBuildFile;
 import com.android.tools.idea.gradle.project.GradleProjectImporter;
 import com.android.tools.idea.gradle.util.GradleUtil;
+import com.android.tools.idea.stats.StudioFeatureTracker;
 import com.android.tools.idea.templates.Parameter;
 import com.android.tools.idea.templates.Template;
 import com.android.tools.idea.templates.TemplateMetadata;
@@ -112,6 +113,7 @@ public class NewEndpointFromClassAction extends AnAction {
 
   @Override
   public void actionPerformed(AnActionEvent e) {
+    StudioFeatureTracker.getInstance().triggerFeatureUsed("com.google.appengine","new.endpoint", null, null, false);
     PsiJavaFile psiJavaFile = PsiUtils.getPsiJavaFileFromContext(e);
     Project project = e.getProject();
     Module module = e.getData(LangDataKeys.MODULE);
