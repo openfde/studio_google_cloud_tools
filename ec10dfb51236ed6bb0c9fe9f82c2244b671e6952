@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4e26ddb6_76c9e6bb",
+        "filename": "src/com/google/gct/idea/git/GcpCheckoutProvider.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-06T21:17:58Z",
+      "side": 1,
+      "message": "what about project, destinationParent, and directoryName?  I\u0027m starting to wonder whether what our policy is for private methods using these annotations. Seems like we should either always use them or never use them.",
+      "revId": "ec10dfb51236ed6bb0c9fe9f82c2244b671e6952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
