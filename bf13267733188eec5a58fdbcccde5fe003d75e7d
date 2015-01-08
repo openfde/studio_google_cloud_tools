@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2ee9a9cf_02494e2d",
+        "filename": "src/com/google/gct/idea/git/GcpCheckoutProvider.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-01-08T19:22:47Z",
+      "side": 1,
+      "message": "notnulls",
+      "revId": "bf13267733188eec5a58fdbcccde5fe003d75e7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ee6a5ff_a15a5a79",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-01-08T19:22:47Z",
+      "side": 1,
+      "message": "new icon",
+      "revId": "bf13267733188eec5a58fdbcccde5fe003d75e7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
