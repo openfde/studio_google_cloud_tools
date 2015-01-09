@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6eaba19e_e41c8edb",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-09T20:16:32Z",
+      "side": 1,
+      "message": "I think Alex did some special formatting when creating the header with this icon to get it to show up correctly.  I might need to do some reformatting of this icon to get this to show up correctly in this case (presumably get it to 60x60?), otherwise it appears kinda ugly. Will see what I can do.",
+      "range": {
+        "startLine": 255,
+        "startChar": 4,
+        "endLine": 255,
+        "endChar": 44
+      },
+      "revId": "0c8fdef58c7417083d2f3b7847cd91c8564c732f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
