@@ -1,0 +1,8 @@
+Code-Review+1: Eugene Ostroukhov <eostroukhov@google.com>
+Verified+1: Eugene Ostroukhov <eostroukhov@google.com>
+Code-Review+2: Appu Goundan <appu@google.com>
+Submitted-by: Eugene Ostroukhov <eostroukhov@google.com>
+Submitted-at: Fri, 09 Jan 2015 21:43:40 +0000
+Reviewed-on: https://android-review.googlesource.com/120961
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/studio-1.1-dev
