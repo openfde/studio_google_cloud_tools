@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2ee9a9cf_7fce2b94",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-12T14:43:02Z",
+      "side": 1,
+      "message": "does this need to be package protected?",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ee6a5ff_9e677908",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-12T14:43:02Z",
+      "side": 1,
+      "message": "Random thought. It just occurred to me that because the sample browser is in GCT it won\u0027t be available in IntelliJ with the Android plugin. Did the AS team think of that?",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cee48d53_6439e40f",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-12T14:43:02Z",
+      "side": 1,
+      "message": "should we check if we\u0027re cancelled during the iteration?",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aee9192d_2312344a",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-12T14:43:02Z",
+      "side": 1,
+      "message": "if we\u0027re cancelled, should we reset the panel?",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
