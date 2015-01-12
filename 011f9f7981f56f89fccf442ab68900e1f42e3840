@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "aee9192d_23235445",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-12T16:40:52Z",
+      "side": 1,
+      "message": "probably not.",
+      "parentUuid": "2ee9a9cf_7fce2b94",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0ee6a5ff_9e677908",
         "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2015-01-12T14:43:02Z",
       "side": 1,
       "message": "Random thought. It just occurred to me that because the sample browser is in GCT it won\u0027t be available in IntelliJ with the Android plugin. Did the AS team think of that?",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aee9192d_83206037",
+        "filename": "src/com/google/gct/idea/samples/SampleBrowserStep.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-12T16:40:52Z",
+      "side": 1,
+      "message": "They\u0027re okay with it for now. We talked about it once when we moved the code from the android plugin into the cloud tools plugin",
+      "parentUuid": "0ee6a5ff_9e677908",
       "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "cee48d53_6749e62d",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-12T16:40:52Z",
+      "side": 1,
+      "message": "yes",
+      "parentUuid": "cee48d53_6439e40f",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "aee9192d_2312344a",
         "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
         "patchSetId": 2
@@ -64,6 +118,24 @@
       "writtenOn": "2015-01-12T14:43:02Z",
       "side": 1,
       "message": "if we\u0027re cancelled, should we reset the panel?",
+      "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aee9192d_631d5cff",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-12T16:40:52Z",
+      "side": 1,
+      "message": "It\u0027s already reset when a sample is set.  The ordering of things running on the UI thread ensures things don\u0027t appear strange.",
+      "parentUuid": "aee9192d_2312344a",
       "revId": "011f9f7981f56f89fccf442ab68900e1f42e3840",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
