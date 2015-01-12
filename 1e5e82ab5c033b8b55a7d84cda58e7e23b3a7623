@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2efd29e9_6288b24a",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-12T19:05:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2efd29e9_dfd19f90",
+      "revId": "1e5e82ab5c033b8b55a7d84cda58e7e23b3a7623",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2efd29e9_9f9a77fd",
         "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2015-01-12T17:23:07Z",
       "side": 1,
       "message": "a remote possibility exists here that myImageCache can be simultaneously accessed here by two backgroundworkers (an old stale canceled one that has yet to exit the loop and a new one).\n\nI understand why you want to use soft values, so suggest you just wrap access to it with synchronized.",
+      "revId": "1e5e82ab5c033b8b55a7d84cda58e7e23b3a7623",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cee48d53_ca76f775",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-12T19:05:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2efd29e9_9f9a77fd",
       "revId": "1e5e82ab5c033b8b55a7d84cda58e7e23b3a7623",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
