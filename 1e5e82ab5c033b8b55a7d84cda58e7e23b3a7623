@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "2efd29e9_dfd19f90",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-12T17:45:36Z",
+      "side": 1,
+      "message": "Did you have a look at guava CacheBuilder?",
+      "revId": "1e5e82ab5c033b8b55a7d84cda58e7e23b3a7623",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2efd29e9_9f9a77fd",
         "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
         "patchSetId": 3
