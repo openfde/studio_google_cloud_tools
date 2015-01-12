@@ -16,6 +16,24 @@
       "revId": "f02abc38a74229aae2ca099fabdec1ee11c37e36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aee9192d_0990f1da",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-01-12T19:25:59Z",
+      "side": 1,
+      "message": "also now that you show \"loading...\" maybe you need to repaint as well?",
+      "parentUuid": "aee9192d_69725d7d",
+      "revId": "f02abc38a74229aae2ca099fabdec1ee11c37e36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
