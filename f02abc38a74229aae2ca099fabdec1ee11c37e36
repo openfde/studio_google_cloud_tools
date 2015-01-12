@@ -34,6 +34,24 @@
       "revId": "f02abc38a74229aae2ca099fabdec1ee11c37e36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cee48d53_aa0f33d7",
+        "filename": "src/com/google/gct/idea/samples/SamplePreviewPanel.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-01-12T19:26:56Z",
+      "side": 1,
+      "message": "I don\u0027t think that will work.  The task is cancelled above and myHasPreview is already set after it.\n\nThe only reason something can get cancelled is because a new loading starts.  I think putting something in here would lead to an old thread adjusting the view\u0027s state.",
+      "parentUuid": "aee9192d_0990f1da",
+      "revId": "f02abc38a74229aae2ca099fabdec1ee11c37e36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
