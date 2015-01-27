@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4b232f8e_0eef4fc1",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-27T20:35:32Z",
+      "side": 1,
+      "message": "does this need to be public?",
+      "revId": "3f2d05cf9d98d4731233d1f4839643f30a8000d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "97f1cf52_e60f7aa5",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-01-27T20:35:32Z",
+      "side": 1,
+      "message": "so you can just open the repo url in a web browser?",
+      "revId": "3f2d05cf9d98d4731233d1f4839643f30a8000d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
