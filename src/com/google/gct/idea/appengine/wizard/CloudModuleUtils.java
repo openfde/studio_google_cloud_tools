@@ -164,7 +164,7 @@ public final class CloudModuleUtils {
 
   private static void addPropertiesFromClientModule(@Nullable Module clientModule, Map<String, Object> replacementMap) {
     replacementMap.put(TemplateMetadata.ATTR_DEBUG_KEYSTORE_SHA1, "");
-    replacementMap.put(ATTR_CLIENT_PACKAGE, "");
+    replacementMap.put(ATTR_CLIENT_PACKAGE, "com.example");
     if (clientModule != null) {
       final AndroidFacet facet = AndroidFacet.getInstance(clientModule);
       if (facet != null) {
