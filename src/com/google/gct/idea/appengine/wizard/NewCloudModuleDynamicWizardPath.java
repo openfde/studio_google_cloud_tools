@@ -21,9 +21,7 @@ import com.google.gct.idea.util.GctBundle;
 import icons.GoogleCloudToolsIcons;
 import org.jetbrains.annotations.NonNls;
 import org.jetbrains.annotations.NotNull;
-import org.jetbrains.annotations.Nullable;
 
-import javax.swing.*;
 import java.io.File;
 import java.util.List;
 
@@ -71,7 +69,9 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
   @NotNull
   @Override
   public Iterable<ModuleTemplate> getModuleTemplates() {
-    myModuleTemplates = Lists.newArrayList((ModuleTemplate)new NewCloudModuleTemplate());
+    myModuleTemplates = Lists.<ModuleTemplate>newArrayList(new NewModuleTemplate(GctBundle.message("appengine.wizard.gallery_title"),
+                                                                                 GctBundle.message("appengine.wizard.gallery_description"),
+                                                                                 null, true, GoogleCloudToolsIcons.CLOUD_MODULE));
     return myModuleTemplates;
   }
 
@@ -90,50 +90,5 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
     assert getProject() != null && templateFile != null && newModuleName != null && packageName != null;
     CloudModuleUtils.createModule(getProject(), templateFile, newModuleName, packageName, clientModuleName);
     return true;
-  }
-
-  /**
-   * Each instance of this class represents an item that can be selected in the first page of the
-   * New Module wizard.
-   */
-  private static class NewCloudModuleTemplate implements ModuleTemplate {
-
-    @Override
-    public String getName() {
-      return GctBundle.message("appengine.wizard.gallery_title");
-    }
-
-    @Nullable
-    @Override
-    public String getDescription() {
-      return null;
-    }
-
-    @Nullable
-    @Override
-    public Icon getIcon() {
-      return GoogleCloudToolsIcons.CLOUD_PLATFORM_LOGO_BLACK;
-    }
-
-    @Override
-    public void updateWizardStateOnSelection(ScopedStateStore state) {
-      // Do nothing.
-    }
-
-    @Override
-    public boolean isGalleryModuleType() {
-      return true;
-    }
-
-    @Nullable
-    @Override
-    public FormFactorUtils.FormFactor getFormFactor() {
-      return null;
-    }
-
-    @Override
-    public String toString() {
-      return getName();
-    }
   }
 }
