@@ -112,7 +112,7 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
     @Nullable
     @Override
     public Icon getIcon() {
-      return GoogleCloudToolsIcons.CLOUD_PLATFORM_LOGO_BLACK;
+      return GoogleCloudToolsIcons.CLOUD_MODULE;
     }
 
     @Override
