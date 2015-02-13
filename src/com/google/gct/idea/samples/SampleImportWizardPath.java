@@ -22,6 +22,7 @@ import com.appspot.gsamplesindex.samplesindex.model.Sample;
 import com.appspot.gsamplesindex.samplesindex.model.SampleCollection;
 import com.google.common.base.Strings;
 import com.google.gct.idea.util.GctBundle;
+import com.google.gct.idea.util.GctTracking;
 import com.intellij.openapi.Disposable;
 import com.intellij.openapi.diagnostic.Logger;
 import com.intellij.openapi.project.Project;
@@ -130,7 +131,7 @@ public class SampleImportWizardPath extends DynamicWizardPath {
       return false;
     }
 
-    UsageTracker.getInstance().trackEvent("com.google.cloud.tools", "sample.import", sampleName, null);
+    UsageTracker.getInstance().trackEvent(GctTracking.CATEGORY, GctTracking.SAMPLES, sampleName, null);
     GradleProjectImporter.getInstance().importProject(project.getBaseDir());
     // TODO : display the correct starting file for users
     return true;
