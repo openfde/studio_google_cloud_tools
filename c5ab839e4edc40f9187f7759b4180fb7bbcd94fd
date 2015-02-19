@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a88836e3_01b90a52",
+        "filename": "src/com/google/gct/idea/appengine/sdk/AppEngineSdk.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-02-19T20:37:35Z",
+      "side": 1,
+      "message": "missing line separator between this method and the next method\u0027s doc comment.",
+      "revId": "c5ab839e4edc40f9187f7759b4180fb7bbcd94fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "08a1425e_5feb6ffe",
+        "filename": "src/com/google/gct/idea/appengine/sdk/AppEngineWebXmlSchemaProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-02-19T20:37:35Z",
+      "side": 1,
+      "message": "Is it possible to initialize the facet with an invalid sdk root? Does it matter?",
+      "revId": "c5ab839e4edc40f9187f7759b4180fb7bbcd94fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "289446fe_bdc2bfb6",
+        "filename": "src/com/google/gct/idea/appengine/sdk/AppEngineWebXmlSchemaProvider.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-02-19T20:37:35Z",
+      "side": 1,
+      "message": "why not just have the facet return the AppEngineSdk??",
+      "revId": "c5ab839e4edc40f9187f7759b4180fb7bbcd94fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
