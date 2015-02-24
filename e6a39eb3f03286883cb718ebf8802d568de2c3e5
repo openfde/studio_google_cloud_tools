@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "653e69ec_e288c83b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2015-02-24T16:01:03Z",
+      "side": 1,
+      "message": "Reword commit message as \"Track Cloud Sample Import actions\" or something like that indicating what we are doing in the commit.",
+      "range": {
+        "startLine": 7,
+        "startChar": 34,
+        "endLine": 7,
+        "endChar": 41
+      },
+      "revId": "e6a39eb3f03286883cb718ebf8802d568de2c3e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "653e69ec_62183874",
+        "filename": "src/com/google/gct/idea/samples/SampleImportAction.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2015-02-24T16:01:03Z",
+      "side": 1,
+      "message": "Should we standardize on the labels to be constants inside the android plugin?",
+      "range": {
+        "startLine": 71,
+        "startChar": 47,
+        "endLine": 71,
+        "endChar": 53
+      },
+      "revId": "e6a39eb3f03286883cb718ebf8802d568de2c3e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
