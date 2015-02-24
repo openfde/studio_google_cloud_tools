@@ -45,6 +45,30 @@
       "revId": "e6a39eb3f03286883cb718ebf8802d568de2c3e5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "653e69ec_c21ca469",
+        "filename": "src/com/google/gct/idea/samples/SampleImportAction.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2015-02-24T16:01:55Z",
+      "side": 1,
+      "message": "Ah, I see that in a subsequent CL you have a GctCategory class. That is fine..",
+      "parentUuid": "653e69ec_62183874",
+      "range": {
+        "startLine": 71,
+        "startChar": 47,
+        "endLine": 71,
+        "endChar": 53
+      },
+      "revId": "e6a39eb3f03286883cb718ebf8802d568de2c3e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
