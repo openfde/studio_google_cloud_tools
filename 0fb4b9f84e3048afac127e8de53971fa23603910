@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4578856f_96128c85",
+        "filename": "src/com/google/gct/idea/appengine/sdk/AppEngineWebXmlSchemaProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-02-25T15:48:02Z",
+      "side": 1,
+      "message": "I would have placed an accessor on the facet to get the sdk.  Its a bit more discoverable than a static factory.  But I don\u0027t have a objection to this way.",
+      "revId": "0fb4b9f84e3048afac127e8de53971fa23603910",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
