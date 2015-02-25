@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c56475ca_ba0db139",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdater.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-02-25T15:39:03Z",
+      "side": 1,
+      "message": "I wonder if its possible to detect success vs error here.",
+      "revId": "d8552d66b1dc1c5cc856fd2a6ff6578851c5c446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "855efdfb_7857a10f",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-02-25T15:39:03Z",
+      "side": 1,
+      "message": "the line is a bit long",
+      "revId": "d8552d66b1dc1c5cc856fd2a6ff6578851c5c446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
