@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f216a2db_187905c7",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdater.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-03-03T21:28:12Z",
+      "side": 1,
+      "message": "Can you elaborate?\n\nDoes this get called after appcfg is done?",
+      "parentUuid": "c56475ca_ba0db139",
+      "revId": "d8552d66b1dc1c5cc856fd2a6ff6578851c5c446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "855efdfb_7857a10f",
         "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-02-25T15:39:03Z",
       "side": 1,
       "message": "the line is a bit long",
+      "revId": "d8552d66b1dc1c5cc856fd2a6ff6578851c5c446",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "524cce13_9bce6b5c",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-03-03T21:28:12Z",
+      "side": 1,
+      "message": "I just let the intellij autoformatter do it\u0027s thing, it\u0027s within the line length limit.  Did you have something in mind for readability?",
+      "parentUuid": "855efdfb_7857a10f",
       "revId": "d8552d66b1dc1c5cc856fd2a6ff6578851c5c446",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
