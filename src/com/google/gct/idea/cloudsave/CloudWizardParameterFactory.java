@@ -16,8 +16,8 @@
 package com.google.gct.idea.cloudsave;
 
 import com.android.tools.idea.templates.Parameter;
-import com.android.tools.idea.wizard.ScopedDataBinder;
-import com.android.tools.idea.wizard.WizardParameterFactory;
+import com.android.tools.idea.wizard.dynamic.ScopedDataBinder;
+import com.android.tools.idea.wizard.dynamic.WizardParameterFactory;
 import com.google.gct.idea.elysium.ProjectSelector;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
