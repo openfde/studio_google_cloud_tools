@@ -16,6 +16,24 @@
       "revId": "0fb4b9f84e3048afac127e8de53971fa23603910",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a2ea17ed_f184487e",
+        "filename": "src/com/google/gct/idea/appengine/sdk/AppEngineWebXmlSchemaProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-03-03T21:14:51Z",
+      "side": 1,
+      "message": "Yeah, that makes sense.",
+      "parentUuid": "4578856f_96128c85",
+      "revId": "0fb4b9f84e3048afac127e8de53971fa23603910",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
