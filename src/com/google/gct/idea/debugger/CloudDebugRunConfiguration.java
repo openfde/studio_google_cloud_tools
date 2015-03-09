@@ -1,0 +1,125 @@
+/*
+ * Copyright (C) 2015 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package com.google.gct.idea.debugger;
+
+import com.intellij.execution.ExecutionException;
+import com.intellij.execution.Executor;
+import com.intellij.execution.configurations.*;
+import com.intellij.execution.runners.ExecutionEnvironment;
+import com.intellij.execution.runners.RunConfigurationWithSuppressedDefaultRunAction;
+import com.intellij.openapi.module.Module;
+import com.intellij.openapi.options.SettingsEditor;
+import com.intellij.openapi.project.Project;
+import com.intellij.openapi.util.InvalidDataException;
+import com.intellij.openapi.util.WriteExternalException;
+import org.jdom.Attribute;
+import org.jdom.Element;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+/**
+ * Created by benwu on 2/9/15.
+ */
+public class CloudDebugRunConfiguration extends LocatableConfigurationBase
+  implements ModuleRunConfiguration, RunConfigurationWithSuppressedDefaultDebugAction, RunConfigurationWithSuppressedDefaultRunAction, RemoteRunProfile {
+  public static final String PROJECT_NAME_TAG = "CloudProjectName";
+  public static final String SHOW_NOTIFICATIONS = "CloudShowNotify";
+
+  private static final String NAME = "Cloud Debug Configuration";
+  private volatile CloudDebugProcessState myProcessState = null;
+  private String myCloudProjectName;
+  private boolean myShowNotifications = true;
+
+  protected CloudDebugRunConfiguration(Project project, @NotNull ConfigurationFactory factory) {
+    super(project, factory, NAME);
+    CloudDebugProcessWatcher.getInstance().ensureWatcher();
+  }
+
+  @NotNull
+  @Override
+  public SettingsEditor<? extends RunConfiguration> getConfigurationEditor() {
+    return new CloudDebugSettingsEditor();
+  }
+
+  @NotNull
+  @Override
+  public Module[] getModules() {
+    return new Module[0];
+  }
+
+  @Nullable
+  @Override
+  public RunProfileState getState(@NotNull Executor executor, @NotNull ExecutionEnvironment environment) throws ExecutionException {
+    if (myProcessState == null) {
+      return new CloudDebugProcessState(null, null, null, myCloudProjectName, null, getProject());
+    }
+    return myProcessState;
+  }
+
+  @Nullable
+  public CloudDebugProcessState getProcessState() {
+    return myProcessState;
+  }
+
+  public void setProcessState(@Nullable CloudDebugProcessState processState) {
+    myProcessState = processState;
+  }
+
+  public void setCloudProjectName(String cloudProjectName) {
+    myCloudProjectName = cloudProjectName;
+  }
+
+  public String getCloudProjectName() {
+    return myCloudProjectName;
+  }
+
+  public boolean isShowNotifications() {
+    return myShowNotifications;
+  }
+
+  public void setShowNotifications(boolean showNotifications) {
+    myShowNotifications = showNotifications;
+  }
+
+  @Override
+  public final RunConfiguration clone() {
+    final CloudDebugRunConfiguration configuration = (CloudDebugRunConfiguration)super.clone();
+    configuration.setCloudProjectName(getCloudProjectName());
+    configuration.setShowNotifications(isShowNotifications());
+    return configuration;
+  }
+
+  @Override
+  public void readExternal(Element element) throws InvalidDataException {
+    super.readExternal(element);
+    Attribute projectNameAttribute = element.getAttribute(PROJECT_NAME_TAG);
+    if (projectNameAttribute != null) {
+      myCloudProjectName = projectNameAttribute.getValue();
+    }
+    Attribute showNotificationsAttribute = element.getAttribute(SHOW_NOTIFICATIONS);
+    if (showNotificationsAttribute != null) {
+      myShowNotifications = Boolean.valueOf(showNotificationsAttribute.getValue());
+    }
+    myProcessState = CloudDebugProcessStateSerializer.getInstance(getProject()).getState(getName(), myCloudProjectName);
+  }
+
+  @Override
+  public void writeExternal(Element element) throws WriteExternalException {
+    super.writeExternal(element);
+    element.setAttribute(PROJECT_NAME_TAG, myCloudProjectName == null ? "" : myCloudProjectName);
+    element.setAttribute(SHOW_NOTIFICATIONS,Boolean.toString(myShowNotifications));
+  }
+}
