@@ -1,0 +1,231 @@
+/*
+ * Copyright (C) 2015 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package com.google.gct.idea.debugger;
+
+import com.google.api.services.debugger.model.Breakpoint;
+import com.google.common.collect.ImmutableList;
+import com.intellij.execution.ExecutionException;
+import com.intellij.execution.ExecutionResult;
+import com.intellij.execution.Executor;
+import com.intellij.execution.configurations.RunProfileState;
+import com.intellij.execution.runners.ProgramRunner;
+import com.intellij.openapi.project.Project;
+import com.intellij.openapi.util.UserDataHolderBase;
+import com.intellij.util.xmlb.annotations.Transient;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
+
+/**
+ * CloudDebugProcessState is serializable state that stores the current set of snapshots for a given
+ * GCP application. It is used by a CloudDebugProcess, but its lifetime can span beyond a debug
+ * session and be used by the background process watcher.
+ */
+public class CloudDebugProcessState extends UserDataHolderBase implements RunProfileState {
+  // The current state is simply an array of breakpoints.  It's volatile because it's updated and
+  // retrieved on different
+  // threads with otherwise no synchronization.
+  private volatile List<Breakpoint> myCurrentServerBreakpointList = ImmutableList.of();
+  // DebuggeeId is defined by the cloud debugger service to represent a single target service
+  // that we can debug.
+  private String myDebuggeeId;
+  // The local IDE project that contains the source code running in the debuggee.
+  private Project myProject;
+  // The project name for the target debuggee
+  private String myProjectName;
+  // The project number for the target debuggee
+  private String myProjectNumber;
+  // The email of the user associated with the debugee of this state.
+  private String myUserEmail;
+  // A WaitToken is defined by the cloud debugger service to represent the entirety of the
+  // service state.
+  // The state is defined by any combination of snapshots and their values.
+  private String myWaitToken;
+
+  /**
+   * This constructor is used by deserialization of the stateserializer. We use a separate
+   * serializer so we can ensure that the config is written to workspace.xml which is not shared
+   * between users and is never checked in.
+   */
+  public CloudDebugProcessState() {
+  }
+
+  /**
+   * CloudDebugProcessState can be initialized with partial state to indicate preferences on the
+   * runconfiguration. When the process state is partial, the attach dialog is used to make it
+   * complete. isValidDebuggee must be true for the attach to continue.
+   *
+   * @param userEmail
+   * @param debuggeeId
+   * @param projectName
+   * @param projectNumber
+   * @param project
+   */
+  public CloudDebugProcessState(@Nullable String userEmail,
+                                @Nullable String debuggeeId,
+                                @Nullable String projectName,
+                                @Nullable String projectNumber,
+                                @Nullable Project project) {
+    setUserEmail(userEmail);
+    setDebuggeeId(debuggeeId);
+    setProjectName(projectName);
+    setProjectNumber(projectNumber);
+    setProject(project);
+  }
+
+  @Nullable
+  @Override
+  public ExecutionResult execute(Executor executor, @NotNull ProgramRunner runner)
+    throws ExecutionException {
+    // There is nothing to execute.  We set up all of our state in CloudDebugRunner.
+    return null;
+  }
+
+  /**
+   * @return the current list of breakpoints and their state.
+   */
+  @NotNull
+  @Transient
+  public List<Breakpoint> getCurrentServerBreakpointList() {
+    return myCurrentServerBreakpointList;
+  }
+
+  /**
+   * Updates the state (breakpoint list).
+   *
+   * @param newBreakpointList
+   */
+  public void setCurrentServerBreakpointList(List<Breakpoint> newBreakpointList) {
+    myCurrentServerBreakpointList = newBreakpointList;
+  }
+
+  /**
+   * Called during serialization to store the id in workspace.xml.
+   *
+   * @return
+   */
+  @Nullable
+  public String getDebuggeeId() {
+    return myDebuggeeId;
+  }
+
+  /**
+   * Called during deserialization from {@link com.google.gct.idea.debugger
+   * .CloudDebugProcessStateSerializer}
+   *
+   * @param debuggeeId
+   */
+  public void setDebuggeeId(@Nullable String debuggeeId) {
+    myDebuggeeId = debuggeeId;
+  }
+
+  /**
+   * Returns the local IDE project hosting source for the target debuggee.
+   *
+   * @return
+   */
+  @Transient
+  public Project getProject() {
+    return myProject;
+  }
+
+  /**
+   * Called after deserialization, it initializes this state with the current project.
+   *
+   * @param project
+   */
+  public void setProject(@Nullable Project project) {
+    myProject = project;
+  }
+
+  /**
+   * Used by serialization and de-serialization to store the project name
+   *
+   * @return
+   */
+  public String getProjectName() {
+    return myProjectName;
+  }
+
+  /**
+   * Sets the project name associated with the debuggee
+   *
+   * @param projectName
+   */
+  public void setProjectName(String projectName) {
+    myProjectName = projectName;
+  }
+
+  /**
+   * The project number corresponds to the project name, but is not user friendly.  However its
+   * required in calls to the debugger apiary.
+   *
+   * @return
+   */
+  @Nullable
+  public String getProjectNumber() {
+    return myProjectNumber;
+  }
+
+  /**
+   * Sets the project number that identifies the debugee target. It's similar to project name.  We
+   * store both because locally we resolve project via name, but the server takes a project number.
+   * We don't want to have to call elysium to resolve between the two if we don't have to.
+   *
+   * @param projectNumber
+   */
+  public void setProjectNumber(String projectNumber) {
+    myProjectNumber = projectNumber;
+  }
+
+  /**
+   * The email user is stored in workspace.xml and is used during deserialization to recreate the
+   * debugger client.
+   *
+   * @return
+   */
+  @Nullable
+  public String getUserEmail() {
+    return myUserEmail;
+  }
+
+  /**
+   * Sets the email (and corresponding credential to use) when attaching to the server.
+   *
+   * @param userEmail
+   */
+  public void setUserEmail(@Nullable String userEmail) {
+    myUserEmail = userEmail;
+  }
+
+  /**
+   * @return The waitToken for use during serialization.
+   */
+  @Nullable
+  public String getWaitToken() {
+    return myWaitToken;
+  }
+
+  /**
+   * Sets the wait token (called during serialization).
+   *
+   * @param waitToken
+   */
+  public void setWaitToken(@Nullable String waitToken) {
+    myWaitToken = waitToken;
+  }
+}
