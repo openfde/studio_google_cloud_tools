@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97c558cf_a5c3de36",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStepTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-03-09T20:13:59Z",
+      "side": 1,
+      "message": "you can just omit the javadoc if you\u0027re not going to include a description of the exception.",
+      "revId": "48f39a5159c340964f02351ca6683670069a849d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "57f840fa_5ef2b1eb",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStepTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-03-09T20:13:59Z",
+      "side": 1,
+      "message": "NewCloudModuleDynamicWizardStep.STEP_NAME?  You\u0027d have to change visibility which you may not want.",
+      "revId": "48f39a5159c340964f02351ca6683670069a849d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7ca5cdc_c6042216",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStepTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-03-09T20:13:59Z",
+      "side": 1,
+      "message": "is this cleanup important? Should it be part of teardown or in finally clause?",
+      "revId": "48f39a5159c340964f02351ca6683670069a849d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
