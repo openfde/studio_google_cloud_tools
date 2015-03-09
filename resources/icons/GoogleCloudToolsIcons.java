@@ -35,6 +35,7 @@ public final class GoogleCloudToolsIcons {
   public static final Icon ENDPOINTS_CARD = load("/icons/background_endpoints.png");
   public static final Icon SERVLET_CARD = load("/icons/background_servlet.png");
   public static final Icon GCM_CARD = load("/icons/background_gcm.png");
+  public static final Icon CLOUD_BREAKPOINT = load("/icons/cloudbreakpoint.png");
 
   private static Icon load(String path) {
     return IconLoader.getIcon(path, GoogleCloudToolsIcons.class);

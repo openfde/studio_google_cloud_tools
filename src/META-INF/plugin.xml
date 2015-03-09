@@ -54,6 +54,10 @@
     <checkoutProvider implementation="com.google.gct.idea.git.GcpCheckoutProvider"/>
     <vcsPopupProvider implementation="com.google.gct.idea.git.GcpQuickListContentProvider"/>
 
+    <configurationType implementation="com.google.gct.idea.debugger.CloudDebugConfigType" />
+    <programRunner implementation="com.google.gct.idea.debugger.CloudDebuggerRunner"/>
+    <xdebugger.breakpointType implementation="com.google.gct.idea.debugger.CloudLineBreakpointType"/>
+
     <localInspection language="JAVA" shortName="ApiName" bundle="messages.EndpointBundle"  hasStaticDescription="true"
                      key="api.name.name" groupKey="inspections.group.name" enabledByDefault="true" level="ERROR"
                      implementationClass="com.google.gct.idea.appengine.validation.ApiNameInspection"/>
