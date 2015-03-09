@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "576da0b2_53dc8461",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStepTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-03-09T20:44:24Z",
+      "side": 1,
+      "message": "you missed this dispose.",
+      "revId": "2b9d70fcf710a0566cb17b63af9b8e669f630182",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
