@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "616d82b3_f391104d",
+        "filename": "src/com/google/gct/idea/appengine/gradle/service/AppEngineGradleProjectDataService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-03-12T21:10:56Z",
+      "side": 1,
+      "message": "should this comment be after facet \u003d\u003d null?",
+      "revId": "56dbf60eef81ec88cafdd5bf1e7e285e1c2a982b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "616d82b3_3384680b",
+        "filename": "src/com/google/gct/idea/appengine/gradle/service/AppEngineGradleProjectDataService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-03-12T21:10:56Z",
+      "side": 1,
+      "message": "this is checking if it exists already?  What if the configuration name has been changed?",
+      "revId": "56dbf60eef81ec88cafdd5bf1e7e285e1c2a982b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "616d82b3_5381e4f9",
+        "filename": "src/com/google/gct/idea/appengine/gradle/service/AppEngineGradleProjectDataService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-03-12T21:10:56Z",
+      "side": 1,
+      "message": "facet \u003d\u003d null should be an error right?",
+      "revId": "56dbf60eef81ec88cafdd5bf1e7e285e1c2a982b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
