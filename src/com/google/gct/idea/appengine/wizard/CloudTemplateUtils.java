@@ -34,15 +34,14 @@ import java.util.List;
  */
 public final class CloudTemplateUtils {
   private static final String TEMPLATES_DIR = "templates";
-  private static final String CLIENT_TEMPLATES_DIR = "clientTemplates";
-  private static final String HELLO_WORLD = "HelloWorld";
-  private static final String HELLO_ENDPOINTS = "HelloEndpoints";
-  private static final String GCM_ENDPOINTS = "GcmEndpoints";
+  static final String HELLO_WORLD = "HelloWorld";
+  static final String HELLO_ENDPOINTS = "HelloEndpoints";
+  static final String GCM_ENDPOINTS = "GcmEndpoints";
   private static final Logger LOG = Logger.getInstance(CloudTemplateUtils.class);
 
   // Used by CloudModuleUtils.
   static final List<String> LOCAL_ENDPOINTS_TEMPLATES = ImmutableList.of(HELLO_ENDPOINTS, GCM_ENDPOINTS);
-  private static final List<String> LOCAL_TEMPLATES = ImmutableList.of(HELLO_WORLD, HELLO_ENDPOINTS, GCM_ENDPOINTS);
+  static final List<String> LOCAL_TEMPLATES = ImmutableList.of(HELLO_WORLD, HELLO_ENDPOINTS, GCM_ENDPOINTS);
 
   /**
    * Returns a list of templates that are stored locally as part of the cloud tools plugin.
@@ -102,13 +101,6 @@ public final class CloudTemplateUtils {
       LOG.error("Failed to find templates directory at \"" + root + "\", perhaps your cloud tools plugin is corrupt?");
     }
     return templatesBuilder.build();
-  }
-
-  // Used by CloudModuleUtils.
-  static Template getClientModuleTemplate(String templateName) {
-    final File templateFile = new File(findTemplatesDirInPluginJar(CLIENT_TEMPLATES_DIR), templateName);
-    Preconditions.checkState(templateFile.exists(), "Failed to find client template " + templateName);
-    return Template.createFromPath(templateFile);
   }
 
   private static File findTemplatesDirInPluginJar(String name) {
