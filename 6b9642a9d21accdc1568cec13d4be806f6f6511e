@@ -16,6 +16,24 @@
       "revId": "6b9642a9d21accdc1568cec13d4be806f6f6511e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6a6b0d3_cc6e57ad",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-03-19T14:28:27Z",
+      "side": 1,
+      "message": "is there a link to this info?",
+      "parentUuid": "86b52cfa_f01e8863",
+      "revId": "6b9642a9d21accdc1568cec13d4be806f6f6511e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
