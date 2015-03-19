@@ -96,7 +96,7 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
    * Each instance of this class represents an item that can be selected in the first page of the
    * New Module wizard.
    */
-  private static class NewCloudModuleTemplate implements ModuleTemplate {
+  protected static class NewCloudModuleTemplate implements ModuleTemplate {
 
     @Override
     public String getName() {
