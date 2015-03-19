@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "86b52cfa_f01e8863",
+        "filename": "src/com/google/gct/idea/git/UploadSourceAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-03-19T13:58:46Z",
+      "side": 1,
+      "message": "this tells all credential helpers to cache credentials on a per URL basis instead of domain name basis.\nBut it only changes this setting for urls under source.developers.google.com",
+      "revId": "6b9642a9d21accdc1568cec13d4be806f6f6511e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
