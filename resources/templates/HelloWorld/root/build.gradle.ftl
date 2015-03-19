@@ -2,16 +2,16 @@
 // https://github.com/GoogleCloudPlatform/gradle-appengine-plugin
 
 buildscript {
-    repositories {
-        jcenter()
-    }
-    dependencies {
-        classpath 'com.google.appengine:gradle-appengine-plugin:${appEngineVersion}'
-    }
+  repositories {
+    jcenter()
+  }
+  dependencies {
+    classpath 'com.google.appengine:gradle-appengine-plugin:${appEngineVersion}'
+  }
 }
 
 repositories {
-    jcenter();
+  jcenter();
 }
 
 apply plugin: 'java'
