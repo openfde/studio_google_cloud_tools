@@ -88,7 +88,7 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
     final String packageName = myState.get(KEY_PACKAGE_NAME);
     final String clientModuleName = myState.get(KEY_CLIENT_MODULE_NAME);
     assert getProject() != null && templateFile != null && newModuleName != null && packageName != null;
-    CloudModuleUtils.createModule(getProject(), templateFile, newModuleName, packageName, clientModuleName);
+    CloudModuleUtils.createModule(getProject(), templateFile, newModuleName, packageName, clientModuleName, null);
     return true;
   }
 
@@ -96,7 +96,7 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
    * Each instance of this class represents an item that can be selected in the first page of the
    * New Module wizard.
    */
-  private static class NewCloudModuleTemplate implements ModuleTemplate {
+  protected static class NewCloudModuleTemplate implements ModuleTemplate {
 
     @Override
     public String getName() {
