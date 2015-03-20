@@ -243,7 +243,7 @@ public class SampleBrowserStep extends DynamicWizardStepWithHeaderAndDescription
   }
 
   @Override
-  public JLabel getDescriptionText() {
+  public JLabel getDescriptionLabel() {
     return myDescriptionLabel;
   }
 
