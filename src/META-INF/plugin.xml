@@ -31,6 +31,7 @@
 
   <extensions defaultExtensionNs="com.intellij">
     <facetType implementation="com.google.gct.idea.appengine.gradle.facet.AppEngineGradleFacetType"/>
+    <editorNotificationProvider implementation="com.google.gct.idea.appengine.gradle.notification.AppEngineStatusNotificationProvider" />
     <!-- facet detector disabled for now, use the gradle project importer to add the facet
     <framework.detector implementation="com.google.gct.idea.appengine.gradle.facet.AppEngineFrameworkDetector"/>
     -->
