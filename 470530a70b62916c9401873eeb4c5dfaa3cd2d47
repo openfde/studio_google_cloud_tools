@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "23c4727c_42368363",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardStep.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-02T17:20:01Z",
+      "side": 1,
+      "message": "shouldn\u0027t we just move the endpoints module to the top?",
+      "revId": "470530a70b62916c9401873eeb4c5dfaa3cd2d47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
