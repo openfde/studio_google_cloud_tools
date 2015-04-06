@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a34222dc_e34ca653",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/WizardIntegrationTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-04-06T15:59:43Z",
+      "side": 1,
+      "message": "Can you explain when you expect this test to fail?\nWhat external components are you testing against?",
+      "revId": "f68b0b417b8402e40d2e2c2f91dc8a7df0464685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
