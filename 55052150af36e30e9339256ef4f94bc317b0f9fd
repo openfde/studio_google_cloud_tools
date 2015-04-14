@@ -16,6 +16,24 @@
       "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0299e86_ed1cc895",
+        "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-04-14T22:29:52Z",
+      "side": 1,
+      "message": "The deserialized object is already of the proxy type. The proxy does some reflection stuff so that the object can be serialized and deserialized even when the implementation class doesn\u0027t exist. In our case DefaultAppEngineModel is given to the IDE by the gradle daemon when importing AppEngine projects, but doesn\u0027t exist otherwise.",
+      "parentUuid": "9033a6f4_3e231cd5",
+      "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
