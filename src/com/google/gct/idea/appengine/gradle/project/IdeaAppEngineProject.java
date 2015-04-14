@@ -17,26 +17,44 @@ package com.google.gct.idea.appengine.gradle.project;
 
 import com.google.appengine.gradle.model.AppEngineModel;
 
+import com.intellij.openapi.application.ApplicationManager;
+import com.intellij.openapi.diagnostic.Logger;
 import com.intellij.openapi.vfs.VfsUtil;
 import com.intellij.openapi.vfs.VirtualFile;
 import org.jetbrains.annotations.NotNull;
 
-import java.io.File;
-import java.io.Serializable;
+import java.io.*;
+import java.util.concurrent.CountDownLatch;
+
+import static com.android.tools.idea.gradle.util.ProxyUtil.reproxy;
 
 /**
  * Transient project wrapper for App Engine Gradle Projects during gradle imports
  */
 public class IdeaAppEngineProject implements Serializable {
-  @NotNull private final AppEngineModel myDelegate;
-  @NotNull private final String myModuleName;
-  @NotNull private final File myRootDirPath;
-  private transient VirtualFile myRootDir;
+
+  private static final Logger LOG = Logger.getInstance(IdeaAppEngineProject.class);
+
+  @NotNull private AppEngineModel myDelegate;
+  @NotNull private String myModuleName;
+  @NotNull private File myRootDirPath;
+  private AppEngineModel myProxyDelegate;
+  private VirtualFile myRootDir;
+  private CountDownLatch myProxyDelegateLatch = new CountDownLatch(1);
 
   public IdeaAppEngineProject(@NotNull String moduleName, @NotNull File rootDir, @NotNull AppEngineModel delegate) {
     myModuleName = moduleName;
     myRootDirPath = rootDir;
     myDelegate = delegate;
+    // Compute the proxy object to avoid reproxying the model during every serialization operation and also schedule it to run
+    // asynchronously to avoid blocking the project sync operation for reproxying to complete.
+    ApplicationManager.getApplication().executeOnPooledThread(new Runnable() {
+      @Override
+      public void run() {
+        myProxyDelegate = reproxy(AppEngineModel.class, myDelegate);
+        myProxyDelegateLatch.countDown();
+      }
+    });
   }
 
   @NotNull
@@ -59,5 +77,27 @@ public class IdeaAppEngineProject implements Serializable {
   @NotNull
   public AppEngineModel getDelegate() {
     return myDelegate;
+  }
+
+  private void writeObject(ObjectOutputStream out) throws IOException {
+    try {
+      // If required, wait for the proxy operation to complete.
+      myProxyDelegateLatch.await();
+    }
+    catch (InterruptedException e) {
+      LOG.error(e);
+      Thread.currentThread().interrupt();
+    }
+
+    out.writeObject(myModuleName);
+    out.writeObject(myRootDirPath);
+    out.writeObject(myProxyDelegate);
+  }
+
+  private void readObject(ObjectInputStream in) throws IOException, ClassNotFoundException {
+    myModuleName = (String)in.readObject();
+    myRootDirPath = (File)in.readObject();
+    myDelegate = (AppEngineModel)in.readObject();
+    myProxyDelegate = myDelegate;
   }
 }
