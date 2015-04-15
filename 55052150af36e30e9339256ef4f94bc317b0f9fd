@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9033a6f4_b395fe3c",
+        "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-04-15T14:54:29Z",
+      "side": 1,
+      "message": "I copied this from IdeaAndroidProject (in 1.3).  But now that I look at 1.2\u0027s code, they don\u0027t do it there.  So I guess they fixed that for 1.3",
+      "parentUuid": "9033a6f4_50c370a6",
+      "range": {
+        "startLine": 50,
+        "startChar": 7,
+        "endLine": 50,
+        "endChar": 94
+      },
+      "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f06942e5_7a5995e0",
         "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
         "patchSetId": 1
@@ -36,6 +60,24 @@
       "writtenOn": "2015-04-15T14:01:30Z",
       "side": 1,
       "message": "if you reproxy here, it caches the values on the delegate at this point.\nCould the values change between here and when they are written?  Should the reproxy happen during write?",
+      "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9033a6f4_938a021c",
+        "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-04-15T14:54:29Z",
+      "side": 1,
+      "message": "I don\u0027t think they can change unless we add code in here to change it.",
+      "parentUuid": "f06942e5_7a5995e0",
       "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "f06942e5_3a86bd62",
+        "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-04-15T14:54:29Z",
+      "side": 1,
+      "message": "Yeah.",
+      "parentUuid": "d0299e86_465f36c1",
+      "range": {
+        "startLine": 82,
+        "startChar": 15,
+        "endLine": 82,
+        "endChar": 26
+      },
+      "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f06942e5_9a2fc937",
         "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
         "patchSetId": 1
@@ -76,6 +142,30 @@
       "writtenOn": "2015-04-15T13:37:00Z",
       "side": 1,
       "message": "Could this lead to a partial write of other DataNode state to the cache file?",
+      "range": {
+        "startLine": 88,
+        "startChar": 6,
+        "endLine": 89,
+        "endChar": 41
+      },
+      "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f06942e5_1a58998b",
+        "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-04-15T14:54:29Z",
+      "side": 1,
+      "message": "Hrm, yeah, I mean I just pulled this from their code. Presumably this shouldn\u0027t happen and that\u0027s why they log the error.",
+      "parentUuid": "f06942e5_9a2fc937",
       "range": {
         "startLine": 88,
         "startChar": 6,
