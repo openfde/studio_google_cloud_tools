@@ -25,6 +25,23 @@
     },
     {
       "key": {
+        "uuid": "f06942e5_7a5995e0",
+        "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-04-15T14:01:30Z",
+      "side": 1,
+      "message": "if you reproxy here, it caches the values on the delegate at this point.\nCould the values change between here and when they are written?  Should the reproxy happen during write?",
+      "revId": "55052150af36e30e9339256ef4f94bc317b0f9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0299e86_465f36c1",
         "filename": "src/com/google/gct/idea/appengine/gradle/project/IdeaAppEngineProject.java",
         "patchSetId": 1
