@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "50276ef4_1349d693",
+        "filename": "src/com/google/gct/idea/appengine/gradle/notification/AppEngineStatusNotificationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-21T18:19:38Z",
+      "side": 1,
+      "message": "class comments.",
+      "revId": "e1a7c26274dba26565e569947f0f153698d17b8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f00a225c_83da8e63",
         "filename": "src/com/google/gct/idea/appengine/gradle/notification/AppEngineStatusNotificationProvider.java",
         "patchSetId": 2
@@ -13,6 +30,57 @@
       "writtenOn": "2015-04-21T18:17:07Z",
       "side": 1,
       "message": "hello",
+      "revId": "e1a7c26274dba26565e569947f0f153698d17b8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50276ef4_733e52df",
+        "filename": "src/com/google/gct/idea/appengine/gradle/notification/AppEngineStatusNotificationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-21T18:19:38Z",
+      "side": 1,
+      "message": "hello?",
+      "revId": "e1a7c26274dba26565e569947f0f153698d17b8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50276ef4_53434e71",
+        "filename": "src/com/google/gct/idea/appengine/gradle/notification/AppEngineStatusNotificationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-21T18:19:38Z",
+      "side": 1,
+      "message": "does this need to be public?",
+      "revId": "e1a7c26274dba26565e569947f0f153698d17b8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f00a225c_a3f072dd",
+        "filename": "src/com/google/gct/idea/appengine/gradle/notification/AppEngineStatusNotificationProvider.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-21T18:19:38Z",
+      "side": 1,
+      "message": "lllocalization",
       "revId": "e1a7c26274dba26565e569947f0f153698d17b8b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
