@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "50276ef4_f39362d2",
+        "filename": "src/com/google/gct/idea/appengine/wizard/NewCloudModuleDynamicWizardPath.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-22T15:23:59Z",
+      "side": 1,
+      "message": "so if filesToOpen is null we shouldn\u0027t add any?",
+      "revId": "f68b0b417b8402e40d2e2c2f91dc8a7df0464685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50276ef4_d390dec8",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/WizardIntegrationTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-22T15:23:59Z",
+      "side": 1,
+      "message": "dodgy class comment",
+      "revId": "f68b0b417b8402e40d2e2c2f91dc8a7df0464685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a34222dc_e34ca653",
         "filename": "testSrc/com/google/gct/idea/appengine/wizard/WizardIntegrationTest.java",
         "patchSetId": 9
@@ -13,6 +47,40 @@
       "writtenOn": "2015-04-06T15:59:43Z",
       "side": 1,
       "message": "Can you explain when you expect this test to fail?\nWhat external components are you testing against?",
+      "revId": "f68b0b417b8402e40d2e2c2f91dc8a7df0464685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0718a1d_cbd68944",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/WizardIntegrationTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-22T15:23:59Z",
+      "side": 1,
+      "message": "this should be a test fail rather than an assert right?",
+      "revId": "f68b0b417b8402e40d2e2c2f91dc8a7df0464685",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "706b9231_a628a880",
+        "filename": "testSrc/com/google/gct/idea/appengine/wizard/WizardIntegrationTest.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-04-22T15:23:59Z",
+      "side": 1,
+      "message": "it\u0027s more testacular to make it clear that the methods that assert things are called assert...",
       "revId": "f68b0b417b8402e40d2e2c2f91dc8a7df0464685",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
