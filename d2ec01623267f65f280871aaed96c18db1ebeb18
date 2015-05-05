@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10b5f6ab_8e83ff05",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 9
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-05T23:24:58Z",
+      "side": 1,
+      "message": "what does this \"\\\" do?",
+      "range": {
+        "startLine": 152,
+        "startChar": 31,
+        "endLine": 152,
+        "endChar": 32
+      },
+      "revId": "d2ec01623267f65f280871aaed96c18db1ebeb18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0aefe64_ec64ff94",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 9
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-05T23:24:58Z",
+      "side": 1,
+      "message": "Do we need to honor line lengths in this file?",
+      "revId": "d2ec01623267f65f280871aaed96c18db1ebeb18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
