@@ -25,6 +25,24 @@
     },
     {
       "key": {
+        "uuid": "ed5b293d_aae5afa8",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd24a5a6_5c8275d9",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6d19f971_b6308695",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 14
@@ -106,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "4d5fd527_f0fdd8ae",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "It shouldnt be possible.  This code is meant to prevent the duplicates.",
+      "parentUuid": "cd24a5a6_9c236da2",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_7a977148",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 14
@@ -129,6 +165,24 @@
     },
     {
       "key": {
+        "uuid": "0d595d45_8ed2ff4e",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "The server side will validate the breakpoint (its condition and watches) and update us asynchronously.  So what we do is mark the breakpoint as being \"verified\" (checked) and then switch it to error if and only if the server switches it error.\n\nIf there is no error, we won\u0027t get an update.",
+      "parentUuid": "8d1e2d58_7a977148",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6d19f971_9cd2494f",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 14
@@ -146,6 +200,24 @@
         "endLine": 161,
         "endChar": 128
       },
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d595d45_2edb136a",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "this is an override, so I am ditching the comment.",
+      "parentUuid": "6d19f971_9cd2494f",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -205,6 +277,24 @@
     },
     {
       "key": {
+        "uuid": "4d5fd527_1032ac20",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "it never detects that isnullorempty guards against nullref for me.",
+      "parentUuid": "6d19f971_fcfdbdae",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6d19f971_9c76c9cf",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 14
@@ -228,6 +318,24 @@
     },
     {
       "key": {
+        "uuid": "ed5b293d_6a1a1728",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "this is unexpected.  for some reason, we encountered a breakpoint that doesn\u0027t have the state we always set on it.",
+      "parentUuid": "6d19f971_9c76c9cf",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_5a71555c",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 14
@@ -245,6 +353,24 @@
         "endLine": 201,
         "endChar": 64
       },
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed5b293d_4a1f5316",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d1e2d58_5a71555c",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -309,6 +435,24 @@
     },
     {
       "key": {
+        "uuid": "4d5fd527_106bccee",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "the local state always wins, so before this point, we would have clobbered the server version with the local version.\nNow it is possible, I suppose to have the same user using the debugger in multiple places, but I think that\u0027s a fringe case that\u0027s very hard to detect as we\u0027d need to do a full compare of the breakpoint or always recreate the local breakpoints, which could lead to other issues.",
+      "parentUuid": "8d1e2d58_5a00356f",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_7aa41109",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 14
@@ -332,6 +476,24 @@
     },
     {
       "key": {
+        "uuid": "ed5b293d_0a295b3c",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "\"setCreatedByServer(false)\" indicates that the breakpoint creation process is being triggered by the user, not the server.\n\nThe main difference between the two is that when the user triggers the breakpoint creation, we actually need to create the server version.  When we are doing the local IDE create in response to the server, we obviously don\u0027t want to recreate that server instance.",
+      "parentUuid": "8d1e2d58_7aa41109",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_5a9275a7",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 14
@@ -349,6 +511,24 @@
         "endLine": 374,
         "endChar": 24
       },
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed5b293d_ca0a23d3",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "this is in the historical snapshot window -- yes we need to handle everything in the window ourselves.\nFor navigation in the callstack, we only need to provide sourcelocations within the callstack model and IJ does the rest.",
+      "parentUuid": "8d1e2d58_5a9275a7",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -2439,6 +2619,24 @@
     },
     {
       "key": {
+        "uuid": "0d595d45_0e328f20",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebuggerRunner.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "105fb6fa_01df1055",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "105fb6fa_78eeb604",
         "filename": "src/com/google/gct/idea/debugger/CloudDebuggerRunner.java",
         "patchSetId": 14
@@ -2456,6 +2654,24 @@
         "endLine": 106,
         "endChar": 45
       },
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d595d45_ce2357d3",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebuggerRunner.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "cloudState can be null going into createContentDescriptor.\nIf null is passed in, that means we show the attach dialog with no presets.",
+      "parentUuid": "105fb6fa_78eeb604",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -2485,6 +2701,24 @@
     },
     {
       "key": {
+        "uuid": "ed5b293d_8a142bf5",
+        "filename": "src/com/google/gct/idea/debugger/CloudExecutionStack.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "yes.  we null it out for subsequent loop iterations.",
+      "parentUuid": "cd24a5a6_dcc205b4",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_5a7b95ed",
         "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointType.java",
         "patchSetId": 14
@@ -2502,6 +2736,24 @@
         "endLine": 59,
         "endChar": 33
       },
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d595d45_8e1d5f91",
+        "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointType.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "yep:\nsuper(\"java-line\", DebuggerBundle.message(\"line.breakpoints.tab.title\"));",
+      "parentUuid": "8d1e2d58_5a7b95ed",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -2531,6 +2783,24 @@
     },
     {
       "key": {
+        "uuid": "4d5fd527_d06c1405",
+        "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointType.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "yeah, the question is how to make it clear.\nWe have an explicit menu (right click on the gutter, add cloud snapshot location).\nBut this seemed like the best alternative.",
+      "parentUuid": "cd24a5a6_9c336d70",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_9da80786",
         "filename": "src/com/google/gct/idea/debugger/actions/ToggleSnapshotLocation.java",
         "patchSetId": 14
@@ -2548,6 +2818,24 @@
         "endLine": 60,
         "endChar": 15
       },
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed5b293d_2a3d3f70",
+        "filename": "src/com/google/gct/idea/debugger/actions/ToggleSnapshotLocation.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-06T14:13:28Z",
+      "side": 1,
+      "message": "hmm good one.  Let me think about this a little bit more.  Right now, we aren\u0027t making any distinctions per module location.\n\nI actually think the explicit toggle action (this class) is ok.  It just wont work when we send it to the server.\n\nThe real issue here is the default left click action.  In multi-module projects, we probably want to only add a cloud breakpoint on cloud modules.  But it will be hard to detect cloud modules -- we surely wouldn\u0027t just look for our facet.  So I\u0027m not sure if its possible to do better, but we should try.",
+      "parentUuid": "8d1e2d58_9da80786",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
