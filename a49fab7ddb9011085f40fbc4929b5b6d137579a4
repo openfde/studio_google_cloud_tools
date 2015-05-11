@@ -16,6 +16,24 @@
       "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed5b293d_47294181",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T14:19:31Z",
+      "side": 1,
+      "message": "every time the popup is shown, initialize content is called.\nso if the user clicks \"new project\", the next time he drops down the popup, it will synchronize.",
+      "parentUuid": "ad7bf1ab_b5be600e",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
