@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad7bf1ab_b5e50050",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "I\u0027m going to bundle all my CL level comments on the commit message file as Gerrit doesn\u0027t seem to provide for incrementally saving comments outside of a file\u0027s context.\n\n1)\ncloud debugger run config, once selected has the run and debug buttons available. I guess they both do the same thing? Should we disable \u0027run\u0027?\n\n2)\nHow do we communicate to the user that this won\u0027t work for sdk\u003c 1.9.20\n\n3)\nWhen I have the cloud debugger run config selected and I click in the gutter I get watchpoints instead of breakpoints,  I also get a \u0027add cloud snapshot location\u0027 menu item when I right click, but I\u0027m not sure what it does.\n\n4)\nAlso the module selector when you start a cloud debug run config is a bit confusing. It shows a long string like \u00271-12312121\u0027, so I\u0027m not convinced a user would know what to make of it. Can we follow up with the API provider to make this module name reflect what the user would expect to see?\n\n5)\nin testing the watchpoints didn\u0027t work on pre-exisiting GCP projects.\n\n6)\nI was able to get into a state where my watchpoints had the checkmarks but the cloud debugger panel displays that no watchpoints have been set. We can talk offline and I\u0027ll try and reproduce.\n\n7)\nOnce you\u0027ve selected a module for a run config, you can\u0027t seem to change it. \n\n8)\nIn testing I managed to generate this, it happened after I had generated an action that should trigger a watchpoint:\nException in thread \"list breakpoints\" java.lang.NullPointerException\n\tat com.google.gct.idea.debugger.CloudDebugProcessState$1.compare(CloudDebugProcessState.java:185)\n\tat com.google.gct.idea.debugger.CloudDebugProcessState$1.compare(CloudDebugProcessState.java:135)\n\tat java.util.TimSort.countRunAndMakeAscending(TimSort.java:325)\n\tat java.util.TimSort.sort(TimSort.java:189)\n\tat java.util.TimSort.sort(TimSort.java:173)\n\tat java.util.Arrays.sort(Arrays.java:659)\n\tat java.util.Collections.sort(Collections.java:217)\n\tat com.google.gct.idea.debugger.CloudDebugProcessState.checkForChanges(CloudDebugProcessState.java:525)\n\tat com.google.gct.idea.debugger.CloudDebugProcessState.checkForChanges(CloudDebugProcessState.java:511)\n\tat com.google.gct.idea.debugger.CloudDebugProcessState.checkForChanges(CloudDebugProcessState.java:455)\n\tat com.google.gct.idea.debugger.CloudDebugProcess$3.run(CloudDebugProcess.java:169)\n\tat com.google.gct.idea.debugger.CloudDebugProcess$RunnableTimerTask.run(CloudDebugProcess.java:460)\n\tat java.util.TimerThread.mainLoop(Timer.java:555)\n\tat java.util.TimerThread.run(Timer.java:505)",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed5b293d_3139eb50",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 16
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "\u0027you can show notifications..\u0027 is a bit confusing. Perhaps \u0027Notifications will appear when new snapshots are available.\u0027",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d5fd527_87c89928",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "constant case and unit. Do jetbrains use \u0027our..\u0027 prefix for constants too?",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad921112_31149878",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "userEmail",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
