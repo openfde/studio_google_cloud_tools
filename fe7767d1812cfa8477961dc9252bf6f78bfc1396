@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "cdc58525_6ee6cf32",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessWatcher.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T17:44:13Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s abusive since the semantics of a single instance enum match so well to a singleton. It buys you  singleton semantics for serialization and the syntax precludes the chances of a race condition during initialization.  \n\nThat being said, in this case I don\u0027t really care, I think what\u0027s here is fine.",
+      "parentUuid": "ad7bf1ab_58194178",
+      "revId": "fe7767d1812cfa8477961dc9252bf6f78bfc1396",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9070061a_4e81c4d1",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessWatcher.java",
         "patchSetId": 12
