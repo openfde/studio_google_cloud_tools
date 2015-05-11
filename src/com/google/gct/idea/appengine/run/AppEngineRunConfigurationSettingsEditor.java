@@ -36,19 +36,20 @@ import java.awt.event.ActionListener;
 /** GUI for configuring App Engine Run Configurations */
 public class AppEngineRunConfigurationSettingsEditor extends SettingsEditor<AppEngineRunConfiguration> {
   private JTextField myServerPortField;
-  private JPanel mainPanel;
+  private JPanel myMainPanel;
   private JComboBox myModuleComboBox;
   private JTextField myVmArgsField;
   private TextFieldWithBrowseButton myWarPathField;
   private TextFieldWithBrowseButton myAppEngineSdkField;
   private JTextField myServerAddressField;
   private JCheckBox mySynchronizeWithBuildGradleCheckBox;
+  private JCheckBox myUpdateCheckCheckBox;
   private final Project myProject;
-  private final ConfigurationModuleSelector moduleSelector;
+  private final ConfigurationModuleSelector myModuleSelector;
 
   public AppEngineRunConfigurationSettingsEditor(Project project) {
     myProject = project;
-    moduleSelector = new ConfigurationModuleSelector(project, myModuleComboBox);
+    myModuleSelector = new ConfigurationModuleSelector(project, myModuleComboBox);
     myModuleComboBox.addActionListener(new ActionListener() {
       @Override
       public void actionPerformed(ActionEvent e) {
@@ -77,6 +78,7 @@ public class AppEngineRunConfigurationSettingsEditor extends SettingsEditor<AppE
     myServerPortField.setEditable(!isSync);
     myAppEngineSdkField.setEditable(!isSync);
     myVmArgsField.setEditable(!isSync);
+    myUpdateCheckCheckBox.setEnabled(!isSync);
   }
 
   // Syncs a run configuration with information from build.gradle via the App Engine Gradle facet
@@ -85,7 +87,7 @@ public class AppEngineRunConfigurationSettingsEditor extends SettingsEditor<AppE
   // configuration in the UI, we wouldn't need this.
   protected void syncWithBuildFile() {
 
-    AppEngineGradleFacet facet = AppEngineGradleFacet.getInstance(moduleSelector.getModule());
+    AppEngineGradleFacet facet = AppEngineGradleFacet.getInstance(myModuleSelector.getModule());
     if (facet != null) {
       AppEngineConfigurationProperties model = facet.getConfiguration().getState();
       if (model != null) {
@@ -94,6 +96,7 @@ public class AppEngineRunConfigurationSettingsEditor extends SettingsEditor<AppE
         myAppEngineSdkField.setText(model.APPENGINE_SDKROOT);
         myWarPathField.setText(model.WAR_DIR);
         myVmArgsField.setText(model.getJvmFlags());
+        myUpdateCheckCheckBox.setSelected(model.DISABLE_UPDATE_CHECK);
       }
     }
   }
@@ -109,26 +112,28 @@ public class AppEngineRunConfigurationSettingsEditor extends SettingsEditor<AppE
     myServerPortField.setText(configuration.getServerPort());
     myServerAddressField.setText(configuration.getServerAddress());
     myVmArgsField.setText(configuration.getVmArgs());
-    moduleSelector.reset(configuration);
-    mySynchronizeWithBuildGradleCheckBox.setSelected(configuration.getSyncWithGradle());
+    myModuleSelector.reset(configuration);
+    mySynchronizeWithBuildGradleCheckBox.setSelected(configuration.isSyncWithGradle());
+    myUpdateCheckCheckBox.setSelected(configuration.isDisableUpdateCheck());
     updateSync();
   }
 
   @Override
   protected void applyEditorTo(AppEngineRunConfiguration configuration) throws ConfigurationException {
-    moduleSelector.applyTo(configuration);
+    myModuleSelector.applyTo(configuration);
     configuration.setSdkPath(myAppEngineSdkField.getText());
     configuration.setServerAddress(myServerAddressField.getText());
     configuration.setServerPort(myServerPortField.getText());
     configuration.setVmArgs(myVmArgsField.getText());
     configuration.setWarPath(myWarPathField.getText());
     configuration.setSyncWithGradle(mySynchronizeWithBuildGradleCheckBox.isSelected());
+    configuration.setDisableUpdateCheck(myUpdateCheckCheckBox.isSelected());
   }
 
   @NotNull
   @Override
   protected JComponent createEditor() {
-    return mainPanel;
+    return myMainPanel;
   }
 
   @Override
