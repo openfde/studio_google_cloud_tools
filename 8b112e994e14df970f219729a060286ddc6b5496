@@ -16,6 +16,24 @@
       "revId": "8b112e994e14df970f219729a060286ddc6b5496",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad7bf1ab_38ffa579",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T16:35:38Z",
+      "side": 1,
+      "message": "it gets called each time the ui must be built for the popup.\nwhen the popup is closed, it and its content gets disposed.",
+      "parentUuid": "ed5b293d_278bedb7",
+      "revId": "8b112e994e14df970f219729a060286ddc6b5496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
