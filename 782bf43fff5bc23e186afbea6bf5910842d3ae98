@@ -1,0 +1,248 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cdc58525_6ec7af49",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "thanks for the useful comments.",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_10764456",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "should this use the same date format as CloudDebugHistoricalSnapshots?",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_b18740e2",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "This recursive thread creation that calls into a retrying method that generates its own thread seems pretty complex and scary. I\u0027m still trying to wrap my head around the semantics of the model and the intercations of the components so my suggestions are probably naive, but I\u0027m not totally getting why can\u0027t we confine the threading and retrying to the state (if that\u0027s really where we want to handle it). \n\nThe API around breakpoint state that I see so far is:\n- getBreakpoints() // this should always be in sync with the server when watching is turned on\n- addBreakpoint()\n- removeBreakpoint()\n- mutateBreakpoint()\n- addChangeListener()\n- startServerWatching()\n- stopServerWatching()\n\nIt may make sense to get Appu and I in a room again to drill the answer into our heads.",
+      "range": {
+        "startLine": 148,
+        "startChar": 6,
+        "endLine": 149,
+        "endChar": 73
+      },
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdc58525_6e548fda",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "units",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_31759078",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "does ImmutableList.of() work?",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_91623c86",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "how could this be not null?",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_b15f40bf",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "still seeing the same code here.",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_706b10a0",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "remove comment",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_b18180ff",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "delete comment",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_f00140c0",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "so we retry once and then give up? Internally I\u0027ve used a Retry class before that encapsulates this properly and provides exponential backoff, I wonder if Jetbrains or our available libraries provide a similar capability.",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_b023b8a1",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "case",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_f08dc003",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "could this method go on MyModel?",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_5197f447",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "case",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_b0d5f8e1",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T21:33:55Z",
+      "side": 1,
+      "message": "does Jetbrains ever display date anywhere in their UI? Are they not locale sensitive?",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
