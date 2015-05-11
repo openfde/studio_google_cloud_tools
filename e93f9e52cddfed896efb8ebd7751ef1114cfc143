@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ad7bf1ab_1813c95a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T16:55:21Z",
+      "side": 1,
+      "message": "I suggest we move some of these to a feedback doc so we can fix them with multiple changes.\nThe code is currently flagged off and iterating on this big changeset is just making it difficult.\n\n(1) feedback doc\n(2) feedback doc\n(3) that does the same thing.  It\u0027s the explicit version of adding a snapshot location that works regardless of the selected runconfig.\n(4) feedback doc.  I\u0027m waiting on the labelling change in the api, but we do need to send this feedback back to erez.\n(5) feedback to erez\n(6) most likely the threading issue erez is fixing for us.  But we\u0027ll test some more and see\n(7) let me change that in a subsequent change.\n(8) I\u0027ll fix this in a new patchset soon.",
+      "parentUuid": "ad7bf1ab_b5e50050",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ed5b293d_3139eb50",
         "filename": "resources/messages/CloudToolsBundle.properties",
         "patchSetId": 16
@@ -30,6 +48,24 @@
       "writtenOn": "2015-05-11T16:35:22Z",
       "side": 1,
       "message": "\u0027you can show notifications..\u0027 is a bit confusing. Perhaps \u0027Notifications will appear when new snapshots are available.\u0027",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad921112_129f1a63",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 16
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T16:55:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed5b293d_3139eb50",
       "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "ad7bf1ab_980d993c",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T16:55:21Z",
+      "side": 1,
+      "message": "they use both.  the caps tends to be for string literals and numeric constants, but not always.\nI suggest we use \"our\" for reference types and caps for literals.\n\nThis means I should flip the json_factory and the timeout above.",
+      "parentUuid": "4d5fd527_87c89928",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad921112_31149878",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
         "patchSetId": 16
@@ -64,6 +118,24 @@
       "writtenOn": "2015-05-11T16:35:22Z",
       "side": 1,
       "message": "userEmail",
+      "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad921112_b2abc681",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T16:55:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad921112_31149878",
       "revId": "e93f9e52cddfed896efb8ebd7751ef1114cfc143",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
