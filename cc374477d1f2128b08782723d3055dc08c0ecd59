@@ -1147,6 +1147,24 @@
     },
     {
       "key": {
+        "uuid": "4d5fd527_27d7adc6",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "could you add a comment?",
+      "parentUuid": "f00b02a7_2a36df60",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5034ce65_c2d16200",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
         "patchSetId": 14
@@ -1182,6 +1200,24 @@
     },
     {
       "key": {
+        "uuid": "4d5fd527_07dca9e4",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "comment",
+      "parentUuid": "d0027e8c_8f295d40",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "90fc86c6_c4997e53",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
         "patchSetId": 14
@@ -1211,6 +1247,24 @@
       "side": 1,
       "message": "it represents fully hydrated final breakpoints.\nErez implemented an option to strip out results from the get call.  this lowers the data transferred in some cases quite incredibly (cloud debugger demo went from 58MB to 8 *KB* ).\nthe upshot is that whenever we navigate to a snapshot, we\u0027ll need to load it fully into memory.  that what this hashmap is for.",
       "parentUuid": "90fc86c6_c4997e53",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad921112_910fac67",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "so he\u0027s returning the same type when he\u0027s only returning partial results?",
+      "parentUuid": "d0027e8c_4f0c85ef",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -2486,6 +2540,24 @@
       "side": 1,
       "message": "correct",
       "parentUuid": "706b9231_6faf5ce4",
+      "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed5b293d_27bd2d44",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessWatcher.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "could we make them look more key-like?",
+      "parentUuid": "d0027e8c_efefb183",
       "revId": "cc374477d1f2128b08782723d3055dc08c0ecd59",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
