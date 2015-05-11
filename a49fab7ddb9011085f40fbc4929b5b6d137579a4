@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "ad921112_d7d524e1",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T14:33:00Z",
+      "side": 1,
+      "message": "can we just hide this button if the user is not logged in?",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad7bf1ab_b5be600e",
         "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
         "patchSetId": 1
@@ -31,6 +48,40 @@
       "side": 1,
       "message": "every time the popup is shown, initialize content is called.\nso if the user clicks \"new project\", the next time he drops down the popup, it will synchronize.",
       "parentUuid": "ad7bf1ab_b5be600e",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad921112_37e568d3",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T14:33:00Z",
+      "side": 1,
+      "message": "should we do this after we synchronize?",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad921112_9799dc52",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T14:33:00Z",
+      "side": 1,
+      "message": "it looks like synchronize already guards against !loggedIn",
       "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
