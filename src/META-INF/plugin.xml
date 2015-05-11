@@ -48,6 +48,7 @@
     <checkoutProvider implementation="com.google.gct.idea.git.GcpCheckoutProvider"/>
     <vcsPopupProvider implementation="com.google.gct.idea.git.GcpQuickListContentProvider"/>
 
+    <stepsBeforeRunProvider implementation="com.google.gct.idea.appengine.deploy.DeployBeforeRunTaskProvider" />
     <programRunner implementation="com.google.gct.idea.debugger.CloudDebuggerRunner"/>
     <xdebugger.breakpointType implementation="com.google.gct.idea.debugger.CloudLineBreakpointType"/>
     <projectService serviceImplementation="com.google.gct.idea.debugger.CloudDebugProcessStateSerializer"/>

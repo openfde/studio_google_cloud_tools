@@ -58,6 +58,7 @@ public class AppEngineUpdateDialog extends DialogWrapper {
   private List<Module> myDeployableModules;
   private Project myProject;
   private Module myInitiallySelectedModule;
+  private AppEngineUpdater myAppEngineUpdater;
 
   private AppEngineUpdateDialog(Project project, List<Module> deployableModules, @Nullable Module selectedModule) {
     super(project, true);
@@ -77,15 +78,17 @@ public class AppEngineUpdateDialog extends DialogWrapper {
   }
 
   /**
-   * Shows a dialog to deploy a module to AppEngine.  Will force a login if required
+   *  * Shows a dialog to deploy a module to AppEngine.  Will force a login if required
    * If either the login fails or there are no valid modules to upload, it will return  after
    * displaying an error.
    *
    * @param project The project whose modules will be uploaded.
    * @param selectedModule The module selected by default in the deploy dialog.  Can be null.  If null or not a valid app engine module,
    *                       no module will be selected by default.
+   * @return the update task or null if canceled.
    */
-  static void show(final Project project, Module selectedModule) {
+  @Nullable
+  static AppEngineUpdater show(final Project project, Module selectedModule) {
 
     final java.util.List<Module> modules = new ArrayList<Module>();
 
@@ -105,7 +108,7 @@ public class AppEngineUpdateDialog extends DialogWrapper {
         XmlStringUtil.wrapInHtml(
           "This project does not contain any App Engine modules. To add an App Engine module for your project, <br> open “File > New Module…” menu and choose one of App Engine modules.")
         , "Error");
-      return;
+      return null;
     }
 
     if (selectedModule != null && !modules.contains(selectedModule)) {
@@ -121,6 +124,7 @@ public class AppEngineUpdateDialog extends DialogWrapper {
 
     AppEngineUpdateDialog dialog = new AppEngineUpdateDialog(project, modules, passedSelectedModule);
     DialogManager.show(dialog);
+    return dialog.myAppEngineUpdater;
   }
 
   @Nullable
@@ -247,8 +251,10 @@ public class AppEngineUpdateDialog extends DialogWrapper {
       close(OK_EXIT_CODE);  // We close before kicking off the update so it doesn't interfere with the output window coming to focus.
 
       // Kick off the upload.  detailed status will be shown in an output window.
-      new AppEngineUpdater(myProject, selectedModule, sdk, war, myElysiumProjectId.getText(), myVersion.getText(),
-                           client_secret, client_id, refresh_token).startUploading();
+      myAppEngineUpdater =
+        new AppEngineUpdater(myProject, selectedModule, sdk, war, myElysiumProjectId.getText(), myVersion.getText(), client_secret,
+                             client_id, refresh_token);
+      myAppEngineUpdater.startUploading();
     }
   }
 

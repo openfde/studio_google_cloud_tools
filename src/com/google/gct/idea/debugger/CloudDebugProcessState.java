@@ -250,7 +250,7 @@ public class CloudDebugProcessState implements RunProfileState {
           //So we query the server to get this final on a worker thread and then run the runnable back on ui
           GetBreakpointResponse response;
           try {
-            //System.out.println("breakpoints().get(getDebuggeeId(), id).execute at " + System.currentTimeMillis());
+            System.out.println("breakpoints().get(getDebuggeeId(), id).execute at " + System.currentTimeMillis());
             response = myCloudDebuggerClient.debuggees().breakpoints().get(getDebuggeeId(), id).execute();
             Breakpoint result = response.getBreakpoint();
             if (result != null) {
@@ -333,7 +333,7 @@ public class CloudDebugProcessState implements RunProfileState {
       throw new AssertionError("Supplied credentials were null.");
     }
     try {
-      //System.out.println("debuggees().breakpoints().delete at " + System.currentTimeMillis());
+      System.out.println("debuggees().breakpoints().delete at " + System.currentTimeMillis());
       myCloudDebuggerClient.debuggees().breakpoints().delete(getDebuggeeId(), breakpointId).execute();
     }
     catch (IOException ex) {
@@ -386,7 +386,7 @@ public class CloudDebugProcessState implements RunProfileState {
         }
       }
 
-      //System.out.println("debuggees().breakpoints().set at " + System.currentTimeMillis());
+      System.out.println("debuggees().breakpoints().set at " + System.currentTimeMillis());
       SetBreakpointResponse addResponse = myCloudDebuggerClient.debuggees()
         .breakpoints().set(getDebuggeeId(), serverBreakpoint).execute();
 
@@ -493,14 +493,14 @@ public class CloudDebugProcessState implements RunProfileState {
 
     List<Breakpoint> currentList;
     try {
-      //System.out.println("debuggees().breakpoints().list at " + System.currentTimeMillis() + " with " + (tokenToSend != null ? tokenToSend : "null"));
+      System.out.println("debuggees().breakpoints().list at " + System.currentTimeMillis() + " with " + (tokenToSend != null ? tokenToSend : "null"));
       Debugger debugger = blockingCall ? myBlockingDebuggerClient : myCloudDebuggerClient;
       ListBreakpointsResponse response =
         debugger.debuggees().breakpoints().list(getDebuggeeId()).setIncludeInactive(Boolean.TRUE).setAction("CAPTURE")
           .setStripResults(Boolean.TRUE).setWaitToken(tokenToSend).execute();
       currentList = response.getBreakpoints();
       String responseWaitToken = response.getWaitToken();
-      //System.out.println("response at " + System.currentTimeMillis() + " with " + responseWaitToken);
+      System.out.println("response at " + System.currentTimeMillis() + " with " + responseWaitToken);
       if (blockingCall) {
         changed = true;
       }
@@ -515,7 +515,7 @@ public class CloudDebugProcessState implements RunProfileState {
       myWaitToken = responseWaitToken;
     }
     catch (SocketTimeoutException ex) {
-      //System.out.println("SocketTimeoutException");
+      System.out.println("SocketTimeoutException");
       // Timeout is expected on a hanging get.
       return false;
     }
@@ -524,10 +524,10 @@ public class CloudDebugProcessState implements RunProfileState {
       // we need to requery.
       if (ex.getDetails().getCode() == 409) {
         if (retry) {
-          //System.out.println("409 retry");
+          System.out.println("409 retry");
           return checkForChanges(blockingCall, false);
         }
-        //System.out.println("409 ??");
+        System.out.println("409 ??");
         return false;
       }
       LOG.warn("exception listing breakpoints", ex);
