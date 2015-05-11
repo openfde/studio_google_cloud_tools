@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "2dd541cf_510a9459",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessWatcher.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T17:52:46Z",
+      "side": 1,
+      "message": "Yeah I\u0027d say that\u0027s only important if you need lazy initialization because the ctor is expensive.  In that case, its very easy to make the on-demand creation not thread-safe.\n\nthe ctor here is pretty cheap",
+      "parentUuid": "cdc58525_6ee6cf32",
+      "revId": "fe7767d1812cfa8477961dc9252bf6f78bfc1396",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9070061a_4e81c4d1",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessWatcher.java",
         "patchSetId": 12
