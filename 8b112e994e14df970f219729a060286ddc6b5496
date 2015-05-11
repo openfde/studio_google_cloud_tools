@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ed5b293d_278bedb7",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:11:15Z",
+      "side": 1,
+      "message": "does initializeContent get called just once for a ProjectSelector?",
+      "revId": "8b112e994e14df970f219729a060286ddc6b5496",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
