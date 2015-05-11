@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ad921112_17a5cc7f",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T14:43:42Z",
+      "side": 1,
+      "message": "yes, but that\u0027s not related to this change.\nsuggest we file a separate bug for that.",
+      "parentUuid": "ad921112_d7d524e1",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad7bf1ab_b5be600e",
         "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
         "patchSetId": 1
@@ -71,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "ad921112_d7ae8461",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T14:43:42Z",
+      "side": 1,
+      "message": "no, i only want to ever call synchronize once when its dirty.  if some error makes it popup back up, then the user will have to hit refresh again.\nsynchronize is async anyway, so making the call after the call to synchronize doesn\u0027t do much except make the code a little less robust.",
+      "parentUuid": "ad921112_37e568d3",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad921112_9799dc52",
         "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
         "patchSetId": 1
@@ -82,6 +118,24 @@
       "writtenOn": "2015-05-11T14:33:00Z",
       "side": 1,
       "message": "it looks like synchronize already guards against !loggedIn",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad921112_178e2c00",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-11T14:43:42Z",
+      "side": 1,
+      "message": "well it updates the model based on the sign on state -- so it does do some processing, but this guard is probably not necessary.  I\u0027ll remove it.",
+      "parentUuid": "ad921112_9799dc52",
       "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
