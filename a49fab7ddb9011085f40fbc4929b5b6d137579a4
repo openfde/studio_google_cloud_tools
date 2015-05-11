@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad7bf1ab_b5be600e",
+        "filename": "src/com/google/gct/idea/elysium/ProjectSelector.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T14:13:41Z",
+      "side": 1,
+      "message": "so initializeContent gets called after the user elects to create a new project?",
+      "revId": "a49fab7ddb9011085f40fbc4929b5b6d137579a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
