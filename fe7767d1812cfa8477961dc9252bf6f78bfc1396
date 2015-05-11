@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9070061a_8e7bbc73",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessWatcher.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "a kind of neat pattern I like for singletons like this one is to declare them as enums. It\u0027s in effective java. It\u0027s a pattern you don\u0027t seem much, and up to taste, so ymmv.",
+      "revId": "fe7767d1812cfa8477961dc9252bf6f78bfc1396",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9070061a_4e81c4d1",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessWatcher.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-11T16:35:22Z",
+      "side": 1,
+      "message": "I\u0027m not sure this needs to be volatile. It\u0027s only ever accessed from a synchronized method.  I wish I understood better the concurrency model in jetbrains.",
+      "range": {
+        "startLine": 53,
+        "startChar": 10,
+        "endLine": 53,
+        "endChar": 18
+      },
+      "revId": "fe7767d1812cfa8477961dc9252bf6f78bfc1396",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
