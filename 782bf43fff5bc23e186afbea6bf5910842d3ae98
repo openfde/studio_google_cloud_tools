@@ -59,6 +59,24 @@
     },
     {
       "key": {
+        "uuid": "cdc58525_f455b022",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-12T13:13:22Z",
+      "side": 1,
+      "message": "recursive thread?\nretrying method?\nthread creating its own thread?\n\nare you actually looking at the same code?\n\n1. modal task to do some expensive things (hardrefresh, initial checkforchanges)\n2. set up a timer which repeats after a short period",
+      "parentUuid": "2dd541cf_b18740e2",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cdc58525_6e548fda",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
         "patchSetId": 18
