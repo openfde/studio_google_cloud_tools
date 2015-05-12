@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "cdc58525_f70132c0",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-12T18:24:28Z",
+      "side": 1,
+      "message": "App Engine.",
+      "parentUuid": "cdc58525_54ae049a",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0ddcfdfb_397b333d",
         "filename": "resources/messages/CloudToolsBundle.properties",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-05-12T13:26:17Z",
       "side": 1,
       "message": "I wouldn\u0027t bother specifying valid range. It\u0027s different by operating system anyway.",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_1a3f41da",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-12T18:24:28Z",
+      "side": 1,
+      "message": "But that\u0027s the range we\u0027re checking against. Those should probably be configurable by messaging though. I\u0027m okay taking it out though, is that really the way to go?",
+      "parentUuid": "0ddcfdfb_397b333d",
       "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "cdc58525_d70436d3",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-12T18:24:28Z",
+      "side": 1,
+      "message": "Yeah I don\u0027t know, let me take another look at it",
+      "parentUuid": "2dd541cf_d7de7406",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0ddcfdfb_b98643ad",
         "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfigurationSettingsEditor.form",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2015-05-12T13:32:16Z",
       "side": 1,
       "message": "So the user checks the checkbox to disable the check?\nSeems more intuitive to instead have the checkbox default to set and have it mean \"check for sdk updates automatically\".",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdc58525_37f01a5f",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfigurationSettingsEditor.form",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-12T18:24:28Z",
+      "side": 1,
+      "message": "Yeah it\u0027s kind of dumb, but it more accurate reflects the default behavior and the config flag (--disable_update_check)",
+      "parentUuid": "0ddcfdfb_b98643ad",
       "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
