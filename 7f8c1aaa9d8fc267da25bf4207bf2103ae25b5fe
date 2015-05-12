@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cdc58525_54ae049a",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-12T13:26:17Z",
+      "side": 1,
+      "message": "is it App-Engine or App Engine?",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_397b333d",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-12T13:26:17Z",
+      "side": 1,
+      "message": "I wouldn\u0027t bother specifying valid range. It\u0027s different by operating system anyway.",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dd541cf_d7de7406",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-12T13:26:17Z",
+      "side": 1,
+      "message": "this comment worries me. Why are we changing it if we don\u0027t know what it\u0027s for.",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
