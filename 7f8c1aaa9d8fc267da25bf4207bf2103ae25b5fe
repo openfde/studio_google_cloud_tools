@@ -50,6 +50,23 @@
       "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ddcfdfb_b98643ad",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfigurationSettingsEditor.form",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-12T13:32:16Z",
+      "side": 1,
+      "message": "So the user checks the checkbox to disable the check?\nSeems more intuitive to instead have the checkbox default to set and have it mean \"check for sdk updates automatically\".",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
