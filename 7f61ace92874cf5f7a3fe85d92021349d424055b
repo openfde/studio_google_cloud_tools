@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2dcf0174_8ae00f13",
+        "filename": "src/com/google/gct/idea/appengine/action/NewEndpointFromClassAction.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-13T20:28:38Z",
+      "side": 1,
+      "message": "I think we might need to trigger a gradle assemble here. Does this do that?",
+      "range": {
+        "startLine": 171,
+        "startChar": 1,
+        "endLine": 174,
+        "endChar": 5
+      },
+      "revId": "7f61ace92874cf5f7a3fe85d92021349d424055b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
