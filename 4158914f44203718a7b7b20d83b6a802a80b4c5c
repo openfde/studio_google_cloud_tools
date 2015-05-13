@@ -34,6 +34,24 @@
       "revId": "4158914f44203718a7b7b20d83b6a802a80b4c5c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed0a495c_381aed26",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineGradleBeforeRunTaskProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T20:11:48Z",
+      "side": 1,
+      "message": "yeah, but wasn\u0027t this executed before we added the gradle synch?  Why add it now?",
+      "parentUuid": "cdf105a4_744f6017",
+      "revId": "4158914f44203718a7b7b20d83b6a802a80b4c5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
