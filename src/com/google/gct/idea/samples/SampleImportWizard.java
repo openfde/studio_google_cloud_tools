@@ -70,6 +70,12 @@ public class SampleImportWizard extends DynamicWizard {
     // our single path is performing the finishing actions
   }
 
+  @NotNull
+  @Override
+  protected String getProgressTitle() {
+    return "Importing...";
+  }
+
   @Override
   protected String getWizardActionDescription() {
     return GctBundle.message("sample.import.title");
