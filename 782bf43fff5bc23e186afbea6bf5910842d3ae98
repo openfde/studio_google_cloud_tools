@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "cdf105a4_144a5c87",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T17:58:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ddcfdfb_10764456",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dd541cf_b18740e2",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
         "patchSetId": 18
@@ -128,6 +146,24 @@
     },
     {
       "key": {
+        "uuid": "cdf105a4_74148079",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T17:58:06Z",
+      "side": 1,
+      "message": "bug when I converted to listenablefuture",
+      "parentUuid": "2dd541cf_91623c86",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dd541cf_b15f40bf",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
         "patchSetId": 18
@@ -162,6 +198,24 @@
     },
     {
       "key": {
+        "uuid": "ed0a495c_75248067",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T17:58:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ddcfdfb_706b10a0",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dd541cf_b18180ff",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
         "patchSetId": 18
@@ -179,6 +233,24 @@
     },
     {
       "key": {
+        "uuid": "ed0a495c_55297c3b",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T17:58:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2dd541cf_b18180ff",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0ddcfdfb_f00140c0",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
         "patchSetId": 18
@@ -190,6 +262,24 @@
       "writtenOn": "2015-05-11T21:33:55Z",
       "side": 1,
       "message": "so we retry once and then give up? Internally I\u0027ve used a Retry class before that encapsulates this properly and provides exponential backoff, I wonder if Jetbrains or our available libraries provide a similar capability.",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf105a4_f407d049",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 528,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T17:58:06Z",
+      "side": 1,
+      "message": "nothing that fancy is needed here.\nIt just retries a single time on a 409.",
+      "parentUuid": "0ddcfdfb_f00140c0",
       "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -230,6 +320,24 @@
     },
     {
       "key": {
+        "uuid": "ed0a495c_75c800f6",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T17:58:06Z",
+      "side": 1,
+      "message": "unfortunately not because it needs the selected state from the table -- which isn\u0027t in the model.",
+      "parentUuid": "0ddcfdfb_f08dc003",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dd541cf_5197f447",
         "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
         "patchSetId": 18
@@ -258,6 +366,24 @@
       "writtenOn": "2015-05-11T21:33:55Z",
       "side": 1,
       "message": "does Jetbrains ever display date anywhere in their UI? Are they not locale sensitive?",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dcf0174_a790ae1b",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-13T17:58:06Z",
+      "side": 1,
+      "message": "its not immutable, so this is the correct case, right?",
+      "parentUuid": "2dd541cf_5197f447",
       "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
