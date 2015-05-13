@@ -52,6 +52,24 @@
       "revId": "4158914f44203718a7b7b20d83b6a802a80b4c5c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2dcf0174_ead51b3a",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineGradleBeforeRunTaskProvider.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-13T20:24:15Z",
+      "side": 1,
+      "message": "Oh I see, well this is more related to this bug : https://code.google.com/p/android/issues/detail?id\u003d168875\n\nWhere a build was rebuilding the whole project instead of just this module. Run configurations used to add \"Make\" as the default run before task which would do a project wide assemble. Now we use our own provider which executes this.",
+      "parentUuid": "ed0a495c_381aed26",
+      "revId": "4158914f44203718a7b7b20d83b6a802a80b4c5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
