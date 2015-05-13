@@ -37,10 +37,7 @@ import com.google.gct.idea.appengine.wizard.CloudTemplateUtils;
 import com.google.gct.idea.util.GctTracking;
 import com.intellij.codeInsight.AnnotationUtil;
 import com.intellij.codeInsight.actions.ReformatCodeProcessor;
-import com.intellij.openapi.actionSystem.ActionPlaces;
-import com.intellij.openapi.actionSystem.AnAction;
-import com.intellij.openapi.actionSystem.AnActionEvent;
-import com.intellij.openapi.actionSystem.LangDataKeys;
+import com.intellij.openapi.actionSystem.*;
 import com.intellij.openapi.application.ApplicationManager;
 import com.intellij.openapi.command.CommandProcessor;
 import com.intellij.openapi.command.WriteCommandAction;
@@ -170,6 +167,11 @@ public class NewEndpointFromClassAction extends AnAction {
     String fileName = psiJavaFile.getName();
     String classType = fileName.substring(0, fileName.lastIndexOf('.'));
     doAction(project, module, packageName, directory, classType, isObjectifyEntity, idType, idName, idGetterName);
+
+    AnAction compileDirty = ActionManager.getInstance().getAction("CompileDirty");
+    if(compileDirty != null) {
+      compileDirty.actionPerformed(e);
+    }
   }
 
   @Nullable
