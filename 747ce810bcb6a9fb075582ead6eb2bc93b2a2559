@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "adc3f158_5b709b88",
+        "filename": "resources/icons/GoogleCloudToolsIcons.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-14T22:42:36Z",
+      "side": 1,
+      "message": "add underscores between words?",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 59
+      },
+      "revId": "747ce810bcb6a9fb075582ead6eb2bc93b2a2559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "adc3f158_5b497b40",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-14T22:42:36Z",
+      "side": 1,
+      "message": "I think this needs to be updated to cloudIdeBreakpoint",
+      "range": {
+        "startLine": 54,
+        "startChar": 3,
+        "endLine": 54,
+        "endChar": 21
+      },
+      "revId": "747ce810bcb6a9fb075582ead6eb2bc93b2a2559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "adc3f158_fb1407f6",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-14T22:42:36Z",
+      "side": 1,
+      "message": "If we wanted state to be dumb, would it make more sense to move myCloudDebuggerClient out of here and into a controller. (Or?) move all operations on the myCloudDebuggerClient (initialize, delete, etc) into a controller?",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 71,
+        "endChar": 41
+      },
+      "revId": "747ce810bcb6a9fb075582ead6eb2bc93b2a2559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "adc3f158_fb6087b7",
+        "filename": "src/com/google/gct/idea/debugger/JavaUtil.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-14T22:42:36Z",
+      "side": 1,
+      "message": "Not sure JavaUtil is the best name for this class.",
+      "range": {
+        "startLine": 37,
+        "startChar": 13,
+        "endLine": 37,
+        "endChar": 22
+      },
+      "revId": "747ce810bcb6a9fb075582ead6eb2bc93b2a2559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6de499f7_01714e07",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryState.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-14T22:42:36Z",
+      "side": 1,
+      "message": "For separation purposes would it make sense to have this outside the state object?",
+      "range": {
+        "startLine": 306,
+        "startChar": 1,
+        "endLine": 306,
+        "endChar": 43
+      },
+      "revId": "747ce810bcb6a9fb075582ead6eb2bc93b2a2559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "adc3f158_fb9167cc",
+        "filename": "src/com/google/gct/idea/debugger/ui/BreakpointConfigurationPanel.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-14T22:42:36Z",
+      "side": 1,
+      "message": "Do you know why other classes that use XDebuggerTreePanel do     \n\nDnDManager.getInstance().unregisterTarget(this, myTreePanel.getTree());\n\ninstead of disposing the tree directly?",
+      "range": {
+        "startLine": 164,
+        "startChar": 1,
+        "endLine": 164,
+        "endChar": 25
+      },
+      "revId": "747ce810bcb6a9fb075582ead6eb2bc93b2a2559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
