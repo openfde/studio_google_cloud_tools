@@ -176,6 +176,24 @@
     },
     {
       "key": {
+        "uuid": "8d70ed19_67a30c7f",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-18T14:40:42Z",
+      "side": 1,
+      "message": "that means breakpoints as opposed to dynamic logs.",
+      "parentUuid": "adc3f158_f887ade0",
+      "revId": "747ce810bcb6a9fb075582ead6eb2bc93b2a2559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "adc3f158_fb6087b7",
         "filename": "src/com/google/gct/idea/debugger/JavaUtil.java",
         "patchSetId": 19
