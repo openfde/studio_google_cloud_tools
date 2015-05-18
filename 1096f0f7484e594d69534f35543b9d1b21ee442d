@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d98b58f_0819cb79",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-18T17:47:48Z",
+      "side": 1,
+      "message": "Actually, can you place this in CloudToolsBundle.properties and use GctBundle.message.  (see getWizardActionDescription below)",
+      "revId": "1096f0f7484e594d69534f35543b9d1b21ee442d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
