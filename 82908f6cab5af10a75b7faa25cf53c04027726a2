@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4d98b58f_88595b60",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 7
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-18T18:03:44Z",
+      "side": 1,
+      "message": "Yeah.",
+      "parentUuid": "8d70ed19_c7cf60d9",
+      "revId": "82908f6cab5af10a75b7faa25cf53c04027726a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d70ed19_e7cc5ce7",
         "filename": "resources/messages/CloudToolsBundle.properties",
         "patchSetId": 7
@@ -30,6 +48,24 @@
       "writtenOn": "2015-05-18T17:16:05Z",
       "side": 1,
       "message": "inconsistent usage of App-Engine vs \"App Engine\" in other text.",
+      "revId": "82908f6cab5af10a75b7faa25cf53c04027726a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d9b818e_0429b807",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 7
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-18T18:03:44Z",
+      "side": 1,
+      "message": "I thought I fixed this. Strange.",
+      "parentUuid": "8d70ed19_e7cc5ce7",
       "revId": "82908f6cab5af10a75b7faa25cf53c04027726a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "2d9b818e_e42db413",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-18T18:03:44Z",
+      "side": 1,
+      "message": "It\u0027s kind of tied to the var name, no?",
+      "parentUuid": "0da23dbf_e99b4d70",
+      "revId": "82908f6cab5af10a75b7faa25cf53c04027726a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d70ed19_a7eb4422",
         "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
         "patchSetId": 7
@@ -70,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "8d70ed19_c7c120a0",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-18T18:03:44Z",
+      "side": 1,
+      "message": "I guess I should ask if anyone uses the result of our specific implementation of getValidModules(). I don\u0027t think it ever gets called, but it\u0027s abstract for ModuleBasedConfiguration\u003c.....\u003e",
+      "parentUuid": "8d70ed19_a7eb4422",
+      "revId": "82908f6cab5af10a75b7faa25cf53c04027726a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d98b58f_e8490794",
         "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfigurationSettingsEditor.form",
         "patchSetId": 7
@@ -81,6 +153,24 @@
       "writtenOn": "2015-05-18T17:16:05Z",
       "side": 1,
       "message": "localization",
+      "revId": "82908f6cab5af10a75b7faa25cf53c04027726a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d70ed19_cad5a73a",
+        "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfigurationSettingsEditor.form",
+        "patchSetId": 7
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-18T18:03:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d98b58f_e8490794",
       "revId": "82908f6cab5af10a75b7faa25cf53c04027726a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
