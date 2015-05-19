@@ -16,6 +16,24 @@
       "revId": "1096f0f7484e594d69534f35543b9d1b21ee442d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df739e2_e9321123",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizard.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2015-05-19T07:10:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4d98b58f_0819cb79",
+      "revId": "1096f0f7484e594d69534f35543b9d1b21ee442d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
