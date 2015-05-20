@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d2aad12_7decab3a",
+        "filename": "resources/icons/GoogleCloudToolsIcons.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "let\u0027s have start a thread with kuyk to review the artwork we\u0027re using. (we can update them post commit)",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_3e0b8d27",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 20
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "there are a bunch of empty lines at the bottom of the file",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_5eb689cc",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "add a break between paragraphs.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_aaf99795",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "I can\u0027t tell what the map keys are here and for myDebuggerClientBreakpoints by the name of the variable.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_4a0b2326",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "you\u0027re also missing a param",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_0a1e8b61",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "this should be private.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_2a0ee736",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "if you have javadoc, you have to include comments.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2aad12_fdff5bdf",
+        "filename": "src/com/google/gct/idea/debugger/actions/ToggleSnapshotLocation.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "So far we\u0027ve been calling action classes ...Action.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_8a561b2d",
+        "filename": "src/com/google/gct/idea/debugger/actions/ToggleSnapshotLocation.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "snapshot.location",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2aad12_9dad07ec",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "these cursors look immutable. You should constant case them.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_de185978",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "units",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2aad12_dda37f00",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "units",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
