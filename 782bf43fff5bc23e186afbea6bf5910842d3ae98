@@ -387,6 +387,24 @@
       "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2aad12_bdb24347",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 18
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-20T15:44:05Z",
+      "side": 1,
+      "message": "whadayaknow! good point.",
+      "parentUuid": "2dcf0174_a790ae1b",
+      "revId": "782bf43fff5bc23e186afbea6bf5910842d3ae98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
