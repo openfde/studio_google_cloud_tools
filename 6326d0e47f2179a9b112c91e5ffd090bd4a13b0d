@@ -19,6 +19,52 @@
     },
     {
       "key": {
+        "uuid": "cd302581_b97a5b36",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 20
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-20T17:59:48Z",
+      "side": 1,
+      "message": "Do we use double spaces for sentences? I don\u0027t know",
+      "range": {
+        "startLine": 154,
+        "startChar": 40,
+        "endLine": 154,
+        "endChar": 41
+      },
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_5980e794",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 20
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-20T17:59:48Z",
+      "side": 1,
+      "message": "here too?",
+      "range": {
+        "startLine": 159,
+        "startChar": 46,
+        "endLine": 159,
+        "endChar": 48
+      },
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad2bf115_3e0b8d27",
         "filename": "resources/messages/CloudToolsBundle.properties",
         "patchSetId": 20
@@ -36,6 +82,75 @@
     },
     {
       "key": {
+        "uuid": "8d2aad12_97ade6eb",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-20T17:59:48Z",
+      "side": 1,
+      "message": "often but not always?",
+      "range": {
+        "startLine": 48,
+        "startChar": 33,
+        "endLine": 48,
+        "endChar": 38
+      },
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_9e6f41aa",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-20T17:59:48Z",
+      "side": 1,
+      "message": "What does this comment mean?",
+      "range": {
+        "startLine": 103,
+        "startChar": 9,
+        "endLine": 103,
+        "endChar": 126
+      },
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_5e5a090c",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-20T17:59:48Z",
+      "side": 1,
+      "message": "spacing?",
+      "range": {
+        "startLine": 131,
+        "startChar": 1,
+        "endLine": 135,
+        "endChar": 24
+      },
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad2bf115_5eb689cc",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
         "patchSetId": 20
@@ -47,6 +162,29 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "add a break between paragraphs.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_de75b9fb",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugRunConfiguration.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-20T17:59:48Z",
+      "side": 1,
+      "message": "Module.EMPTY_ARRAY ?",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 25
+      },
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -115,6 +253,29 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "if you have javadoc, you have to include comments.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_ea754ffb",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateHangingGetController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-20T17:59:48Z",
+      "side": 1,
+      "message": "The recursive like style here doesn\u0027t cause any problems, yeah?",
+      "range": {
+        "startLine": 49,
+        "startChar": 1,
+        "endLine": 50,
+        "endChar": 69
+      },
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
