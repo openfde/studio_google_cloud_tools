@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "cd302581_e5090065",
+        "filename": "resources/icons/GoogleCloudToolsIcons.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d2aad12_7decab3a",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd302581_b97a5b36",
         "filename": "resources/messages/CloudToolsBundle.properties",
         "patchSetId": 20
@@ -36,6 +54,24 @@
         "endLine": 154,
         "endChar": 41
       },
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_050f5c68",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 20
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd302581_b97a5b36",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -65,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "ad2bf115_c931811d",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 20
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "I always have, but I think its not correct.",
+      "parentUuid": "cd302581_5980e794",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad2bf115_3e0b8d27",
         "filename": "resources/messages/CloudToolsBundle.properties",
         "patchSetId": 20
@@ -76,6 +130,24 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "there are a bunch of empty lines at the bottom of the file",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_69270de2",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 20
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad2bf115_3e0b8d27",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -105,6 +177,24 @@
     },
     {
       "key": {
+        "uuid": "ad2bf115_491ed18c",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "if the user copies or deletes a breakpoint from the historical snapshot window, it doesn\u0027t come through here since thats not part of the intellij fx.",
+      "parentUuid": "8d2aad12_97ade6eb",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad2bf115_9e6f41aa",
         "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
         "patchSetId": 20
@@ -122,6 +212,24 @@
         "endLine": 103,
         "endChar": 126
       },
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_e95b1d61",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "it means we should not serialize \"created by server\" because it can cause issues on restart.  it would cause breakpoints not to get properly registered on attach.",
+      "parentUuid": "ad2bf115_9e6f41aa",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -151,6 +259,24 @@
     },
     {
       "key": {
+        "uuid": "8d2aad12_c8ef3f80",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad2bf115_5e5a090c",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad2bf115_5eb689cc",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
         "patchSetId": 20
@@ -162,6 +288,24 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "add a break between paragraphs.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_25085859",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad2bf115_5eb689cc",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -191,6 +335,24 @@
     },
     {
       "key": {
+        "uuid": "8d2aad12_28ffd32d",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugRunConfiguration.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad2bf115_de75b9fb",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd302581_aaf99795",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
         "patchSetId": 20
@@ -202,6 +364,24 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "I can\u0027t tell what the map keys are here and for myDebuggerClientBreakpoints by the name of the variable.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2aad12_e819db32",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd302581_aaf99795",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -259,6 +439,24 @@
     },
     {
       "key": {
+        "uuid": "ad2bf115_49501130",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd302581_4a0b2326",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd302581_ea754ffb",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugStateHangingGetController.java",
         "patchSetId": 20
@@ -282,6 +480,24 @@
     },
     {
       "key": {
+        "uuid": "cd302581_652730e2",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugStateHangingGetController.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Nope, its fine.  The timer doesn\u0027t have a period so only runs once.  This call is adding a new timer.\n\nPERIOD_MS is actually passed as the delay but for our purposes acts as the delay.",
+      "parentUuid": "cd302581_ea754ffb",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d2aad12_fdff5bdf",
         "filename": "src/com/google/gct/idea/debugger/actions/ToggleSnapshotLocation.java",
         "patchSetId": 20
@@ -293,6 +509,24 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "So far we\u0027ve been calling action classes ...Action.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd302581_8524ccdc",
+        "filename": "src/com/google/gct/idea/debugger/actions/ToggleSnapshotLocation.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d2aad12_fdff5bdf",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -316,6 +550,24 @@
     },
     {
       "key": {
+        "uuid": "8d2aad12_e8423b01",
+        "filename": "src/com/google/gct/idea/debugger/actions/ToggleSnapshotLocation.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd302581_8a561b2d",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d2aad12_9dad07ec",
         "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
         "patchSetId": 20
@@ -327,6 +579,24 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "these cursors look immutable. You should constant case them.",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_e9ad5d9c",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d2aad12_9dad07ec",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -350,6 +620,24 @@
     },
     {
       "key": {
+        "uuid": "ad2bf115_69a2adab",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad2bf115_de185978",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d2aad12_dda37f00",
         "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
         "patchSetId": 20
@@ -361,6 +649,24 @@
       "writtenOn": "2015-05-20T15:44:05Z",
       "side": 1,
       "message": "units",
+      "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2aad12_8834e78a",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 20
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-21T16:35:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d2aad12_dda37f00",
       "revId": "6326d0e47f2179a9b112c91e5ffd090bd4a13b0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
