@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "cdf105a4_514eb64a",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-21T20:32:59Z",
+      "side": 1,
+      "message": "I",
+      "parentUuid": "2dd541cf_1a3f41da",
+      "revId": "7f8c1aaa9d8fc267da25bf4207bf2103ae25b5fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2dd541cf_d7de7406",
         "filename": "src/com/google/gct/idea/appengine/run/AppEngineRunConfiguration.java",
         "patchSetId": 1
