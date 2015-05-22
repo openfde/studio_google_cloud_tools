@@ -1,0 +1,623 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d0c61ed_5c3ab194",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "this shouldn\u0027t happen normally should it? Should we log a warn?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_4137748f",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "same here.",
+      "range": {
+        "startLine": 104,
+        "startChar": 12,
+        "endLine": 104,
+        "endChar": 13
+      },
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_fea0dd1c",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "@param @throws and @return are usually fragments and shouldn\u0027t be capitalized or have a period. Method level javadocs should be complete sentences and capitalized and punctuated.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_01760c55",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "should we check this at the beginning of the method?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_e17a0037",
+        "filename": "src/com/google/gct/idea/debugger/CloudBreakpointHandler.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "the way intellij formats this is pretty silly",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_1e6dcdfe",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugGlobalPoller.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "do you mean to be using a different class for logging?",
+      "range": {
+        "startLine": 42,
+        "startChar": 64,
+        "endLine": 42,
+        "endChar": 65
+      },
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_5e92b1d1",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugGlobalPoller.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "when does this stop?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_1cd959f5",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "is this comma required?",
+      "range": {
+        "startLine": 154,
+        "startChar": 90,
+        "endLine": 154,
+        "endChar": 91
+      },
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_4169346b",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "random idea, background listen as long as there are listeners?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_2166a89c",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "I think the fact this method returns a Future implies that it\u0027s async.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_6160b07e",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "should resolveBreakpointsAsync ever return null?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_c1bd444b",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "That reminds me, this date format is not locale sensitive.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_e1ccc00a",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "why a different date format here?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_1e1149d6",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "should this always be immutable? should clients of this be able to mofify this list?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_81bcdc48",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessState.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "should we be making a copy here?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_7e1e8de5",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "maybe IllegalStateException?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_bcf02d64",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "same here.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_9e2d5915",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "I don\u0027t totally see what purpose the Ref holder is serving.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_3c053dcd",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "I don\u0027t follow what\u0027s going on here? Why do we return an old version here?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_e1a5e02a",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "does the generated One Platform java library not have async equivalents for these methods?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_01a1ec1e",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "why do you need to set the future value on the UI thread?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_3e3d253e",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "wouldn\u0027t most of these client or state \u003d\u003d null conditions be errors?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad2bf115_7e802095",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebuggerClient.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "why is the method @Nullable?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_0123ac28",
+        "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointProperties.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "I\u0027m pretty sure there\u0027s an Arrays.equals in the standard lib",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_9eff19e1",
+        "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointType.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "why is this commented out?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_e1b20048",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "s/compares/compared",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_be75b5fc",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "does this need to be threadsafe?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_5cb91156",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "the constructor args are impenetrable.  /* constructorArgName */ comments would improve things a bit.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_c18c248e",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "if this could be caused by the network we want to demote to warn.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_3e6a4519",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "do these need to be fully qualified?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6df819fb_5e98f1be",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "why is this nullable?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_01872c68",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "penalty for failure to comply with java variable name verbosity guidelines.",
+      "range": {
+        "startLine": 286,
+        "startChar": 25,
+        "endLine": 286,
+        "endChar": 26
+      },
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_fca0e51c",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "when should you use atomic holders vs Ref?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_3c9b7df0",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudAttachDialog.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "more static date patterns.",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_5c92b1d1",
+        "filename": "src/com/google/gct/idea/debugger/ui/CloudDebugHistoricalSnapshots.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-22T15:55:10Z",
+      "side": 1,
+      "message": "why a ref here?",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
