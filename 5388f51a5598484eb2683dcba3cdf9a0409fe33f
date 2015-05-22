@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ad2bf115_be76b88b",
+        "filename": "src/com/google/gct/idea/debugger/BreakpointComparer.java",
+        "patchSetId": 24
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-22T20:16:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d53b9ca_c3c15636",
+      "revId": "5388f51a5598484eb2683dcba3cdf9a0409fe33f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d2aad12_3be9582a",
         "filename": "src/com/google/gct/idea/debugger/BreakpointUtil.java",
         "patchSetId": 24
