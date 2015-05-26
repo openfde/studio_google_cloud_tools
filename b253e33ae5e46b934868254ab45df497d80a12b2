@@ -423,6 +423,24 @@
     },
     {
       "key": {
+        "uuid": "cdf3c519_b3ccca3b",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "I agree.  However, the result from resolve could be null for other reasons -- such as someone else deleting the breakpoint, the service being reset, etc.\nSo it\u0027s not completely indicative of a bug here.",
+      "parentUuid": "cdf3c519_2decd939",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cdf3c519_c1bd444b",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
         "patchSetId": 26
@@ -470,6 +488,24 @@
       "side": 1,
       "message": "could we use a predefined format: https://docs.oracle.com/javase/tutorial/i18n/format/dateFormat.html",
       "parentUuid": "6df819fb_01a1ee1e",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_2edcdb0b",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "yes",
+      "parentUuid": "ed8889a6_e2130890",
       "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -739,6 +775,24 @@
     },
     {
       "key": {
+        "uuid": "cdf3c519_33d9daf5",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "its already being retrieved in the background timer.\nThis method isn\u0027t for ensuring the data is up to date, its for getting data that otherwise isnt retrieved from the background",
+      "parentUuid": "cdf3c519_6de6e15b",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cdf3c519_e1a5e02a",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
         "patchSetId": 26
@@ -821,6 +875,24 @@
       "side": 1,
       "message": "this feels like the responsibility of the listener to me. This controller is not responsible for managing the view. Conceivably a client might listen and not perform a UI action, or not realize that their callback was being called on the UI thread.",
       "parentUuid": "cdf3c519_c428b206",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d0c61ed_ce939f32",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcessStateController.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "I agree.  I\u0027ll move it",
+      "parentUuid": "cdf3c519_cda3b500",
       "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -915,6 +987,24 @@
     },
     {
       "key": {
+        "uuid": "ed8889a6_05f0f65e",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebuggerClient.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "I\u0027ll add doccomments here",
+      "parentUuid": "ed8889a6_22fed0aa",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cdf3c519_0123ac28",
         "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointProperties.java",
         "patchSetId": 26
@@ -968,6 +1058,24 @@
     },
     {
       "key": {
+        "uuid": "ed8889a6_0529d63c",
+        "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointProperties.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "array.equals returns false if either is null.\n\nI want to return true if one is null and the other is null -- or if one is null and the other is an empty array.",
+      "parentUuid": "ed8889a6_42fbd4b9",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6df819fb_9eff19e1",
         "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointType.java",
         "patchSetId": 26
@@ -1015,6 +1123,24 @@
       "side": 1,
       "message": "add a TODO",
       "parentUuid": "2d0c61ed_3fb88f25",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed8889a6_450bded7",
+        "filename": "src/com/google/gct/idea/debugger/CloudLineBreakpointType.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed8889a6_6208d85a",
       "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -1138,6 +1264,24 @@
       "side": 1,
       "message": "and now at this point I think it\u0027d more readable with a param per line. :)",
       "parentUuid": "cdf3c519_c4fa72f2",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed8889a6_8515e6f1",
+        "filename": "src/com/google/gct/idea/debugger/ProjectRepositoryValidator.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T13:25:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d0c61ed_08ae2fe6",
       "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
