@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cdf3c519_05d731c5",
+        "filename": "src/META-INF/plugin.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-26T16:36:12Z",
+      "side": 1,
+      "message": "if you\u0027re not using this, take it out",
+      "range": {
+        "startLine": 106,
+        "startChar": 6,
+        "endLine": 106,
+        "endChar": 119
+      },
+      "revId": "9b97f76bf62f7fa1238a63d07811b2aaf0f58d70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cdf3c519_25d22dd6",
+        "filename": "src/pack/TextBoxes.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-05-26T16:36:12Z",
+      "side": 1,
+      "message": "Add a more descriptive class comment?",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 3
+      },
+      "revId": "9b97f76bf62f7fa1238a63d07811b2aaf0f58d70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
