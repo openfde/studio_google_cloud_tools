@@ -441,6 +441,24 @@
     },
     {
       "key": {
+        "uuid": "cdf3c519_b3ab2aff",
+        "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
+        "patchSetId": 26
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1048978
+      },
+      "writtenOn": "2015-05-26T14:23:16Z",
+      "side": 1,
+      "message": "The important thing, is that conditions which the client should do something about, our clearly returned as part of the API. We had a conversation off-line about the fact we\u0027re not handling user logout currently.  Let\u0027s add a todo and file a bug to fix that.",
+      "parentUuid": "cdf3c519_b3ccca3b",
+      "revId": "b253e33ae5e46b934868254ab45df497d80a12b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cdf3c519_c1bd444b",
         "filename": "src/com/google/gct/idea/debugger/CloudDebugProcess.java",
         "patchSetId": 26
