@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d0c61ed_42880323",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-05-26T15:36:41Z",
+      "side": 0,
+      "message": "Do we validate that the facet and manifest exist on the target client before getting to this step?\nIf not, maybe we should throw a dialog telling the user that its required -- because if there is no manifest we nullref below.",
+      "revId": "4cd55575c4fe39491150e4720c2d38b87722d7f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
