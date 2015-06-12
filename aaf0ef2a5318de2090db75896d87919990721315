@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "59095cdc_141f6c1c",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1010055
+      },
+      "writtenOn": "2015-06-12T22:38:24Z",
+      "side": 1,
+      "message": "just be cautious about the use of invokeAndWait though, think through and make sure it can\u0027t lead to a deadlock..",
+      "range": {
+        "startLine": 80,
+        "startChar": 40,
+        "endLine": 80,
+        "endChar": 53
+      },
+      "revId": "aaf0ef2a5318de2090db75896d87919990721315",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
