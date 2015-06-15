@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f9d3f093_6afc1737",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-06-15T20:03:02Z",
+      "side": 1,
+      "message": "isn\u0027t this performing a write action  that changes property values?",
+      "revId": "635546c69d0a2ed6c90131030decbacc7c4a2d10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
