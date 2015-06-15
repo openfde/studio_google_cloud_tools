@@ -16,6 +16,24 @@
       "revId": "635546c69d0a2ed6c90131030decbacc7c4a2d10",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3968289e_bc868deb",
+        "filename": "src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-06-15T20:06:23Z",
+      "side": 1,
+      "message": "It\u0027s changing the property values for template rendering but doesn\u0027t touch the IDE state.",
+      "parentUuid": "f9d3f093_6afc1737",
+      "revId": "635546c69d0a2ed6c90131030decbacc7c4a2d10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
