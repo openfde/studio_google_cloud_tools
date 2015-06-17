@@ -52,7 +52,6 @@
         <SOURCES />
       </library>
     </orderEntry>
-    <orderEntry type="module" module-name="google-login" />
     <orderEntry type="module" module-name="bootstrap" />
     <orderEntry type="module" module-name="execution-openapi" />
     <orderEntry type="module" module-name="execution-impl" />
@@ -112,6 +111,6 @@
       </library>
     </orderEntry>
     <orderEntry type="module" module-name="xdebugger-impl" />
+    <orderEntry type="module" module-name="google-cloud-tools-core-as" />
   </component>
 </module>
-
