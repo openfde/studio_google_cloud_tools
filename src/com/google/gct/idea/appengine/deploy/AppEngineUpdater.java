@@ -152,12 +152,14 @@ class AppEngineUpdater {
       parameters.getClassPath().add(mySdk.getToolsApiJarFile().getAbsolutePath());
 
       final List<KeyValue<String, String>> list = HttpConfigurable.getJvmPropertiesList(false, null);
+      final ParametersList vmParameters = parameters.getVMParametersList();
       if (!list.isEmpty()) {
-        final ParametersList parametersList = parameters.getVMParametersList();
         for (KeyValue<String, String> value : list) {
-          parametersList.defineProperty(value.getKey(), value.getValue());
+          vmParameters.defineProperty(value.getKey(), value.getValue());
         }
       }
+      // Set user-agent for appcfg
+      vmParameters.defineProperty(UserAgentStrings.TRACKING_KEY, UserAgentStrings.CT4AS);
 
       final ParametersList programParameters = parameters.getProgramParametersList();
       programParameters.add("--application=" + myAppEngineProject);
