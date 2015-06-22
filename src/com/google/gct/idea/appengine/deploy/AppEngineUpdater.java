@@ -171,6 +171,9 @@ class AppEngineUpdater {
       programParameters.add("update");
       programParameters.add(FileUtil.toSystemDependentName(myExplodedWarPath));
 
+      // Set user-agent for appcfg
+      System.setProperty(UserAgentStrings.TRACKING_KEY, UserAgentStrings.CT4AS);
+
       commandLine = CommandLineBuilder.createFromJavaParameters(parameters);
 
       process = commandLine.createProcess();
