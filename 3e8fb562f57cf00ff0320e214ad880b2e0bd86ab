@@ -22,6 +22,30 @@
       "revId": "3e8fb562f57cf00ff0320e214ad880b2e0bd86ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "13a425b9_1038c4fd",
+        "filename": "src/com/google/gct/idea/appengine/deploy/AppEngineUpdater.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1030953
+      },
+      "writtenOn": "2015-06-30T15:03:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e7adaa8_ac5129e2",
+      "range": {
+        "startLine": 175,
+        "startChar": 0,
+        "endLine": 175,
+        "endChar": 80
+      },
+      "revId": "3e8fb562f57cf00ff0320e214ad880b2e0bd86ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
