@@ -93,7 +93,13 @@ public class NewCloudModuleDynamicWizardPath extends DynamicWizardPath implement
     final String packageName = myState.get(KEY_PACKAGE_NAME);
     final String clientModuleName = myState.get(KEY_CLIENT_MODULE_NAME);
     assert getProject() != null && templateFile != null && newModuleName != null && packageName != null;
-    CloudModuleUtils.createModule(getProject(), templateFile, newModuleName, packageName, clientModuleName);
+    List<File> files = CloudModuleUtils.createModule(getProject(), templateFile, newModuleName, packageName, clientModuleName);
+    if (files != null) {
+      List<File> filesToOpen = myState.get(WizardConstants.FILES_TO_OPEN_KEY);
+      if (filesToOpen != null) {
+        filesToOpen.addAll(files);
+      }
+    }
     return true;
   }
 

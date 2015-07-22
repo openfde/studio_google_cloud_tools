@@ -2,16 +2,12 @@
 // https://github.com/GoogleCloudPlatform/gradle-appengine-plugin
 
 buildscript {
-    repositories {
-        jcenter()
-    }
-    dependencies {
-        classpath 'com.google.appengine:gradle-appengine-plugin:${appEngineVersion}'
-    }
-}
-
-repositories {
-    jcenter();
+  repositories {
+    jcenter()
+  }
+  dependencies {
+    classpath 'com.google.appengine:gradle-appengine-plugin:${appEngineVersion}'
+  }
 }
 
 apply plugin: 'java'
@@ -26,7 +22,7 @@ dependencies {
   compile 'com.google.appengine:appengine-endpoints:${appEngineVersion}'
   compile 'com.google.appengine:appengine-endpoints-deps:${appEngineVersion}'
   compile 'javax.servlet:servlet-api:2.5'
-  compile 'com.googlecode.objectify:objectify:4.0b3'
+  compile 'com.googlecode.objectify:objectify:5.1.5'
   compile 'com.ganyo:gcm-server:1.0.2'
 }
 

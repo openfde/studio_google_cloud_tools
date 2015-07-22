@@ -29,9 +29,6 @@ import com.google.common.annotations.VisibleForTesting;
 import com.google.common.base.Strings;
 import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;
-import com.google.gct.idea.appengine.gradle.facet.AppEngineConfigurationProperties;
-import com.google.gct.idea.appengine.gradle.facet.AppEngineGradleFacet;
-import com.google.gct.idea.appengine.gradle.facet.AppEngineGradleFacetConfiguration;
 import com.google.gct.idea.appengine.run.AppEngineRunConfiguration;
 import com.google.gct.idea.appengine.run.AppEngineRunConfigurationType;
 import com.google.gct.idea.util.GctTracking;
@@ -45,11 +42,11 @@ import com.intellij.openapi.project.DumbService;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.roots.ModuleRootManager;
 import com.intellij.openapi.ui.Messages;
+import com.intellij.openapi.util.Computable;
 import com.intellij.openapi.util.io.FileUtil;
 import com.intellij.openapi.util.text.StringUtil;
 import com.intellij.openapi.vfs.VirtualFile;
 import com.intellij.util.ArrayUtil;
-import com.intellij.util.indexing.IndexInfrastructure;
 import org.jetbrains.android.dom.manifest.Manifest;
 import org.jetbrains.android.facet.AndroidFacet;
 import org.jetbrains.android.facet.IdeaSourceProvider;
@@ -59,7 +56,6 @@ import org.jetbrains.plugins.gradle.util.GradleConstants;
 
 import java.io.File;
 import java.io.IOException;
-import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
@@ -76,19 +72,27 @@ public final class CloudModuleUtils {
   public static final String ATTR_MODULE_NAME = "moduleName";
   public static final String ATTR_PACKAGE_NAME = "packageName";
   public static final String ATTR_CLIENT_PACKAGE = "clientPackageName";
+  public static final String ATTR_CLIENT_DIR = "clientDir";
   public static final String ATTR_SERVER_MODULE_PATH = "serverModulePath";
   public static final String ATTR_DOC_URL = "docUrl";
   public static final String ATTR_MODULE_TYPE = "moduleType";
   public static final String ATTR_ENDPOINTS_OWNER = "endpointOwnerDomain";
   public static final String ATTR_ENDPOINTS_PACKAGE = "endpointPackagePath";
+  public static final String ATTR_MERGE_CLIENT = "mergeClient";
   private static final String ERROR_MESSAGE_TITLE = "New App Engine Module";
   private static final Logger LOG = Logger.getInstance(CloudModuleUtils.class);
 
-  static void createModule(@NotNull final Project project,
+  private CloudModuleUtils() {
+    // This utility class should not be instantiated.
+  }
+
+  static List<File> createModule(@NotNull final Project project,
                            @NotNull final File templateFile,
                            @NotNull final String moduleName,
                            @NotNull String packageName,
                            @Nullable final String clientModuleName) {
+
+    final List<File> allFilesToOpen = Lists.newArrayList();
     final File projectRoot = new File(project.getBasePath());
     final File moduleRoot = new File(projectRoot, moduleName);
     FileUtil.createDirectory(moduleRoot);
@@ -100,10 +104,13 @@ public final class CloudModuleUtils {
     catch (IOException e) {
       Messages.showErrorDialog("Failed to resolve Module output destination : " + e.getMessage(), ERROR_MESSAGE_TITLE);
       LOG.error(e);
-      return;
+      return null;
     }
     replacementMap.put(ATTR_MODULE_NAME, moduleName);
     replacementMap.put(ATTR_PACKAGE_NAME, packageName);
+    replacementMap.put(ATTR_MERGE_CLIENT, false);
+    replacementMap.put(TemplateMetadata.ATTR_DEBUG_KEYSTORE_SHA1, "");
+    replacementMap.put(ATTR_CLIENT_PACKAGE, "com.your.package");
 
     if (CloudTemplateUtils.LOCAL_ENDPOINTS_TEMPLATES.contains(templateFile.getName())) {
       populateEndpointParameters(replacementMap, packageName);
@@ -111,40 +118,28 @@ public final class CloudModuleUtils {
 
     final Template template = Template.createFromPath(templateFile);
 
-    final List<File> allFilesToOpen = Lists.newArrayList();
-    template.render(projectRoot, moduleRoot, replacementMap, project);
-
-    UsageTracker.getInstance().trackEvent(GctTracking.CATEGORY, GctTracking.WIZARD, templateFile.getName(), null);
-
-    allFilesToOpen.addAll(template.getFilesToOpen());
-
     ApplicationManager.getApplication().runReadAction(new Runnable() {
       @Override
       public void run() {
-        final Module clientModule;
         if (Strings.isNullOrEmpty(clientModuleName)) {
-          clientModule = null;
-        } else {
+          return;
           // requires read action
-          clientModule = ModuleManager.getInstance(project).findModuleByName(clientModuleName);
         }
-        final Template clientTemplate = CloudTemplateUtils.getClientModuleTemplate(templateFile.getName());
+        final Module clientModule = ModuleManager.getInstance(project).findModuleByName(clientModuleName);
 
-        addPropertiesFromClientModule(clientModule, replacementMap);
-        DumbService.getInstance(project).smartInvokeLater(new Runnable() {
-          // because the previous template render initiates some indexing, if we don't smart invoke later we might
-          // cause a IndexNotReadyException when starting this.
-          @Override
-          public void run() {
-            if (clientModule != null) {
-              patchClientModule(clientModule, clientTemplate, replacementMap, project);
-              allFilesToOpen.addAll(clientTemplate.getFilesToOpen());
-            }
-            TemplateUtils.openEditors(project, allFilesToOpen, true);
-          }
-        });
+        if(clientModule != null) {
+          addPropertiesFromClientModule(clientModule, replacementMap);
+          addPropertiesForClientModule(clientModule, replacementMap);
+        }
+        final List<File> allFilesToOpen = Lists.newArrayList();
+
       }
     });
+    UsageTracker.getInstance().trackEvent(GctTracking.CATEGORY, GctTracking.WIZARD, templateFile.getName(), null);
+
+    allFilesToOpen.addAll(template.getFilesToOpen());
+    // do a render without a sync, NewModuleWizardDynamic does that for us.
+    template.render(projectRoot, moduleRoot, replacementMap, project, false);
 
     // download SDK, the appengine-gradle-plugin will know what to do
     DumbService.getInstance(project).smartInvokeLater(new Runnable() {
@@ -153,40 +148,35 @@ public final class CloudModuleUtils {
         GradleInvoker.getInstance(project).executeTasks(Collections.singletonList("appengineDownloadSdk"));
       }
     });
+
+    return allFilesToOpen;
   }
 
-  private static void addPropertiesFromClientModule(@Nullable Module clientModule, Map<String, Object> replacementMap) {
-    replacementMap.put(TemplateMetadata.ATTR_DEBUG_KEYSTORE_SHA1, "");
-    replacementMap.put(ATTR_CLIENT_PACKAGE, "");
-    if (clientModule != null) {
-      final AndroidFacet facet = AndroidFacet.getInstance(clientModule);
-      if (facet != null) {
-        try {
-          replacementMap.put(TemplateMetadata.ATTR_DEBUG_KEYSTORE_SHA1, KeystoreUtils.sha1(getDebugKeystore(facet)));
-        }
-        catch (Exception e) {
-          LOG.info("Failed to calculate SHA-1 of debug keystore", e);
-        }
-        Manifest manifest = facet.getManifest();
-        if (manifest != null) {
-          replacementMap.put(ATTR_CLIENT_PACKAGE, manifest.getPackage().getValue());
-        }
+  private static void addPropertiesFromClientModule(@NotNull Module clientModule, Map<String, Object> replacementMap) {
+    final AndroidFacet facet = AndroidFacet.getInstance(clientModule);
+    if (facet != null) {
+      try {
+        replacementMap.put(TemplateMetadata.ATTR_DEBUG_KEYSTORE_SHA1, KeystoreUtils.sha1(getDebugKeystore(facet)));
+      }
+      catch (Exception e) {
+        LOG.info("Failed to calculate SHA-1 of debug keystore", e);
+      }
+      Manifest manifest = facet.getManifest();
+      if (manifest != null) {
+        replacementMap.put(ATTR_CLIENT_PACKAGE, manifest.getPackage().getValue());
       }
     }
   }
 
-  private static void patchClientModule(Module clientModule, Template clientTemplate, Map<String, Object> replacementMap, Project project) {
+  private static void addPropertiesForClientModule(Module clientModule, Map<String, Object> replacementMap) {
     final AndroidFacet facet = AndroidFacet.getInstance(clientModule);
     final VirtualFile targetFolder = findTargetContentRoot(clientModule);
     if (targetFolder != null && facet != null) {
       final String backendModulePath = (String)replacementMap.get(TemplateMetadata.ATTR_PROJECT_OUT);
       replacementMap.put(ATTR_SERVER_MODULE_PATH, FileUtil.getRelativePath(targetFolder.getPath(), backendModulePath, '/'));
-      replacementMap.put(TemplateMetadata.ATTR_PROJECT_OUT, targetFolder.getPath());
-      final List<SourceProvider> sourceProviders =
-        IdeaSourceProvider.getSourceProvidersForFile(facet, targetFolder, facet.getMainSourceProvider());
-      replacementMap.put(TemplateMetadata.ATTR_MANIFEST_DIR, sourceProviders.get(0).getManifestFile().getParentFile().getPath());
-      final File clientContentRoot = new File(targetFolder.getPath());
-      clientTemplate.render(clientContentRoot, clientContentRoot, replacementMap, project);
+      replacementMap.put(TemplateMetadata.ATTR_MANIFEST_DIR, facet.getMainSourceProvider().getManifestFile().getParentFile().getPath());
+      replacementMap.put(ATTR_CLIENT_DIR, targetFolder.getPath());
+      replacementMap.put(ATTR_MERGE_CLIENT, true);
     }
   }
 
@@ -222,10 +212,6 @@ public final class CloudModuleUtils {
     // Owner Domain is the reverse of package path.
     replacementMap.put(ATTR_ENDPOINTS_OWNER, StringUtil.join(ArrayUtil.reverseArray(rootPackage.split("\\.")), "."));
     replacementMap.put(ATTR_ENDPOINTS_PACKAGE, "");
-  }
-
-  private CloudModuleUtils() {
-    // This utility class should not be instantiated.
   }
 }
 

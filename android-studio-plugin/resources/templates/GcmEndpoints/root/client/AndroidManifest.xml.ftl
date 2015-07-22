@@ -18,6 +18,6 @@
   <uses-permission android:name="android.permission.GET_ACCOUNTS" />
   <uses-permission android:name="android.permission.WAKE_LOCK" />
   <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
-  <permission android:name="com.example.gcm.permission.C2D_MESSAGE" android:protectionLevel="signature" />
-  <uses-permission android:name="com.example.gcm.permission.C2D_MESSAGE" />
+  <permission android:name="${clientPackageName}.permission.C2D_MESSAGE" android:protectionLevel="signature" />
+  <uses-permission android:name="${clientPackageName}.permission.C2D_MESSAGE" />
 </manifest>
