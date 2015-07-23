@@ -31,6 +31,7 @@ import com.intellij.openapi.project.Project;
 import com.intellij.openapi.project.ProjectManager;
 import com.intellij.openapi.ui.Messages;
 import com.intellij.openapi.util.Ref;
+import com.intellij.openapi.util.SystemInfo;
 import com.intellij.openapi.util.io.FileUtil;
 import com.intellij.openapi.util.io.FileUtilRt;
 import org.jetbrains.annotations.NotNull;
@@ -139,6 +140,18 @@ public class SampleImportWizardPath extends DynamicWizardPath {
       else {
         // no root was specified, just grab the first root
         FileUtil.copyDir(sampleRoots.get(0), new File(project.getBasePath()));
+      }
+      // find and make gradlew exectuable on non-windows (windows uses gradlew.bat)
+      if (!SystemInfo.isWindows) {
+        File gradlew = new File(project.getBasePath(), "gradlew");
+        if (gradlew.exists()) { // if our samples are formatted correctly this shouldn't happen
+          if (!gradlew.setExecutable(true)) {
+            LOG.warn(GctBundle.message("sample.import.make.gradlew.executable.failed", project.getBasePath()));
+          }
+        }
+        else {
+          LOG.warn(GctBundle.message("sample.import.no.gradlew.found"));
+        }
       }
     }
     catch (IOException e) {
