@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "8dbd52cc_b67c6695",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1047533
+      },
+      "writtenOn": "2015-07-24T15:34:51Z",
+      "side": 1,
+      "message": "Nit: No gradlew found in sample. Something might be wrong with what was imported.\n\nQuestion: What should a user do if this happens? Should they report it to some @google address? Try reimporting again? If I was a user and I saw this, I\u0027d want to know how bad this \"error\" is and what I should do next.",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4dc43a7d_1916cb55",
         "filename": "resources/messages/CloudToolsBundle.properties",
         "patchSetId": 1
@@ -37,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "cd882a39_b05d36fe",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1047533
+      },
+      "writtenOn": "2015-07-24T15:34:51Z",
+      "side": 1,
+      "message": "Yeah",
+      "parentUuid": "6d981e90_a2843ee7",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0dbec2e2_d75b7c5b",
         "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
         "patchSetId": 1
@@ -48,6 +83,23 @@
       "writtenOn": "2015-07-24T13:12:04Z",
       "side": 1,
       "message": "executable",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d86fa2e_8f51f931",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1047533
+      },
+      "writtenOn": "2015-07-24T15:34:51Z",
+      "side": 1,
+      "message": "Let\u0027s use SystemInfo.isUnix instead. This includes mac and linux  and is what we use elsewhere.",
       "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -71,6 +123,23 @@
     },
     {
       "key": {
+        "uuid": "ed8dee45_229c96f4",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1047533
+      },
+      "writtenOn": "2015-07-24T15:34:51Z",
+      "side": 1,
+      "message": "I don\u0027t understand your comment here - if the samples are formatted correctly, gradlew shouldn\u0027t exist? (Or should this comment apply to the else case?)",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6d83be1d_f015f849",
         "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
         "patchSetId": 1
@@ -82,6 +151,24 @@
       "writtenOn": "2015-07-24T15:13:34Z",
       "side": 1,
       "message": "Do you really need to internationalize your own logging warnings?",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d86fa2e_0fa509ba",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1047533
+      },
+      "writtenOn": "2015-07-24T15:34:51Z",
+      "side": 1,
+      "message": "+1 - I assumed because the messages where in the bundle that we\u0027d be showing them to users.",
+      "parentUuid": "6d83be1d_f015f849",
       "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
