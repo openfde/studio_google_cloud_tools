@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ed76ce11_e6c37e29",
+        "filename": "android-studio-plugin/src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-07-24T14:31:42Z",
+      "side": 1,
+      "message": "@Nullable",
+      "revId": "21e57da03c71f84a62286f0756c3c4a73a44b9a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d808212_27a4ba8c",
+        "filename": "android-studio-plugin/src/com/google/gct/idea/appengine/wizard/CloudModuleUtils.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-07-24T14:31:42Z",
+      "side": 1,
+      "message": "why is this here?  duplicate local?",
+      "revId": "21e57da03c71f84a62286f0756c3c4a73a44b9a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
