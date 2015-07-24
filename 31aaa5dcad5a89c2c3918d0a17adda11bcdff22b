@@ -89,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "cd710a1d_25c82e1d",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-07-24T15:35:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0dbec2e2_d75b7c5b",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d86fa2e_8f51f931",
         "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
         "patchSetId": 1
@@ -117,6 +135,24 @@
       "writtenOn": "2015-07-24T15:13:34Z",
       "side": 1,
       "message": "SdkConstants.FN_GRADLE_WRAPPER_UNIX",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d6b9230_039fae42",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-07-24T15:35:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad977653_0f7d09dd",
       "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -168,6 +204,24 @@
       "writtenOn": "2015-07-24T15:34:51Z",
       "side": 1,
       "message": "+1 - I assumed because the messages where in the bundle that we\u0027d be showing them to users.",
+      "parentUuid": "6d83be1d_f015f849",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dc9d29e_736ba0e4",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-07-24T15:35:33Z",
+      "side": 1,
+      "message": "I originally had them as messages to the user, but then made them log messages. I\u0027m kind of the fence of how to tell the user they might need to do something.",
       "parentUuid": "6d83be1d_f015f849",
       "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
