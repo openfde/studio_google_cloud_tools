@@ -86,6 +86,24 @@
       "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d808212_0786d6f2",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1050224
+      },
+      "writtenOn": "2015-07-24T14:57:22Z",
+      "side": 1,
+      "message": "its bad practice not to have a gradle wrapper, but I\u0027m not sure it qualifies as an error.",
+      "parentUuid": "8d6b9230_63ef82a9",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
