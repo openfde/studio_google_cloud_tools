@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "6d981e90_a2843ee7",
+        "filename": "resources/messages/CloudToolsBundle.properties",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-07-24T14:52:54Z",
+      "side": 1,
+      "message": "same on mac?",
+      "parentUuid": "4dc43a7d_1916cb55",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0dbec2e2_d75b7c5b",
         "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
         "patchSetId": 1
@@ -47,6 +65,24 @@
       "writtenOn": "2015-07-24T13:12:04Z",
       "side": 1,
       "message": "should this error be displayed in the UI?\n\nCan we log this so that errors are reported to our error system and the sample project is identified?",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d6b9230_63ef82a9",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-07-24T14:52:54Z",
+      "side": 1,
+      "message": "You mean like log.error?",
+      "parentUuid": "8db0f20a_9bb3eb05",
       "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
