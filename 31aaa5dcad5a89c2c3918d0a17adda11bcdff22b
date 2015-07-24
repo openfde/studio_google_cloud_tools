@@ -54,6 +54,40 @@
     },
     {
       "key": {
+        "uuid": "ad977653_0f7d09dd",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1004689
+      },
+      "writtenOn": "2015-07-24T15:13:34Z",
+      "side": 1,
+      "message": "SdkConstants.FN_GRADLE_WRAPPER_UNIX",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6d83be1d_f015f849",
+        "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1004689
+      },
+      "writtenOn": "2015-07-24T15:13:34Z",
+      "side": 1,
+      "message": "Do you really need to internationalize your own logging warnings?",
+      "revId": "31aaa5dcad5a89c2c3918d0a17adda11bcdff22b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8db0f20a_9bb3eb05",
         "filename": "src/com/google/gct/idea/samples/SampleImportWizardPath.java",
         "patchSetId": 1
