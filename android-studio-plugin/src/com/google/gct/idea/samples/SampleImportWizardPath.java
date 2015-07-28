@@ -15,6 +15,7 @@
  */
 package com.google.gct.idea.samples;
 
+import com.android.SdkConstants;
 import com.android.tools.idea.gradle.project.GradleProjectImporter;
 import com.android.tools.idea.stats.UsageTracker;
 import com.android.tools.idea.wizard.dynamic.DynamicWizardPath;
@@ -32,6 +33,7 @@ import com.intellij.openapi.project.Project;
 import com.intellij.openapi.project.ProjectManager;
 import com.intellij.openapi.ui.Messages;
 import com.intellij.openapi.util.Ref;
+import com.intellij.openapi.util.SystemInfo;
 import com.intellij.openapi.util.io.FileUtil;
 import com.intellij.openapi.util.io.FileUtilRt;
 import org.jetbrains.annotations.NotNull;
@@ -140,6 +142,19 @@ public class SampleImportWizardPath extends DynamicWizardPath {
       else {
         // no root was specified, just grab the first root
         FileUtil.copyDir(sampleRoots.get(0), new File(project.getBasePath()));
+      }
+      // find and make gradlew executable on linux/mac systems
+      if (SystemInfo.isUnix) {
+        File gradlew = new File(project.getBasePath(), SdkConstants.FN_GRADLE_WRAPPER_UNIX);
+        if (gradlew.exists()) {
+          if (!gradlew.canExecute() && !gradlew.setExecutable(true)) {
+            LOG.warn(String.format("gradlew is not executable, please set the exec flag in %s to enable running from the command line",
+                                   project.getBasePath()));
+          }
+        }
+        else {
+          LOG.warn(String.format("gradlew not found in sample %s, you may have issues running from the command line", sampleName));
+        }
       }
     }
     catch (IOException e) {
