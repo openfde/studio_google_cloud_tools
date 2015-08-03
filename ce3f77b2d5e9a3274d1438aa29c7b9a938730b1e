@@ -16,6 +16,24 @@
       "revId": "ce3f77b2d5e9a3274d1438aa29c7b9a938730b1e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aae91cd1_7c4e3911",
+        "filename": "android-studio-plugin/src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1022272
+      },
+      "writtenOn": "2015-08-03T22:32:14Z",
+      "side": 1,
+      "message": "There\u0027s also the log.error option that will trigger a \"report to google\"? But maybe explicitly suggesting reporting feedback via the help menu is better.",
+      "parentUuid": "8a0ff877_835c5e00",
+      "revId": "ce3f77b2d5e9a3274d1438aa29c7b9a938730b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
