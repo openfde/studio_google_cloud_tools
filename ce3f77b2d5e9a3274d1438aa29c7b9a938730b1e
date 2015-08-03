@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a0ff877_835c5e00",
+        "filename": "android-studio-plugin/src/com/google/gct/idea/samples/SampleImportWizardPath.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1047533
+      },
+      "writtenOn": "2015-08-03T22:24:35Z",
+      "side": 1,
+      "message": "Is there anything else we can tell users besides, \"Sorry you guys are out of luck\"\n\nMaybe something like, \"Although unexpected, gradlew was not found in sample %s, and you may have issues running from the command line. If you see this message, we\u0027d appreciate if you submitted feedback using Help -\u003e Submit Feedback\"? (Although I\u0027d confirm this with Tor!)",
+      "revId": "ce3f77b2d5e9a3274d1438aa29c7b9a938730b1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
