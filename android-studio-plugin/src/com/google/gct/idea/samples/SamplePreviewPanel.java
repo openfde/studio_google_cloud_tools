@@ -146,7 +146,7 @@ public class SamplePreviewPanel extends JPanel implements ComponentListener {
       ((Graphics2D)g).setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
       String text = GctBundle.message("sample.browser.no.preview");
       if (myHasPreview) {
-        text = "Loading...";
+        text = "Loading preview...";
       }
       Rectangle2D r = g.getFontMetrics().getStringBounds(text, g);
       g.drawString(text, 1, (int) r.getHeight());

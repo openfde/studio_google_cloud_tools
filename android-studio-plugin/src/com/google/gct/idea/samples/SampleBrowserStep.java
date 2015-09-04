@@ -60,7 +60,7 @@ public class SampleBrowserStep extends DynamicWizardStepWithHeaderAndDescription
   private SearchTextField mySearchBox;
   private JPanel myDescriptionPanel;
   private SamplePreviewPanel mySamplePreviewPanel;
-  private JBScrollPane mySamplePreviewScrollPanel;
+  private JBScrollPane myDescriptionScrollPane;
   private final SampleCollection mySampleList;
   private static final Key<Sample> SAMPLE_SCREENSHOT = createKey("SampleScreenshot", Scope.STEP, Sample.class);
 
@@ -100,8 +100,9 @@ public class SampleBrowserStep extends DynamicWizardStepWithHeaderAndDescription
     });
     myUrlField.setOpaque(false);
     myDescriptionPanel.setBackground(UIUtil.getTextFieldBackground());
+    mySamplePreviewPanel.setBackground(UIUtil.getTextFieldBackground());
     // for better mouse wheel scrolling
-    mySamplePreviewScrollPanel.getVerticalScrollBar().setUnitIncrement(16);
+    myDescriptionScrollPane.getVerticalScrollBar().setUnitIncrement(16);
   }
 
   @Override
