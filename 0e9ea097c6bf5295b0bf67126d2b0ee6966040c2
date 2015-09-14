@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6473de94_0961f996",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1055888
+      },
+      "writtenOn": "2015-09-14T21:09:56Z",
+      "side": 1,
+      "message": "Please format the checking notes correctly:\nhttps://source.android.com/source/submit-patches.html#make-your-change",
+      "revId": "0e9ea097c6bf5295b0bf67126d2b0ee6966040c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
