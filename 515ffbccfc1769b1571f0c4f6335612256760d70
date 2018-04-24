@@ -1,0 +1,10 @@
+Code-Review+2: J. Eason <easonj@google.com>
+Code-Review+2: Patrick Flynn <paflynn@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Autosubmit+1: Patrick Flynn <paflynn@google.com>
+Verified+1: Patrick Flynn <paflynn@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 24 Apr 2018 17:07:01 +0000
+Reviewed-on: https://android-review.googlesource.com/671224
+Project: platform/tools/studio/google/cloud/tools
+Branch: refs/heads/studio-master-dev
