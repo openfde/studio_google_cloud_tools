@@ -19,8 +19,8 @@ iml_module(
     # do not sort: must match IML order
     deps = [
         "@intellij//:intellij-sdk",
-        "@intellij//:com.intellij.java",
-        "@intellij//:com.intellij.gradle",
+        "//prebuilts/studio/intellij-sdk:com.intellij.java",
+        "//prebuilts/studio/intellij-sdk:com.intellij.gradle",
         "//tools/adt/idea/android:intellij.android.core",
         "//tools/adt/idea/.idea/libraries:junit4[test]",
         "//tools/adt/idea/android-test-framework:intellij.android.testFramework[test]",
@@ -34,9 +34,9 @@ iml_module(
         "//tools/adt/idea/observable-ui:intellij.android.observable.ui",
         "//tools/adt/idea/.idea/libraries:studio-analytics-proto",
         "//tools/analytics-library/tracker:analytics-tracker",
-        "@intellij//:org.jetbrains.kotlin",
-        "@intellij//:org.intellij.groovy",
-        "@intellij//:Git4Idea",
+        "//prebuilts/studio/intellij-sdk:org.jetbrains.kotlin",
+        "//prebuilts/studio/intellij-sdk:org.intellij.groovy",
+        "//prebuilts/studio/intellij-sdk:Git4Idea",
         "//tools/adt/idea/project-system-gradle:intellij.android.projectSystem.gradle",
         "//tools/adt/idea/.idea/libraries:google-api-client",
         "//tools/adt/idea/.idea/libraries:cloudresourcemanager",
@@ -48,7 +48,7 @@ iml_module(
         "//prebuilts/tools/common/m2:google-api-services-sourcerepo",
         "//tools/adt/idea/android-common:intellij.android.common",
         "//tools/base/flags:studio.android.sdktools.flags",
-        "@intellij//:intellij.platform.vcs.impl",
-        "@intellij//:intellij.platform.vcs.dvcs.impl",
+        "//prebuilts/studio/intellij-sdk:intellij.platform.vcs.impl",
+        "//prebuilts/studio/intellij-sdk:intellij.platform.vcs.dvcs.impl",
     ],
 )

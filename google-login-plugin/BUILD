@@ -22,7 +22,7 @@ iml_module(
     # do not sort: must match IML order
     deps = [
         "@intellij//:intellij-sdk",
-        "@intellij//:com.intellij.java",
+        "//prebuilts/studio/intellij-sdk:com.intellij.java",
         "//tools/adt/idea/.idea/libraries:junit4[test]",
         "//tools/adt/idea/.idea/libraries:mockito[test]",
         "//prebuilts/tools/common/m2:javax-servlet",
@@ -50,6 +50,6 @@ iml_module(
         "//tools/adt/idea/observable:intellij.android.observable",
         "//tools/adt/idea/observable-ui:intellij.android.observable.ui",
         "//tools/adt/idea/.idea/libraries:mockito-kotlin[test]",
-        "@intellij//:intellij.libraries.grpc",
+        "//prebuilts/studio/intellij-sdk:intellij.libraries.grpc",
     ],
 )
